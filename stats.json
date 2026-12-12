@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T21:15:16Z",
-  "matches_updated_at": "2026-12-12T21:15:16Z",
+  "generated_at": "2026-12-12T22:15:16Z",
+  "matches_updated_at": "2026-12-12T22:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 10,
+  "match_count": 11,
   "leaders": {
-    "total_180s": 88,
-    "matches_with_stats": 10,
+    "total_180s": 94,
+    "matches_with_stats": 11,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -51,6 +51,13 @@
         "round": "R1"
       },
       {
+        "value": 94.81,
+        "player": "Beau Greaves",
+        "vs": "James Wade",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 93.94,
         "player": "Greg Ritchie",
         "vs": "Max Hopp",
@@ -68,13 +75,6 @@
         "value": 93.24,
         "player": "Callan Rydz",
         "vs": "Kaya Baysal",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 93.05,
-        "player": "Jamai van den Herik",
-        "vs": "Wessel Nijman",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -123,6 +123,20 @@
         "round": "R1"
       },
       {
+        "value": 120,
+        "player": "James Wade",
+        "vs": "Beau Greaves",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 116,
+        "player": "Beau Greaves",
+        "vs": "James Wade",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 113,
         "player": "Adam Sevada",
         "vs": "Maik Kuivenhoven",
@@ -133,20 +147,6 @@
         "value": 107,
         "player": "Maik Kuivenhoven",
         "vs": "Adam Sevada",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 106,
-        "player": "Niels Zonneveld",
-        "vs": "Gary Mawson",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 102,
-        "player": "Jamai van den Herik",
-        "vs": "Wessel Nijman",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -202,6 +202,13 @@
         "round": "R1"
       },
       {
+        "value": 6,
+        "player": "Beau Greaves",
+        "vs": "James Wade",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 5,
         "player": "David Fidler",
         "vs": "Jeffrey de Graaf",
@@ -212,13 +219,6 @@
         "value": 5,
         "player": "Cameron Menzies",
         "vs": "Jack Drayton",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 5,
-        "player": "Wessel Nijman",
-        "vs": "Jamai van den Herik",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -302,6 +302,17 @@
         "mean_match_avg": 83.49
       },
       {
+        "player": "Beau Greaves",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 11,
+        "100s_plus": 8,
+        "best_avg": 94.81,
+        "best_checkout": 116,
+        "mean_match_avg": 94.81
+      },
+      {
         "player": "David Fidler",
         "matches": 1,
         "won": 0,
@@ -432,17 +443,6 @@
         "best_avg": 94.98,
         "best_checkout": 138,
         "mean_match_avg": 94.98
-      },
-      {
-        "player": "Jeffrey de Zwaan",
-        "matches": 1,
-        "won": 0,
-        "180s": 1,
-        "140s_plus": 5,
-        "100s_plus": 15,
-        "best_avg": 85.27,
-        "best_checkout": 58,
-        "mean_match_avg": 85.27
       }
     ],
     "players_by_mean_avg": [
@@ -511,6 +511,17 @@
         "best_avg": 94.98,
         "best_checkout": 138,
         "mean_match_avg": 94.98
+      },
+      {
+        "player": "Beau Greaves",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 11,
+        "100s_plus": 8,
+        "best_avg": 94.81,
+        "best_checkout": 116,
+        "mean_match_avg": 94.81
       },
       {
         "player": "Greg Ritchie",
@@ -654,17 +665,6 @@
         "best_avg": 85.27,
         "best_checkout": 58,
         "mean_match_avg": 85.27
-      },
-      {
-        "player": "Maik Kuivenhoven",
-        "matches": 1,
-        "won": 0,
-        "180s": 6,
-        "140s_plus": 7,
-        "100s_plus": 25,
-        "best_avg": 83.49,
-        "best_checkout": 107,
-        "mean_match_avg": 83.49
       }
     ]
   },
@@ -1150,7 +1150,7 @@
       "winner_180s": 7,
       "loser_180s": 2,
       "high_checkout": 106,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-12T20:35:00+00:00",
       "winner_stats": {
         "average_3_darts": 97.73,
@@ -1184,6 +1184,55 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222428",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Beau Greaves",
+      "loser": "James Wade",
+      "score_sets": "3-0",
+      "winner_avg": 94.81,
+      "loser_avg": 83.34,
+      "winner_180s": 6,
+      "loser_180s": 0,
+      "high_checkout": 120,
+      "status": "closed",
+      "start_time": "2026-12-12T21:30:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 94.81,
+        "checkout_percentage": 37.5,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 116,
+        "scores_100s_plus": 8,
+        "scores_140s_plus": 11,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 83.34,
+        "checkout_percentage": 30,
+        "checkouts": 3,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 120,
+        "scores_100s_plus": 11,
+        "scores_140s_plus": 9,
+        "scores_180s": 0
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
