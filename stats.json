@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T22:15:16Z",
-  "matches_updated_at": "2026-12-12T22:15:16Z",
+  "generated_at": "2026-12-12T23:30:16Z",
+  "matches_updated_at": "2026-12-12T23:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 11,
+  "match_count": 12,
   "leaders": {
-    "total_180s": 94,
-    "matches_with_stats": 11,
+    "total_180s": 102,
+    "matches_with_stats": 12,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -95,6 +95,20 @@
         "round": "R1"
       },
       {
+        "value": 152,
+        "player": "Gabriel Clemens",
+        "vs": "Mal Cuming",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 145,
+        "player": "Mal Cuming",
+        "vs": "Gabriel Clemens",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 144,
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
@@ -133,20 +147,6 @@
         "value": 116,
         "player": "Beau Greaves",
         "vs": "James Wade",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 113,
-        "player": "Adam Sevada",
-        "vs": "Maik Kuivenhoven",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 107,
-        "player": "Maik Kuivenhoven",
-        "vs": "Adam Sevada",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -379,6 +379,28 @@
         "mean_match_avg": 93.24
       },
       {
+        "player": "Gabriel Clemens",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 18,
+        "100s_plus": 16,
+        "best_avg": 89.86,
+        "best_checkout": 152,
+        "mean_match_avg": 89.86
+      },
+      {
+        "player": "Mal Cuming",
+        "matches": 1,
+        "won": 0,
+        "180s": 4,
+        "140s_plus": 12,
+        "100s_plus": 29,
+        "best_avg": 92.18,
+        "best_checkout": 145,
+        "mean_match_avg": 92.18
+      },
+      {
         "player": "Christian Kist",
         "matches": 1,
         "won": 0,
@@ -421,28 +443,6 @@
         "best_avg": 86.42,
         "best_checkout": 85,
         "mean_match_avg": 86.42
-      },
-      {
-        "player": "Tommy Morris",
-        "matches": 1,
-        "won": 0,
-        "180s": 1,
-        "140s_plus": 9,
-        "100s_plus": 24,
-        "best_avg": 91.54,
-        "best_checkout": 96,
-        "mean_match_avg": 91.54
-      },
-      {
-        "player": "Jeffrey de Graaf",
-        "matches": 1,
-        "won": 1,
-        "180s": 1,
-        "140s_plus": 10,
-        "100s_plus": 13,
-        "best_avg": 94.98,
-        "best_checkout": 138,
-        "mean_match_avg": 94.98
       }
     ],
     "players_by_mean_avg": [
@@ -579,6 +579,17 @@
         "mean_match_avg": 92.91
       },
       {
+        "player": "Mal Cuming",
+        "matches": 1,
+        "won": 0,
+        "180s": 4,
+        "140s_plus": 12,
+        "100s_plus": 29,
+        "best_avg": 92.18,
+        "best_checkout": 145,
+        "mean_match_avg": 92.18
+      },
+      {
         "player": "Christian Kist",
         "matches": 1,
         "won": 0,
@@ -599,6 +610,17 @@
         "best_avg": 91.54,
         "best_checkout": 96,
         "mean_match_avg": 91.54
+      },
+      {
+        "player": "Gabriel Clemens",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 18,
+        "100s_plus": 16,
+        "best_avg": 89.86,
+        "best_checkout": 152,
+        "mean_match_avg": 89.86
       },
       {
         "player": "Jack Drayton",
@@ -643,28 +665,6 @@
         "best_avg": 86.42,
         "best_checkout": 85,
         "mean_match_avg": 86.42
-      },
-      {
-        "player": "David Fidler",
-        "matches": 1,
-        "won": 0,
-        "180s": 5,
-        "140s_plus": 9,
-        "100s_plus": 9,
-        "best_avg": 86.31,
-        "best_checkout": 56,
-        "mean_match_avg": 86.31
-      },
-      {
-        "player": "Jeffrey de Zwaan",
-        "matches": 1,
-        "won": 0,
-        "180s": 1,
-        "140s_plus": 5,
-        "100s_plus": 15,
-        "best_avg": 85.27,
-        "best_checkout": 58,
-        "mean_match_avg": 85.27
       }
     ]
   },
@@ -1233,6 +1233,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222430",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Gabriel Clemens",
+      "loser": "Mal Cuming",
+      "score_sets": "3-2",
+      "winner_avg": 89.86,
+      "loser_avg": 92.18,
+      "winner_180s": 4,
+      "loser_180s": 4,
+      "high_checkout": 152,
+      "status": "closed",
+      "start_time": "2026-12-12T22:30:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 89.86,
+        "checkout_percentage": 37.93,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 152,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 18,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 92.18,
+        "checkout_percentage": 35.71,
+        "checkouts": 10,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 145,
+        "scores_100s_plus": 29,
+        "scores_140s_plus": 12,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          3
         ]
       ]
     }
