@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T16:30:16Z",
-  "matches_updated_at": "2026-12-12T16:30:16Z",
+  "generated_at": "2026-12-12T20:30:16Z",
+  "matches_updated_at": "2026-12-12T20:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 8,
+  "match_count": 9,
   "leaders": {
-    "total_180s": 67,
-    "matches_with_stats": 8,
+    "total_180s": 79,
+    "matches_with_stats": 9,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -123,6 +123,20 @@
         "round": "R1"
       },
       {
+        "value": 113,
+        "player": "Adam Sevada",
+        "vs": "Maik Kuivenhoven",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 107,
+        "player": "Maik Kuivenhoven",
+        "vs": "Adam Sevada",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 102,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
@@ -134,20 +148,6 @@
         "player": "Tommy Morris",
         "vs": "Joe Cullen",
         "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 96,
-        "player": "Greg Ritchie",
-        "vs": "Max Hopp",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 96,
-        "player": "Jack Drayton",
-        "vs": "Cameron Menzies",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -181,6 +181,20 @@
         "round": "R1"
       },
       {
+        "value": 6,
+        "player": "Adam Sevada",
+        "vs": "Maik Kuivenhoven",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 6,
+        "player": "Maik Kuivenhoven",
+        "vs": "Adam Sevada",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 5,
         "player": "David Fidler",
         "vs": "Jeffrey de Graaf",
@@ -205,20 +219,6 @@
         "value": 4,
         "player": "Scott Williams",
         "vs": "Jeffrey de Zwaan",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 4,
-        "player": "Jack Drayton",
-        "vs": "Cameron Menzies",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 4,
-        "player": "Callan Rydz",
-        "vs": "Kaya Baysal",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -267,6 +267,28 @@
         "best_avg": 102.1,
         "best_checkout": 89,
         "mean_match_avg": 102.1
+      },
+      {
+        "player": "Adam Sevada",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 10,
+        "100s_plus": 30,
+        "best_avg": 87.51,
+        "best_checkout": 113,
+        "mean_match_avg": 87.51
+      },
+      {
+        "player": "Maik Kuivenhoven",
+        "matches": 1,
+        "won": 0,
+        "180s": 6,
+        "140s_plus": 7,
+        "100s_plus": 25,
+        "best_avg": 83.49,
+        "best_checkout": 107,
+        "mean_match_avg": 83.49
       },
       {
         "player": "David Fidler",
@@ -557,6 +579,17 @@
         "mean_match_avg": 88.57
       },
       {
+        "player": "Adam Sevada",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 10,
+        "100s_plus": 30,
+        "best_avg": 87.51,
+        "best_checkout": 113,
+        "mean_match_avg": 87.51
+      },
+      {
         "player": "David Fidler",
         "matches": 1,
         "won": 0,
@@ -577,6 +610,17 @@
         "best_avg": 85.27,
         "best_checkout": 58,
         "mean_match_avg": 85.27
+      },
+      {
+        "player": "Maik Kuivenhoven",
+        "matches": 1,
+        "won": 0,
+        "180s": 6,
+        "140s_plus": 7,
+        "100s_plus": 25,
+        "best_avg": 83.49,
+        "best_checkout": 107,
+        "mean_match_avg": 83.49
       }
     ]
   },
@@ -990,6 +1034,63 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222416",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Adam Sevada",
+      "loser": "Maik Kuivenhoven",
+      "score_sets": "3-2",
+      "winner_avg": 87.51,
+      "loser_avg": 83.49,
+      "winner_180s": 6,
+      "loser_180s": 6,
+      "high_checkout": 113,
+      "status": "ended",
+      "start_time": "2026-12-12T19:20:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 87.51,
+        "checkout_percentage": 33.33,
+        "checkouts": 13,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 113,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 10,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 83.49,
+        "checkout_percentage": 28.57,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 107,
+        "scores_100s_plus": 25,
+        "scores_140s_plus": 7,
+        "scores_180s": 6
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
