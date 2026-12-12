@@ -1,0 +1,4 @@
+{
+  "_comment": "Map Sportradar names (either 'Last, First' or 'First Last', any case/accents) to the exact name you use downstream. Add entries when the nightly task reports a name it could not match.",
+  "Littler, Luke": "Luke Littler"
+}

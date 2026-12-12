@@ -1,0 +1,25 @@
+# Secrets and local config: never commit
+.env
+*.env
+env
+.env.*
+*.key
+secrets*
+credentials*
+
+# Private notes and assistant context (personal details, Sheet links, task ids)
+darts-stats-implementation-plan.md
+CLAUDE.md
+.claude/
+*.md
+!README.md
+
+# Local state, raw API dumps, scratch
+state/
+*.log
+*.tmp
+last_season_summaries.json
+calls.json
+__pycache__/
+*.pyc
+.venv/

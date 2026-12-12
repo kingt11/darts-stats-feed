@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the darts collector after each session (ET)
+
+[Timer]
+# Evening session ends ~6:30 PM ET; second pass before the 10:33 PM nightly Claude task.
+OnCalendar=*-12,01-* 19:30:00 America/New_York
+OnCalendar=*-12,01-* 22:00:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

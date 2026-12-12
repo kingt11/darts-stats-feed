@@ -1,0 +1,7 @@
+[Unit]
+Description=Sportradar darts stats -> stats.json (PDC Worlds)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/projects/darts_stats/collector/darts_collector.py run
