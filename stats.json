@@ -1,0 +1,803 @@
+{
+  "generated_at": "2026-12-12T14:34:11Z",
+  "matches_updated_at": "2026-12-12T14:34:11Z",
+  "source": "sportradar",
+  "tournament": "PDC World Darts Championship 2026/27",
+  "match_count": 6,
+  "leaders": {
+    "total_180s": 47,
+    "matches_with_stats": 6,
+    "highest_match_averages": [
+      {
+        "value": 102.1,
+        "player": "Luke Littler",
+        "vs": "Christian Kist",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 97.73,
+        "player": "Max Hopp",
+        "vs": "Greg Ritchie",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 96.96,
+        "player": "Joe Cullen",
+        "vs": "Tommy Morris",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 94.98,
+        "player": "Jeffrey de Graaf",
+        "vs": "David Fidler",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 93.94,
+        "player": "Greg Ritchie",
+        "vs": "Max Hopp",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 93.59,
+        "player": "Scott Williams",
+        "vs": "Jeffrey de Zwaan",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 91.75,
+        "player": "Christian Kist",
+        "vs": "Luke Littler",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 91.54,
+        "player": "Tommy Morris",
+        "vs": "Joe Cullen",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 89.84,
+        "player": "Jack Drayton",
+        "vs": "Cameron Menzies",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 88.57,
+        "player": "Cameron Menzies",
+        "vs": "Jack Drayton",
+        "date": "2026-12-12",
+        "round": "R1"
+      }
+    ],
+    "highest_checkouts": [
+      {
+        "value": 170,
+        "player": "Scott Williams",
+        "vs": "Jeffrey de Zwaan",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 155,
+        "player": "Max Hopp",
+        "vs": "Greg Ritchie",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 144,
+        "player": "Joe Cullen",
+        "vs": "Tommy Morris",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 138,
+        "player": "Jeffrey de Graaf",
+        "vs": "David Fidler",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 96,
+        "player": "Tommy Morris",
+        "vs": "Joe Cullen",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 96,
+        "player": "Greg Ritchie",
+        "vs": "Max Hopp",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 96,
+        "player": "Jack Drayton",
+        "vs": "Cameron Menzies",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 89,
+        "player": "Luke Littler",
+        "vs": "Christian Kist",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 80,
+        "player": "Cameron Menzies",
+        "vs": "Jack Drayton",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 72,
+        "player": "Christian Kist",
+        "vs": "Luke Littler",
+        "date": "2026-12-11",
+        "round": "R1"
+      }
+    ],
+    "most_180s_in_a_match": [
+      {
+        "value": 8,
+        "player": "Greg Ritchie",
+        "vs": "Max Hopp",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 7,
+        "player": "Max Hopp",
+        "vs": "Greg Ritchie",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 6,
+        "player": "Luke Littler",
+        "vs": "Christian Kist",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 5,
+        "player": "David Fidler",
+        "vs": "Jeffrey de Graaf",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 5,
+        "player": "Cameron Menzies",
+        "vs": "Jack Drayton",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 4,
+        "player": "Scott Williams",
+        "vs": "Jeffrey de Zwaan",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 4,
+        "player": "Jack Drayton",
+        "vs": "Cameron Menzies",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 3,
+        "player": "Christian Kist",
+        "vs": "Luke Littler",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 2,
+        "player": "Joe Cullen",
+        "vs": "Tommy Morris",
+        "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 1,
+        "player": "Tommy Morris",
+        "vs": "Joe Cullen",
+        "date": "2026-12-11",
+        "round": "R1"
+      }
+    ],
+    "players_by_180s": [
+      {
+        "player": "Greg Ritchie",
+        "matches": 1,
+        "won": 0,
+        "180s": 8,
+        "140s_plus": 14,
+        "100s_plus": 14,
+        "best_avg": 93.94,
+        "best_checkout": 96,
+        "mean_match_avg": 93.94
+      },
+      {
+        "player": "Max Hopp",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 11,
+        "100s_plus": 27,
+        "best_avg": 97.73,
+        "best_checkout": 155,
+        "mean_match_avg": 97.73
+      },
+      {
+        "player": "Luke Littler",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 7,
+        "100s_plus": 12,
+        "best_avg": 102.1,
+        "best_checkout": 89,
+        "mean_match_avg": 102.1
+      },
+      {
+        "player": "David Fidler",
+        "matches": 1,
+        "won": 0,
+        "180s": 5,
+        "140s_plus": 9,
+        "100s_plus": 9,
+        "best_avg": 86.31,
+        "best_checkout": 56,
+        "mean_match_avg": 86.31
+      },
+      {
+        "player": "Cameron Menzies",
+        "matches": 1,
+        "won": 0,
+        "180s": 5,
+        "140s_plus": 6,
+        "100s_plus": 16,
+        "best_avg": 88.57,
+        "best_checkout": 80,
+        "mean_match_avg": 88.57
+      },
+      {
+        "player": "Scott Williams",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 5,
+        "100s_plus": 19,
+        "best_avg": 93.59,
+        "best_checkout": 170,
+        "mean_match_avg": 93.59
+      },
+      {
+        "player": "Jack Drayton",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 7,
+        "100s_plus": 19,
+        "best_avg": 89.84,
+        "best_checkout": 96,
+        "mean_match_avg": 89.84
+      },
+      {
+        "player": "Christian Kist",
+        "matches": 1,
+        "won": 0,
+        "180s": 3,
+        "140s_plus": 6,
+        "100s_plus": 17,
+        "best_avg": 91.75,
+        "best_checkout": 72,
+        "mean_match_avg": 91.75
+      },
+      {
+        "player": "Joe Cullen",
+        "matches": 1,
+        "won": 1,
+        "180s": 2,
+        "140s_plus": 8,
+        "100s_plus": 24,
+        "best_avg": 96.96,
+        "best_checkout": 144,
+        "mean_match_avg": 96.96
+      },
+      {
+        "player": "Tommy Morris",
+        "matches": 1,
+        "won": 0,
+        "180s": 1,
+        "140s_plus": 9,
+        "100s_plus": 24,
+        "best_avg": 91.54,
+        "best_checkout": 96,
+        "mean_match_avg": 91.54
+      },
+      {
+        "player": "Jeffrey de Graaf",
+        "matches": 1,
+        "won": 1,
+        "180s": 1,
+        "140s_plus": 10,
+        "100s_plus": 13,
+        "best_avg": 94.98,
+        "best_checkout": 138,
+        "mean_match_avg": 94.98
+      },
+      {
+        "player": "Jeffrey de Zwaan",
+        "matches": 1,
+        "won": 0,
+        "180s": 1,
+        "140s_plus": 5,
+        "100s_plus": 15,
+        "best_avg": 85.27,
+        "best_checkout": 58,
+        "mean_match_avg": 85.27
+      }
+    ],
+    "players_by_mean_avg": [
+      {
+        "player": "Luke Littler",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 7,
+        "100s_plus": 12,
+        "best_avg": 102.1,
+        "best_checkout": 89,
+        "mean_match_avg": 102.1
+      },
+      {
+        "player": "Max Hopp",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 11,
+        "100s_plus": 27,
+        "best_avg": 97.73,
+        "best_checkout": 155,
+        "mean_match_avg": 97.73
+      },
+      {
+        "player": "Joe Cullen",
+        "matches": 1,
+        "won": 1,
+        "180s": 2,
+        "140s_plus": 8,
+        "100s_plus": 24,
+        "best_avg": 96.96,
+        "best_checkout": 144,
+        "mean_match_avg": 96.96
+      },
+      {
+        "player": "Jeffrey de Graaf",
+        "matches": 1,
+        "won": 1,
+        "180s": 1,
+        "140s_plus": 10,
+        "100s_plus": 13,
+        "best_avg": 94.98,
+        "best_checkout": 138,
+        "mean_match_avg": 94.98
+      },
+      {
+        "player": "Greg Ritchie",
+        "matches": 1,
+        "won": 0,
+        "180s": 8,
+        "140s_plus": 14,
+        "100s_plus": 14,
+        "best_avg": 93.94,
+        "best_checkout": 96,
+        "mean_match_avg": 93.94
+      },
+      {
+        "player": "Scott Williams",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 5,
+        "100s_plus": 19,
+        "best_avg": 93.59,
+        "best_checkout": 170,
+        "mean_match_avg": 93.59
+      },
+      {
+        "player": "Christian Kist",
+        "matches": 1,
+        "won": 0,
+        "180s": 3,
+        "140s_plus": 6,
+        "100s_plus": 17,
+        "best_avg": 91.75,
+        "best_checkout": 72,
+        "mean_match_avg": 91.75
+      },
+      {
+        "player": "Tommy Morris",
+        "matches": 1,
+        "won": 0,
+        "180s": 1,
+        "140s_plus": 9,
+        "100s_plus": 24,
+        "best_avg": 91.54,
+        "best_checkout": 96,
+        "mean_match_avg": 91.54
+      },
+      {
+        "player": "Jack Drayton",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 7,
+        "100s_plus": 19,
+        "best_avg": 89.84,
+        "best_checkout": 96,
+        "mean_match_avg": 89.84
+      },
+      {
+        "player": "Cameron Menzies",
+        "matches": 1,
+        "won": 0,
+        "180s": 5,
+        "140s_plus": 6,
+        "100s_plus": 16,
+        "best_avg": 88.57,
+        "best_checkout": 80,
+        "mean_match_avg": 88.57
+      },
+      {
+        "player": "David Fidler",
+        "matches": 1,
+        "won": 0,
+        "180s": 5,
+        "140s_plus": 9,
+        "100s_plus": 9,
+        "best_avg": 86.31,
+        "best_checkout": 56,
+        "mean_match_avg": 86.31
+      },
+      {
+        "player": "Jeffrey de Zwaan",
+        "matches": 1,
+        "won": 0,
+        "180s": 1,
+        "140s_plus": 5,
+        "100s_plus": 15,
+        "best_avg": 85.27,
+        "best_checkout": 58,
+        "mean_match_avg": 85.27
+      }
+    ]
+  },
+  "matches": [
+    {
+      "sport_event_id": "sr:sport_event:77222424",
+      "date": "2026-12-11",
+      "round": "R1",
+      "winner": "Joe Cullen",
+      "loser": "Tommy Morris",
+      "score_sets": "3-1",
+      "winner_avg": 96.96,
+      "loser_avg": 91.54,
+      "winner_180s": 2,
+      "loser_180s": 1,
+      "high_checkout": 144,
+      "status": "closed",
+      "start_time": "2026-12-11T19:20:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.96,
+        "checkout_percentage": 41.67,
+        "checkouts": 10,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 144,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 8,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 91.54,
+        "checkout_percentage": 23.81,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 96,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 9,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222280",
+      "date": "2026-12-11",
+      "round": "R1",
+      "winner": "Max Hopp",
+      "loser": "Greg Ritchie",
+      "score_sets": "3-2",
+      "winner_avg": 97.73,
+      "loser_avg": 93.94,
+      "winner_180s": 7,
+      "loser_180s": 8,
+      "high_checkout": 155,
+      "status": "closed",
+      "start_time": "2026-12-11T20:10:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 97.73,
+        "checkout_percentage": 78.57,
+        "checkouts": 11,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 155,
+        "scores_100s_plus": 27,
+        "scores_140s_plus": 11,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 93.94,
+        "checkout_percentage": 28.57,
+        "checkouts": 8,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 96,
+        "scores_100s_plus": 14,
+        "scores_140s_plus": 14,
+        "scores_180s": 8
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222414",
+      "date": "2026-12-11",
+      "round": "R1",
+      "winner": "Luke Littler",
+      "loser": "Christian Kist",
+      "score_sets": "3-0",
+      "winner_avg": 102.1,
+      "loser_avg": 91.75,
+      "winner_180s": 6,
+      "loser_180s": 3,
+      "high_checkout": 89,
+      "status": "closed",
+      "start_time": "2026-12-11T21:20:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 102.1,
+        "checkout_percentage": 64.29,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 89,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 7,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 91.75,
+        "checkout_percentage": 30,
+        "checkouts": 3,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 72,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 6,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222380",
+      "date": "2026-12-11",
+      "round": "R1",
+      "winner": "Jeffrey de Graaf",
+      "loser": "David Fidler",
+      "score_sets": "3-0",
+      "winner_avg": 94.98,
+      "loser_avg": 86.31,
+      "winner_180s": 1,
+      "loser_180s": 5,
+      "high_checkout": 138,
+      "status": "closed",
+      "start_time": "2026-12-11T22:05:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 94.98,
+        "checkout_percentage": 69.23,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 138,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 10,
+        "scores_180s": 1
+      },
+      "loser_stats": {
+        "average_3_darts": 86.31,
+        "checkout_percentage": 36.36,
+        "checkouts": 4,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 56,
+        "scores_100s_plus": 9,
+        "scores_140s_plus": 9,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222426",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Scott Williams",
+      "loser": "Jeffrey de Zwaan",
+      "score_sets": "3-0",
+      "winner_avg": 93.59,
+      "loser_avg": 85.27,
+      "winner_180s": 4,
+      "loser_180s": 1,
+      "high_checkout": 170,
+      "status": "closed",
+      "start_time": "2026-12-12T12:50:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.59,
+        "checkout_percentage": 50,
+        "checkouts": 9,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 170,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 5,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 85.27,
+        "checkout_percentage": 33.33,
+        "checkouts": 3,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 58,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 5,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222378",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Jack Drayton",
+      "loser": "Cameron Menzies",
+      "score_sets": "3-0",
+      "winner_avg": 89.84,
+      "loser_avg": 88.57,
+      "winner_180s": 4,
+      "loser_180s": 5,
+      "high_checkout": 96,
+      "status": "closed",
+      "start_time": "2026-12-12T13:35:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 89.84,
+        "checkout_percentage": 39.13,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 96,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 7,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 88.57,
+        "checkout_percentage": 19.05,
+        "checkouts": 4,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 80,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 6,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  ]
+}
