@@ -332,7 +332,7 @@ def run(cfg, force=False):
         log("no play scheduled today (Christmas break or after the final); skipping")
         return
     season = cfg.get("SEASON_ID")
-    repo = Path(cfg.get("REPO_DIR", ""))
+    repo = Path(os.path.expanduser(cfg.get("REPO_DIR", "")))
     if not season or not (repo / ".git").exists():
         log("SEASON_ID and REPO_DIR (a git checkout) must be set; run `probe` first")
         sys.exit(EXIT_CONFIG)
