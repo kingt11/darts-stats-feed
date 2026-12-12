@@ -73,20 +73,21 @@ def fmt(v, nd=2):
 
 def highlights(m, prev_leaders):
     out = []
-    best_avg = max((x["value"] for x in prev_leaders.get("highest_match_averages", [])), default=0)
-    best_hc = max((x["value"] for x in prev_leaders.get("highest_checkouts", [])), default=0)
-    for side in ("winner", "loser"):
-        s = m.get(f"{side}_stats") or {}
-        p = m[side]
-        a, hc, n180 = s.get("average_3_darts"), s.get("highest_checkout"), s.get("scores_180s")
-        if a is not None and a > best_avg:
-            out.append(f"🏆 New tournament-best average: {p} {a:.2f}")
-        elif a is not None and a >= 100:
-            out.append(f"💯 {p} averaged {a:.2f}")
-        if hc and hc > best_hc:
-            out.append(f"🏆 New tournament-best checkout: {p} {hc}")
-        elif hc and hc >= 150:
-            out.append(f"🔥 {p} checked out {hc}")
+    best = {
+        "average_3_darts": max((x["value"] for x in prev_leaders.get("highest_match_averages", [])), default=0),
+        "highest_checkout": max((x["value"] for x in prev_leaders.get("highest_checkouts", [])), default=0),
+    }
+    sides = [(m[side], m.get(f"{side}_stats") or {}, side) for side in ("winner", "loser")]
+    for key, label, fmt_v, good in (("average_3_darts", "average", lambda v: f"{v:.2f}", 100),
+                                    ("highest_checkout", "checkout", str, 150)):
+        vals = sorted(((s.get(key), p) for p, s, _ in sides if s.get(key)), reverse=True)
+        for i, (v, p) in enumerate(vals):
+            if i == 0 and v > best[key]:  # only the higher value in this match can be a record
+                out.append(f"🏆 New tournament-best {label}: {p} {fmt_v(v)}")
+            elif v >= good:
+                out.append(("💯 " if key == "average_3_darts" else "🔥 ") + f"{p} {'averaged' if key == 'average_3_darts' else 'checked out'} {fmt_v(v)}")
+    for p, s, side in sides:
+        n180 = s.get("scores_180s")
         if n180 and n180 >= 8:
             out.append(f"🎯 {p} hit {n180} 180s" + (" in defeat" if side == "loser" else ""))
     return out
@@ -113,24 +114,50 @@ def card(m, bets, prev_leaders):
     ws, ls = m.get("winner_stats") or {}, m.get("loser_stats") or {}
     legs = " · ".join(f"{a}-{b}" for a, b in (m.get("sets") or []))
 
-    def pair(key, nd=2):
-        return f"{fmt(ws.get(key), nd)} / {fmt(ls.get(key), nd)}"
-
-    desc = "\n".join(mine + hl + ([f"Sets: {legs}"] if legs else []))
+    desc = "\n".join(mine + hl + ([f"Sets (legs, {short(m['winner'])} first): {legs}"] if legs else []))
+    desc += "\n" + stat_table(m, ws, ls)
     return {
         "title": f"{m['round']} · {m['winner']} {m['score_sets']} {m['loser']}",
         "description": desc,
         "color": color,
-        "fields": [
-            {"name": "3-dart avg", "value": pair("average_3_darts"), "inline": True},
-            {"name": "180s", "value": pair("scores_180s", 0), "inline": True},
-            {"name": "140+", "value": pair("scores_140s_plus", 0), "inline": True},
-            {"name": "High checkout", "value": pair("highest_checkout", 0), "inline": True},
-            {"name": "Checkout %", "value": pair("checkout_percentage"), "inline": True},
-            {"name": "100+ checkouts", "value": pair("checkouts_100s_plus", 0), "inline": True},
-        ],
-        "footer": {"text": "winner / loser · Sportradar"},
+        "footer": {"text": "Sportradar"},
     }
+
+
+def short(name, width=10):
+    """Surname for a column header: 'Jeffrey de Zwaan' -> 'de Zwaan'."""
+    parts = name.split()
+    sur = " ".join(parts[1:]) if len(parts) > 1 else name
+    return sur if len(sur) <= width else sur[: width - 1] + "."
+
+
+STAT_ROWS = [
+    ("3-dart avg", "average_3_darts", 2),
+    ("180s", "scores_180s", 0),
+    ("140+", "scores_140s_plus", 0),
+    ("100+", "scores_100s_plus", 0),
+    ("High finish", "highest_checkout", 0),
+    ("Checkout %", "checkout_percentage", 1),
+    ("Ton+ finish", "checkouts_100s_plus", 0),
+]
+
+
+def stat_table(m, ws, ls):
+    """Monospace table, one column per player, so each number sits under its player (same on phone and desktop)."""
+    lw, cw = 11, 10
+    lines = [f"{'':<{lw}} {short(m['winner']):>{cw}} {short(m['loser']):>{cw}}"]
+    for label, key, nd in STAT_ROWS:
+        a, b = ws.get(key), ls.get(key)
+        if a is None and b is None:
+            continue
+        lines.append(f"{label:<{lw}} {fmt_n(a, nd):>{cw}} {fmt_n(b, nd):>{cw}}")
+    return "```\n" + "\n".join(lines) + "\n```"
+
+
+def fmt_n(v, nd):
+    if v is None:
+        return "–"
+    return f"{v:.{nd}f}" if nd else str(int(v))
 
 
 def wrap_card(key, matches, leaders):
