@@ -162,7 +162,7 @@ def post(url, embeds, dry):
         print(json.dumps(embeds, indent=1, ensure_ascii=False))
         return
     for _ in range(3):
-        r = requests.post(url, params={"wait": "true"}, json={"username": "Ally Pally Bot", "embeds": embeds}, timeout=20)
+        r = requests.post(url, params={"wait": "true"}, json={"embeds": embeds}, timeout=20)
         if r.status_code == 429:
             time.sleep(float(r.json().get("retry_after", 2)))
             continue
