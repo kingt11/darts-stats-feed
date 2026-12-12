@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T15:15:16Z",
-  "matches_updated_at": "2026-12-12T15:15:16Z",
+  "generated_at": "2026-12-12T16:30:16Z",
+  "matches_updated_at": "2026-12-12T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 7,
+  "match_count": 8,
   "leaders": {
-    "total_180s": 53,
-    "matches_with_stats": 7,
+    "total_180s": 67,
+    "matches_with_stats": 8,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -27,6 +27,13 @@
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
         "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 95.55,
+        "player": "Wessel Nijman",
+        "vs": "Jamai van den Herik",
+        "date": "2026-12-12",
         "round": "R1"
       },
       {
@@ -58,24 +65,17 @@
         "round": "R1"
       },
       {
-        "value": 92.91,
-        "player": "Kaya Baysal",
-        "vs": "Callan Rydz",
+        "value": 93.05,
+        "player": "Jamai van den Herik",
+        "vs": "Wessel Nijman",
         "date": "2026-12-12",
         "round": "R1"
       },
       {
-        "value": 91.75,
-        "player": "Christian Kist",
-        "vs": "Luke Littler",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 91.54,
-        "player": "Tommy Morris",
-        "vs": "Joe Cullen",
-        "date": "2026-12-11",
+        "value": 92.91,
+        "player": "Kaya Baysal",
+        "vs": "Callan Rydz",
+        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -102,6 +102,13 @@
         "round": "R1"
       },
       {
+        "value": 144,
+        "player": "Wessel Nijman",
+        "vs": "Jamai van den Herik",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 138,
         "player": "Jeffrey de Graaf",
         "vs": "David Fidler",
@@ -112,6 +119,13 @@
         "value": 132,
         "player": "Callan Rydz",
         "vs": "Kaya Baysal",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 102,
+        "player": "Jamai van den Herik",
+        "vs": "Wessel Nijman",
         "date": "2026-12-12",
         "round": "R1"
       },
@@ -135,23 +149,16 @@
         "vs": "Cameron Menzies",
         "date": "2026-12-12",
         "round": "R1"
-      },
-      {
-        "value": 90,
-        "player": "Kaya Baysal",
-        "vs": "Callan Rydz",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 89,
-        "player": "Luke Littler",
-        "vs": "Christian Kist",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "most_180s_in_a_match": [
+      {
+        "value": 9,
+        "player": "Jamai van den Herik",
+        "vs": "Wessel Nijman",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
       {
         "value": 8,
         "player": "Greg Ritchie",
@@ -188,6 +195,13 @@
         "round": "R1"
       },
       {
+        "value": 5,
+        "player": "Wessel Nijman",
+        "vs": "Jamai van den Herik",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 4,
         "player": "Scott Williams",
         "vs": "Jeffrey de Zwaan",
@@ -207,23 +221,20 @@
         "vs": "Kaya Baysal",
         "date": "2026-12-12",
         "round": "R1"
-      },
-      {
-        "value": 3,
-        "player": "Christian Kist",
-        "vs": "Luke Littler",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 2,
-        "player": "Joe Cullen",
-        "vs": "Tommy Morris",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "players_by_180s": [
+      {
+        "player": "Jamai van den Herik",
+        "matches": 1,
+        "won": 0,
+        "180s": 9,
+        "140s_plus": 11,
+        "100s_plus": 22,
+        "best_avg": 93.05,
+        "best_checkout": 102,
+        "mean_match_avg": 93.05
+      },
       {
         "player": "Greg Ritchie",
         "matches": 1,
@@ -278,6 +289,17 @@
         "best_avg": 88.57,
         "best_checkout": 80,
         "mean_match_avg": 88.57
+      },
+      {
+        "player": "Wessel Nijman",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 14,
+        "100s_plus": 23,
+        "best_avg": 95.55,
+        "best_checkout": 144,
+        "mean_match_avg": 95.55
       },
       {
         "player": "Scott Williams",
@@ -414,6 +436,17 @@
         "mean_match_avg": 96.96
       },
       {
+        "player": "Wessel Nijman",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 14,
+        "100s_plus": 23,
+        "best_avg": 95.55,
+        "best_checkout": 144,
+        "mean_match_avg": 95.55
+      },
+      {
         "player": "Jeffrey de Graaf",
         "matches": 1,
         "won": 1,
@@ -456,6 +489,17 @@
         "best_avg": 93.24,
         "best_checkout": 132,
         "mean_match_avg": 93.24
+      },
+      {
+        "player": "Jamai van den Herik",
+        "matches": 1,
+        "won": 0,
+        "180s": 9,
+        "140s_plus": 11,
+        "100s_plus": 22,
+        "best_avg": 93.05,
+        "best_checkout": 102,
+        "mean_match_avg": 93.05
       },
       {
         "player": "Kaya Baysal",
@@ -855,7 +899,7 @@
       "winner_180s": 4,
       "loser_180s": 2,
       "high_checkout": 132,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-12T14:35:00+00:00",
       "winner_stats": {
         "average_3_darts": 93.24,
@@ -889,6 +933,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222278",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Wessel Nijman",
+      "loser": "Jamai van den Herik",
+      "score_sets": "3-2",
+      "winner_avg": 95.55,
+      "loser_avg": 93.05,
+      "winner_180s": 5,
+      "loser_180s": 9,
+      "high_checkout": 144,
+      "status": "closed",
+      "start_time": "2026-12-12T15:25:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 95.55,
+        "checkout_percentage": 57.89,
+        "checkouts": 11,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 144,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 14,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 93.05,
+        "checkout_percentage": 57.14,
+        "checkouts": 8,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 102,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 11,
+        "scores_180s": 9
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
