@@ -1,0 +1,8 @@
+[Unit]
+Description=Darts live Discord updates (PDC Worlds)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/darts_stats/collector
+ExecStart=/usr/bin/python3 %h/projects/darts_stats/collector/live.py

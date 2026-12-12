@@ -1,0 +1,9 @@
+[Unit]
+Description=Check for finished darts matches every 15 minutes (polls the API only while a match is due or live)
+
+[Timer]
+OnCalendar=*-12,01-* *:00/15:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target
