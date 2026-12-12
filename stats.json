@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T14:47:48Z",
-  "matches_updated_at": "2026-12-12T14:34:11Z",
+  "generated_at": "2026-12-12T15:15:16Z",
+  "matches_updated_at": "2026-12-12T15:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 6,
+  "match_count": 7,
   "leaders": {
-    "total_180s": 47,
-    "matches_with_stats": 6,
+    "total_180s": 53,
+    "matches_with_stats": 7,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -51,6 +51,20 @@
         "round": "R1"
       },
       {
+        "value": 93.24,
+        "player": "Callan Rydz",
+        "vs": "Kaya Baysal",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 92.91,
+        "player": "Kaya Baysal",
+        "vs": "Callan Rydz",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 91.75,
         "player": "Christian Kist",
         "vs": "Luke Littler",
@@ -62,20 +76,6 @@
         "player": "Tommy Morris",
         "vs": "Joe Cullen",
         "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 89.84,
-        "player": "Jack Drayton",
-        "vs": "Cameron Menzies",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 88.57,
-        "player": "Cameron Menzies",
-        "vs": "Jack Drayton",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -109,6 +109,13 @@
         "round": "R1"
       },
       {
+        "value": 132,
+        "player": "Callan Rydz",
+        "vs": "Kaya Baysal",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 96,
         "player": "Tommy Morris",
         "vs": "Joe Cullen",
@@ -130,23 +137,16 @@
         "round": "R1"
       },
       {
-        "value": 89,
-        "player": "Luke Littler",
-        "vs": "Christian Kist",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 80,
-        "player": "Cameron Menzies",
-        "vs": "Jack Drayton",
+        "value": 90,
+        "player": "Kaya Baysal",
+        "vs": "Callan Rydz",
         "date": "2026-12-12",
         "round": "R1"
       },
       {
-        "value": 72,
-        "player": "Christian Kist",
-        "vs": "Luke Littler",
+        "value": 89,
+        "player": "Luke Littler",
+        "vs": "Christian Kist",
         "date": "2026-12-11",
         "round": "R1"
       }
@@ -202,6 +202,13 @@
         "round": "R1"
       },
       {
+        "value": 4,
+        "player": "Callan Rydz",
+        "vs": "Kaya Baysal",
+        "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
         "value": 3,
         "player": "Christian Kist",
         "vs": "Luke Littler",
@@ -212,13 +219,6 @@
         "value": 2,
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 1,
-        "player": "Tommy Morris",
-        "vs": "Joe Cullen",
         "date": "2026-12-11",
         "round": "R1"
       }
@@ -302,6 +302,17 @@
         "mean_match_avg": 89.84
       },
       {
+        "player": "Callan Rydz",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 8,
+        "100s_plus": 13,
+        "best_avg": 93.24,
+        "best_checkout": 132,
+        "mean_match_avg": 93.24
+      },
+      {
         "player": "Christian Kist",
         "matches": 1,
         "won": 0,
@@ -322,6 +333,17 @@
         "best_avg": 96.96,
         "best_checkout": 144,
         "mean_match_avg": 96.96
+      },
+      {
+        "player": "Kaya Baysal",
+        "matches": 1,
+        "won": 0,
+        "180s": 2,
+        "140s_plus": 9,
+        "100s_plus": 12,
+        "best_avg": 92.91,
+        "best_checkout": 90,
+        "mean_match_avg": 92.91
       },
       {
         "player": "Tommy Morris",
@@ -423,6 +445,28 @@
         "best_avg": 93.59,
         "best_checkout": 170,
         "mean_match_avg": 93.59
+      },
+      {
+        "player": "Callan Rydz",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 8,
+        "100s_plus": 13,
+        "best_avg": 93.24,
+        "best_checkout": 132,
+        "mean_match_avg": 93.24
+      },
+      {
+        "player": "Kaya Baysal",
+        "matches": 1,
+        "won": 0,
+        "180s": 2,
+        "140s_plus": 9,
+        "100s_plus": 12,
+        "best_avg": 92.91,
+        "best_checkout": 90,
+        "mean_match_avg": 92.91
       },
       {
         "player": "Christian Kist",
@@ -796,6 +840,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222376",
+      "date": "2026-12-12",
+      "round": "R1",
+      "winner": "Callan Rydz",
+      "loser": "Kaya Baysal",
+      "score_sets": "3-0",
+      "winner_avg": 93.24,
+      "loser_avg": 92.91,
+      "winner_180s": 4,
+      "loser_180s": 2,
+      "high_checkout": 132,
+      "status": "ended",
+      "start_time": "2026-12-12T14:35:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.24,
+        "checkout_percentage": 50,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 132,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 8,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 92.91,
+        "checkout_percentage": 45.45,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 90,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 9,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
