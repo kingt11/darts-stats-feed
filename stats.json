@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T22:00:16Z",
-  "matches_updated_at": "2026-12-13T22:00:16Z",
+  "generated_at": "2026-12-13T22:45:16Z",
+  "matches_updated_at": "2026-12-13T22:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 19,
+  "match_count": 20,
   "leaders": {
-    "total_180s": 139,
-    "matches_with_stats": 19,
+    "total_180s": 144,
+    "matches_with_stats": 20,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -401,6 +401,17 @@
         "mean_match_avg": 91.98
       },
       {
+        "player": "Gary Anderson",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 8,
+        "100s_plus": 8,
+        "best_avg": 93.94,
+        "best_checkout": 80,
+        "mean_match_avg": 93.94
+      },
+      {
         "player": "Scott Williams",
         "matches": 1,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 93.24,
         "best_checkout": 132,
         "mean_match_avg": 93.24
-      },
-      {
-        "player": "Gabriel Clemens",
-        "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 18,
-        "100s_plus": 16,
-        "best_avg": 89.86,
-        "best_checkout": 152,
-        "mean_match_avg": 89.86
       }
     ],
     "players_by_mean_avg": [
@@ -590,6 +590,17 @@
         "mean_match_avg": 93.94
       },
       {
+        "player": "Gary Anderson",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 8,
+        "100s_plus": 8,
+        "best_avg": 93.94,
+        "best_checkout": 80,
+        "mean_match_avg": 93.94
+      },
+      {
         "player": "Scott Williams",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 91.98,
         "best_checkout": 100,
         "mean_match_avg": 91.98
-      },
-      {
-        "player": "Christian Kist",
-        "matches": 1,
-        "won": 0,
-        "180s": 3,
-        "140s_plus": 6,
-        "100s_plus": 17,
-        "best_avg": 91.75,
-        "best_checkout": 72,
-        "mean_match_avg": 91.75
       }
     ]
   },
@@ -1635,6 +1635,55 @@
         "highest_checkout": 0,
         "scores_100s_plus": 13,
         "scores_140s_plus": 1,
+        "scores_180s": 0
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222498",
+      "date": "2026-12-13",
+      "round": "R1",
+      "winner": "Gary Anderson",
+      "loser": "Jurjen van der Velde",
+      "score_sets": "3-0",
+      "winner_avg": 93.94,
+      "loser_avg": 77.89,
+      "winner_180s": 5,
+      "loser_180s": 0,
+      "high_checkout": 80,
+      "status": "closed",
+      "start_time": "2026-12-13T22:00:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.94,
+        "checkout_percentage": 40.91,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 80,
+        "scores_100s_plus": 8,
+        "scores_140s_plus": 8,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 77.89,
+        "checkout_percentage": 0,
+        "checkouts": 0,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 0,
+        "scores_100s_plus": 4,
+        "scores_140s_plus": 3,
         "scores_180s": 0
       },
       "sets": [
