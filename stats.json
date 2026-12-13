@@ -1,18 +1,25 @@
 {
-  "generated_at": "2026-12-13T13:45:16Z",
-  "matches_updated_at": "2026-12-13T13:45:16Z",
+  "generated_at": "2026-12-13T14:30:16Z",
+  "matches_updated_at": "2026-12-13T14:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 13,
+  "match_count": 14,
   "leaders": {
-    "total_180s": 108,
-    "matches_with_stats": 13,
+    "total_180s": 114,
+    "matches_with_stats": 14,
     "highest_match_averages": [
       {
         "value": 102.1,
         "player": "Luke Littler",
         "vs": "Christian Kist",
         "date": "2026-12-11",
+        "round": "R1"
+      },
+      {
+        "value": 100.1,
+        "player": "Connor Scutt",
+        "vs": "Carl Wilson",
+        "date": "2026-12-13",
         "round": "R1"
       },
       {
@@ -70,13 +77,6 @@
         "vs": "Max Hopp",
         "date": "2026-12-11",
         "round": "R1"
-      },
-      {
-        "value": 93.59,
-        "player": "Scott Williams",
-        "vs": "Jeffrey de Zwaan",
-        "date": "2026-12-12",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -85,6 +85,13 @@
         "player": "Scott Williams",
         "vs": "Jeffrey de Zwaan",
         "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 167,
+        "player": "Connor Scutt",
+        "vs": "Carl Wilson",
+        "date": "2026-12-13",
         "round": "R1"
       },
       {
@@ -141,13 +148,6 @@
         "player": "Ian White",
         "vs": "Kam Weng Cheng",
         "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 120,
-        "player": "James Wade",
-        "vs": "Beau Greaves",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -357,6 +357,17 @@
         "mean_match_avg": 96.39
       },
       {
+        "player": "Connor Scutt",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 11,
+        "100s_plus": 19,
+        "best_avg": 100.1,
+        "best_checkout": 167,
+        "mean_match_avg": 100.1
+      },
+      {
         "player": "Scott Williams",
         "matches": 1,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 96.96,
         "best_checkout": 144,
         "mean_match_avg": 96.96
-      },
-      {
-        "player": "Kaya Baysal",
-        "matches": 1,
-        "won": 0,
-        "180s": 2,
-        "140s_plus": 9,
-        "100s_plus": 12,
-        "best_avg": 92.91,
-        "best_checkout": 90,
-        "mean_match_avg": 92.91
       }
     ],
     "players_by_mean_avg": [
@@ -456,6 +456,17 @@
         "best_avg": 102.1,
         "best_checkout": 89,
         "mean_match_avg": 102.1
+      },
+      {
+        "player": "Connor Scutt",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 11,
+        "100s_plus": 19,
+        "best_avg": 100.1,
+        "best_checkout": 167,
+        "mean_match_avg": 100.1
       },
       {
         "player": "Max Hopp",
@@ -654,17 +665,6 @@
         "best_avg": 88.57,
         "best_checkout": 80,
         "mean_match_avg": 88.57
-      },
-      {
-        "player": "Adam Sevada",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 10,
-        "100s_plus": 30,
-        "best_avg": 87.51,
-        "best_checkout": 113,
-        "mean_match_avg": 87.51
       }
     ]
   },
@@ -1339,6 +1339,59 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222434",
+      "date": "2026-12-13",
+      "round": "R1",
+      "winner": "Connor Scutt",
+      "loser": "Carl Wilson",
+      "score_sets": "3-1",
+      "winner_avg": 100.1,
+      "loser_avg": 80.76,
+      "winner_180s": 5,
+      "loser_180s": 1,
+      "high_checkout": 167,
+      "status": "closed",
+      "start_time": "2026-12-13T13:45:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 100.1,
+        "checkout_percentage": 39.13,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 11,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 80.76,
+        "checkout_percentage": 33.33,
+        "checkouts": 4,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 60,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 4,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
