@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T14:30:16Z",
-  "matches_updated_at": "2026-12-13T14:30:16Z",
+  "generated_at": "2026-12-13T15:30:15Z",
+  "matches_updated_at": "2026-12-13T15:30:15Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 14,
+  "match_count": 15,
   "leaders": {
-    "total_180s": 114,
-    "matches_with_stats": 14,
+    "total_180s": 119,
+    "matches_with_stats": 15,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -44,6 +44,13 @@
         "round": "R1"
       },
       {
+        "value": 96.58,
+        "player": "Andrew Gilding",
+        "vs": "Lok Yin Lee",
+        "date": "2026-12-13",
+        "round": "R1"
+      },
+      {
         "value": 96.39,
         "player": "Ian White",
         "vs": "Kam Weng Cheng",
@@ -69,13 +76,6 @@
         "player": "Beau Greaves",
         "vs": "James Wade",
         "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 93.94,
-        "player": "Greg Ritchie",
-        "vs": "Max Hopp",
-        "date": "2026-12-11",
         "round": "R1"
       }
     ],
@@ -368,6 +368,17 @@
         "mean_match_avg": 100.1
       },
       {
+        "player": "Andrew Gilding",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 7,
+        "100s_plus": 21,
+        "best_avg": 96.58,
+        "best_checkout": 121,
+        "mean_match_avg": 96.58
+      },
+      {
         "player": "Scott Williams",
         "matches": 1,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 91.75,
         "best_checkout": 72,
         "mean_match_avg": 91.75
-      },
-      {
-        "player": "Joe Cullen",
-        "matches": 1,
-        "won": 1,
-        "180s": 2,
-        "140s_plus": 8,
-        "100s_plus": 24,
-        "best_avg": 96.96,
-        "best_checkout": 144,
-        "mean_match_avg": 96.96
       }
     ],
     "players_by_mean_avg": [
@@ -500,6 +500,17 @@
         "best_avg": 96.96,
         "best_checkout": 144,
         "mean_match_avg": 96.96
+      },
+      {
+        "player": "Andrew Gilding",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 7,
+        "100s_plus": 21,
+        "best_avg": 96.58,
+        "best_checkout": 121,
+        "mean_match_avg": 96.58
       },
       {
         "player": "Ian White",
@@ -654,17 +665,6 @@
         "best_avg": 89.84,
         "best_checkout": 96,
         "mean_match_avg": 89.84
-      },
-      {
-        "player": "Cameron Menzies",
-        "matches": 1,
-        "won": 0,
-        "180s": 5,
-        "140s_plus": 6,
-        "100s_plus": 16,
-        "best_avg": 88.57,
-        "best_checkout": 80,
-        "mean_match_avg": 88.57
       }
     ]
   },
@@ -1388,6 +1388,55 @@
         [
           3,
           0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222474",
+      "date": "2026-12-13",
+      "round": "R1",
+      "winner": "Andrew Gilding",
+      "loser": "Lok Yin Lee",
+      "score_sets": "3-0",
+      "winner_avg": 96.58,
+      "loser_avg": 84.91,
+      "winner_180s": 5,
+      "loser_180s": 0,
+      "high_checkout": 121,
+      "status": "closed",
+      "start_time": "2026-12-13T14:35:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.58,
+        "checkout_percentage": 40.91,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 121,
+        "scores_100s_plus": 21,
+        "scores_140s_plus": 7,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 84.91,
+        "checkout_percentage": 50,
+        "checkouts": 4,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 86,
+        "scores_100s_plus": 21,
+        "scores_140s_plus": 4,
+        "scores_180s": 0
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ],
         [
           3,
