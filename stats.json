@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T20:00:16Z",
-  "matches_updated_at": "2026-12-14T20:00:16Z",
+  "generated_at": "2026-12-14T21:00:16Z",
+  "matches_updated_at": "2026-12-14T21:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 21,
+  "match_count": 22,
   "leaders": {
-    "total_180s": 148,
-    "matches_with_stats": 21,
+    "total_180s": 158,
+    "matches_with_stats": 22,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -44,6 +44,13 @@
         "round": "R1"
       },
       {
+        "value": 97.11,
+        "player": "Rob Cross",
+        "vs": "Derek Coulson",
+        "date": "2026-12-14",
+        "round": "R1"
+      },
+      {
         "value": 96.96,
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
@@ -69,13 +76,6 @@
         "player": "Ian White",
         "vs": "Kam Weng Cheng",
         "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 95.55,
-        "player": "Wessel Nijman",
-        "vs": "Jamai van den Herik",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -216,10 +216,10 @@
         "round": "R1"
       },
       {
-        "value": 5,
-        "player": "David Fidler",
-        "vs": "Jeffrey de Graaf",
-        "date": "2026-12-11",
+        "value": 6,
+        "player": "Rob Cross",
+        "vs": "Derek Coulson",
+        "date": "2026-12-14",
         "round": "R1"
       }
     ],
@@ -322,6 +322,17 @@
         "best_avg": 96.58,
         "best_checkout": 170,
         "mean_match_avg": 96.58
+      },
+      {
+        "player": "Rob Cross",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 8,
+        "100s_plus": 17,
+        "best_avg": 97.11,
+        "best_checkout": 122,
+        "mean_match_avg": 97.11
       },
       {
         "player": "David Fidler",
@@ -432,17 +443,6 @@
         "best_avg": 89.84,
         "best_checkout": 96,
         "mean_match_avg": 89.84
-      },
-      {
-        "player": "Callan Rydz",
-        "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 8,
-        "100s_plus": 13,
-        "best_avg": 93.24,
-        "best_checkout": 132,
-        "mean_match_avg": 93.24
       }
     ],
     "players_by_mean_avg": [
@@ -500,6 +500,17 @@
         "best_avg": 97.73,
         "best_checkout": 106,
         "mean_match_avg": 97.73
+      },
+      {
+        "player": "Rob Cross",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 8,
+        "100s_plus": 17,
+        "best_avg": 97.11,
+        "best_checkout": 122,
+        "mean_match_avg": 97.11
       },
       {
         "player": "Joe Cullen",
@@ -654,17 +665,6 @@
         "best_avg": 92.46,
         "best_checkout": 112,
         "mean_match_avg": 92.46
-      },
-      {
-        "player": "Mal Cuming",
-        "matches": 1,
-        "won": 0,
-        "180s": 4,
-        "140s_plus": 12,
-        "100s_plus": 29,
-        "best_avg": 92.18,
-        "best_checkout": 145,
-        "mean_match_avg": 92.18
       }
     ]
   },
@@ -1743,6 +1743,55 @@
         [
           3,
           0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222386",
+      "date": "2026-12-14",
+      "round": "R1",
+      "winner": "Rob Cross",
+      "loser": "Derek Coulson",
+      "score_sets": "3-0",
+      "winner_avg": 97.11,
+      "loser_avg": 89.81,
+      "winner_180s": 6,
+      "loser_180s": 4,
+      "high_checkout": 122,
+      "status": "closed",
+      "start_time": "2026-12-14T20:10:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 97.11,
+        "checkout_percentage": 40.91,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 122,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 8,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 89.81,
+        "checkout_percentage": 25,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 72,
+        "scores_100s_plus": 20,
+        "scores_140s_plus": 5,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
         ],
         [
           3,
