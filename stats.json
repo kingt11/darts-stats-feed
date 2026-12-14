@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T21:00:16Z",
-  "matches_updated_at": "2026-12-14T21:00:16Z",
+  "generated_at": "2026-12-14T22:00:16Z",
+  "matches_updated_at": "2026-12-14T22:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 22,
+  "match_count": 23,
   "leaders": {
-    "total_180s": 158,
-    "matches_with_stats": 22,
+    "total_180s": 168,
+    "matches_with_stats": 23,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -27,6 +27,13 @@
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
         "date": "2026-12-13",
+        "round": "R1"
+      },
+      {
+        "value": 99.47,
+        "player": "Ross Smith",
+        "vs": "Rusty-Jake Rodriguez",
+        "date": "2026-12-14",
         "round": "R1"
       },
       {
@@ -68,13 +75,6 @@
         "value": 96.58,
         "player": "Chris Dobey",
         "vs": "Cor Dekker",
-        "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 96.39,
-        "player": "Ian White",
-        "vs": "Kam Weng Cheng",
         "date": "2026-12-13",
         "round": "R1"
       }
@@ -423,26 +423,26 @@
         "mean_match_avg": 93.94
       },
       {
-        "player": "Scott Williams",
+        "player": "Ross Smith",
         "matches": 1,
         "won": 1,
-        "180s": 4,
-        "140s_plus": 5,
-        "100s_plus": 19,
-        "best_avg": 93.59,
-        "best_checkout": 170,
-        "mean_match_avg": 93.59
+        "180s": 5,
+        "140s_plus": 10,
+        "100s_plus": 16,
+        "best_avg": 99.47,
+        "best_checkout": 122,
+        "mean_match_avg": 99.47
       },
       {
-        "player": "Jack Drayton",
+        "player": "Rusty-Jake Rodriguez",
         "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 7,
-        "100s_plus": 19,
-        "best_avg": 89.84,
-        "best_checkout": 96,
-        "mean_match_avg": 89.84
+        "won": 0,
+        "180s": 5,
+        "140s_plus": 10,
+        "100s_plus": 12,
+        "best_avg": 90.57,
+        "best_checkout": 90,
+        "mean_match_avg": 90.57
       }
     ],
     "players_by_mean_avg": [
@@ -478,6 +478,17 @@
         "best_avg": 100.1,
         "best_checkout": 167,
         "mean_match_avg": 100.1
+      },
+      {
+        "player": "Ross Smith",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 10,
+        "100s_plus": 16,
+        "best_avg": 99.47,
+        "best_checkout": 122,
+        "mean_match_avg": 99.47
       },
       {
         "player": "Max Hopp",
@@ -654,17 +665,6 @@
         "best_avg": 92.91,
         "best_checkout": 90,
         "mean_match_avg": 92.91
-      },
-      {
-        "player": "Haruki Muramatsu",
-        "matches": 1,
-        "won": 1,
-        "180s": 2,
-        "140s_plus": 13,
-        "100s_plus": 16,
-        "best_avg": 92.46,
-        "best_checkout": 112,
-        "mean_match_avg": 92.46
       }
     ]
   },
@@ -1792,6 +1792,59 @@
         [
           3,
           2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222494",
+      "date": "2026-12-14",
+      "round": "R1",
+      "winner": "Ross Smith",
+      "loser": "Rusty-Jake Rodriguez",
+      "score_sets": "3-1",
+      "winner_avg": 99.47,
+      "loser_avg": 90.57,
+      "winner_180s": 5,
+      "loser_180s": 5,
+      "high_checkout": 122,
+      "status": "closed",
+      "start_time": "2026-12-14T21:10:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 99.47,
+        "checkout_percentage": 57.89,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 122,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 10,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 90.57,
+        "checkout_percentage": 29.41,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 90,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 10,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
         ],
         [
           3,
