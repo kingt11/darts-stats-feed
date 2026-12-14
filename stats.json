@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T03:00:16Z",
-  "matches_updated_at": "2026-12-13T22:45:16Z",
+  "generated_at": "2026-12-14T20:00:16Z",
+  "matches_updated_at": "2026-12-14T20:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 20,
+  "match_count": 21,
   "leaders": {
-    "total_180s": 144,
-    "matches_with_stats": 20,
+    "total_180s": 148,
+    "matches_with_stats": 21,
     "highest_match_averages": [
       {
         "value": 102.1,
@@ -645,6 +645,17 @@
         "mean_match_avg": 92.91
       },
       {
+        "player": "Haruki Muramatsu",
+        "matches": 1,
+        "won": 1,
+        "180s": 2,
+        "140s_plus": 13,
+        "100s_plus": 16,
+        "best_avg": 92.46,
+        "best_checkout": 112,
+        "mean_match_avg": 92.46
+      },
+      {
         "player": "Mal Cuming",
         "matches": 1,
         "won": 0,
@@ -654,17 +665,6 @@
         "best_avg": 92.18,
         "best_checkout": 145,
         "mean_match_avg": 92.18
-      },
-      {
-        "player": "Cor Dekker",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 12,
-        "100s_plus": 27,
-        "best_avg": 91.98,
-        "best_checkout": 100,
-        "mean_match_avg": 91.98
       }
     ]
   },
@@ -1698,6 +1698,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222476",
+      "date": "2026-12-14",
+      "round": "R1",
+      "winner": "Haruki Muramatsu",
+      "loser": "Kim Huybrechts",
+      "score_sets": "3-0",
+      "winner_avg": 92.46,
+      "loser_avg": 86.93,
+      "winner_180s": 2,
+      "loser_180s": 2,
+      "high_checkout": 112,
+      "status": "closed",
+      "start_time": "2026-12-14T19:20:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 92.46,
+        "checkout_percentage": 40.91,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 112,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 13,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 86.93,
+        "checkout_percentage": 21.43,
+        "checkouts": 3,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 70,
+        "scores_100s_plus": 18,
+        "scores_140s_plus": 5,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
