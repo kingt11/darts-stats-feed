@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-14T22:00:16Z",
-  "matches_updated_at": "2026-12-14T22:00:16Z",
+  "generated_at": "2026-12-14T22:45:16Z",
+  "matches_updated_at": "2026-12-14T22:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 23,
+  "match_count": 24,
   "leaders": {
-    "total_180s": 168,
-    "matches_with_stats": 23,
+    "total_180s": 177,
+    "matches_with_stats": 24,
     "highest_match_averages": [
+      {
+        "value": 105.98,
+        "player": "Michael Smith",
+        "vs": "Brody Klinge",
+        "date": "2026-12-14",
+        "round": "R1"
+      },
       {
         "value": 102.1,
         "player": "Luke Littler",
@@ -70,13 +77,6 @@
         "vs": "Lok Yin Lee",
         "date": "2026-12-13",
         "round": "R1"
-      },
-      {
-        "value": 96.58,
-        "player": "Chris Dobey",
-        "vs": "Cor Dekker",
-        "date": "2026-12-13",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -99,6 +99,13 @@
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
         "date": "2026-12-13",
+        "round": "R1"
+      },
+      {
+        "value": 167,
+        "player": "Michael Smith",
+        "vs": "Brody Klinge",
+        "date": "2026-12-14",
         "round": "R1"
       },
       {
@@ -142,13 +149,6 @@
         "vs": "Jamai van den Herik",
         "date": "2026-12-12",
         "round": "R1"
-      },
-      {
-        "value": 138,
-        "player": "Jeffrey de Graaf",
-        "vs": "David Fidler",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "most_180s_in_a_match": [
@@ -178,6 +178,13 @@
         "player": "Niels Zonneveld",
         "vs": "Gary Mawson",
         "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 7,
+        "player": "Michael Smith",
+        "vs": "Brody Klinge",
+        "date": "2026-12-14",
         "round": "R1"
       },
       {
@@ -213,13 +220,6 @@
         "player": "Chris Dobey",
         "vs": "Cor Dekker",
         "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 6,
-        "player": "Rob Cross",
-        "vs": "Derek Coulson",
-        "date": "2026-12-14",
         "round": "R1"
       }
     ],
@@ -267,6 +267,17 @@
         "best_avg": 97.73,
         "best_checkout": 106,
         "mean_match_avg": 97.73
+      },
+      {
+        "player": "Michael Smith",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 8,
+        "100s_plus": 7,
+        "best_avg": 105.98,
+        "best_checkout": 167,
+        "mean_match_avg": 105.98
       },
       {
         "player": "Luke Littler",
@@ -432,20 +443,20 @@
         "best_avg": 99.47,
         "best_checkout": 122,
         "mean_match_avg": 99.47
-      },
-      {
-        "player": "Rusty-Jake Rodriguez",
-        "matches": 1,
-        "won": 0,
-        "180s": 5,
-        "140s_plus": 10,
-        "100s_plus": 12,
-        "best_avg": 90.57,
-        "best_checkout": 90,
-        "mean_match_avg": 90.57
       }
     ],
     "players_by_mean_avg": [
+      {
+        "player": "Michael Smith",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 8,
+        "100s_plus": 7,
+        "best_avg": 105.98,
+        "best_checkout": 167,
+        "mean_match_avg": 105.98
+      },
       {
         "player": "Luke Littler",
         "matches": 1,
@@ -654,17 +665,6 @@
         "best_avg": 93.05,
         "best_checkout": 102,
         "mean_match_avg": 93.05
-      },
-      {
-        "player": "Kaya Baysal",
-        "matches": 1,
-        "won": 0,
-        "180s": 2,
-        "140s_plus": 9,
-        "100s_plus": 12,
-        "best_avg": 92.91,
-        "best_checkout": 90,
-        "mean_match_avg": 92.91
       }
     ]
   },
@@ -1849,6 +1849,55 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222500",
+      "date": "2026-12-14",
+      "round": "R1",
+      "winner": "Michael Smith",
+      "loser": "Brody Klinge",
+      "score_sets": "3-0",
+      "winner_avg": 105.98,
+      "loser_avg": 89.3,
+      "winner_180s": 7,
+      "loser_180s": 2,
+      "high_checkout": 167,
+      "status": "ended",
+      "start_time": "2026-12-14T22:15:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 105.98,
+        "checkout_percentage": 56.25,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 7,
+        "scores_140s_plus": 8,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 89.3,
+        "checkout_percentage": 14.29,
+        "checkouts": 1,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 36,
+        "scores_100s_plus": 11,
+        "scores_140s_plus": 7,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
