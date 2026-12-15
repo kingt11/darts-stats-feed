@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T16:30:16Z",
-  "matches_updated_at": "2026-12-15T16:30:16Z",
+  "generated_at": "2026-12-15T20:15:16Z",
+  "matches_updated_at": "2026-12-15T20:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 28,
+  "match_count": 29,
   "leaders": {
-    "total_180s": 219,
-    "matches_with_stats": 28,
+    "total_180s": 226,
+    "matches_with_stats": 29,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -2064,7 +2064,7 @@
       "winner_180s": 9,
       "loser_180s": 12,
       "high_checkout": 130,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-15T15:35:00+00:00",
       "winner_stats": {
         "average_3_darts": 95.96,
@@ -2106,6 +2106,59 @@
         [
           6,
           5
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222400",
+      "date": "2026-12-15",
+      "round": "R1",
+      "winner": "Archie Self",
+      "loser": "Cristo Reyes",
+      "score_sets": "3-1",
+      "winner_avg": 88.31,
+      "loser_avg": 86.46,
+      "winner_180s": 5,
+      "loser_180s": 2,
+      "high_checkout": 136,
+      "status": "closed",
+      "start_time": "2026-12-15T19:15:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 88.31,
+        "checkout_percentage": 40.74,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 124,
+        "scores_100s_plus": 14,
+        "scores_140s_plus": 11,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 86.46,
+        "checkout_percentage": 28.57,
+        "checkouts": 6,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 136,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 6,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
