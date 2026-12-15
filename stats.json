@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T21:45:17Z",
-  "matches_updated_at": "2026-12-15T21:45:17Z",
+  "generated_at": "2026-12-15T22:30:16Z",
+  "matches_updated_at": "2026-12-15T22:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 30,
+  "match_count": 31,
   "leaders": {
-    "total_180s": 236,
-    "matches_with_stats": 30,
+    "total_180s": 244,
+    "matches_with_stats": 31,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -95,6 +95,13 @@
         "round": "R1"
       },
       {
+        "value": 170,
+        "player": "Jonny Clayton",
+        "vs": "Joe Hunt",
+        "date": "2026-12-15",
+        "round": "R1"
+      },
+      {
         "value": 167,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -141,13 +148,6 @@
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
         "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 144,
-        "player": "Wessel Nijman",
-        "vs": "Jamai van den Herik",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -216,10 +216,10 @@
         "round": "R1"
       },
       {
-        "value": 6,
-        "player": "Luke Littler",
-        "vs": "Christian Kist",
-        "date": "2026-12-11",
+        "value": 7,
+        "player": "Jonny Clayton",
+        "vs": "Joe Hunt",
+        "date": "2026-12-15",
         "round": "R1"
       }
     ],
@@ -322,6 +322,17 @@
         "best_avg": 96.69,
         "best_checkout": 87,
         "mean_match_avg": 96.69
+      },
+      {
+        "player": "Jonny Clayton",
+        "matches": 1,
+        "won": 0,
+        "180s": 7,
+        "140s_plus": 13,
+        "100s_plus": 24,
+        "best_avg": 93.62,
+        "best_checkout": 170,
+        "mean_match_avg": 93.62
       },
       {
         "player": "Luke Littler",
@@ -432,17 +443,6 @@
         "best_avg": 95.55,
         "best_checkout": 144,
         "mean_match_avg": 95.55
-      },
-      {
-        "player": "Ian White",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 3,
-        "100s_plus": 17,
-        "best_avg": 96.39,
-        "best_checkout": 126,
-        "mean_match_avg": 96.39
       }
     ],
     "players_by_mean_avg": [
@@ -2216,6 +2216,63 @@
         [
           6,
           5
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222398",
+      "date": "2026-12-15",
+      "round": "R1",
+      "winner": "Joe Hunt",
+      "loser": "Jonny Clayton",
+      "score_sets": "3-2",
+      "winner_avg": 87.45,
+      "loser_avg": 93.62,
+      "winner_180s": 1,
+      "loser_180s": 7,
+      "high_checkout": 170,
+      "status": "ended",
+      "start_time": "2026-12-15T21:40:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 87.45,
+        "checkout_percentage": 45.45,
+        "checkouts": 10,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 70,
+        "scores_100s_plus": 34,
+        "scores_140s_plus": 10,
+        "scores_180s": 1
+      },
+      "loser_stats": {
+        "average_3_darts": 93.62,
+        "checkout_percentage": 52.38,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 170,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 13,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
