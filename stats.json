@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T14:45:17Z",
-  "matches_updated_at": "2026-12-15T14:45:17Z",
+  "generated_at": "2026-12-15T15:30:16Z",
+  "matches_updated_at": "2026-12-15T15:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 26,
+  "match_count": 27,
   "leaders": {
-    "total_180s": 187,
-    "matches_with_stats": 26,
+    "total_180s": 198,
+    "matches_with_stats": 27,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -72,10 +72,10 @@
         "round": "R1"
       },
       {
-        "value": 96.58,
-        "player": "Andrew Gilding",
-        "vs": "Lok Yin Lee",
-        "date": "2026-12-13",
+        "value": 96.69,
+        "player": "Alan Soutar",
+        "vs": "Alexander Merkx",
+        "date": "2026-12-15",
         "round": "R1"
       }
     ],
@@ -188,6 +188,13 @@
         "round": "R1"
       },
       {
+        "value": 7,
+        "player": "Alan Soutar",
+        "vs": "Alexander Merkx",
+        "date": "2026-12-15",
+        "round": "R1"
+      },
+      {
         "value": 6,
         "player": "Luke Littler",
         "vs": "Christian Kist",
@@ -213,13 +220,6 @@
         "player": "Beau Greaves",
         "vs": "James Wade",
         "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 6,
-        "player": "Chris Dobey",
-        "vs": "Cor Dekker",
-        "date": "2026-12-13",
         "round": "R1"
       }
     ],
@@ -278,6 +278,17 @@
         "best_avg": 105.98,
         "best_checkout": 167,
         "mean_match_avg": 105.98
+      },
+      {
+        "player": "Alan Soutar",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 9,
+        "100s_plus": 16,
+        "best_avg": 96.69,
+        "best_checkout": 87,
+        "mean_match_avg": 96.69
       },
       {
         "player": "Luke Littler",
@@ -432,17 +443,6 @@
         "best_avg": 91.98,
         "best_checkout": 100,
         "mean_match_avg": 91.98
-      },
-      {
-        "player": "Gary Anderson",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 8,
-        "100s_plus": 8,
-        "best_avg": 93.94,
-        "best_checkout": 80,
-        "mean_match_avg": 93.94
       }
     ],
     "players_by_mean_avg": [
@@ -544,6 +544,17 @@
         "best_avg": 96.96,
         "best_checkout": 144,
         "mean_match_avg": 96.96
+      },
+      {
+        "player": "Alan Soutar",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 9,
+        "100s_plus": 16,
+        "best_avg": 96.69,
+        "best_checkout": 87,
+        "mean_match_avg": 96.69
       },
       {
         "player": "Andrew Gilding",
@@ -654,17 +665,6 @@
         "best_avg": 93.59,
         "best_checkout": 170,
         "mean_match_avg": 93.59
-      },
-      {
-        "player": "Callan Rydz",
-        "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 8,
-        "100s_plus": 13,
-        "best_avg": 93.24,
-        "best_checkout": 132,
-        "mean_match_avg": 93.24
       }
     ]
   },
@@ -2000,6 +2000,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222446",
+      "date": "2026-12-15",
+      "round": "R1",
+      "winner": "Alan Soutar",
+      "loser": "Alexander Merkx",
+      "score_sets": "3-0",
+      "winner_avg": 96.69,
+      "loser_avg": 89.03,
+      "winner_180s": 7,
+      "loser_180s": 4,
+      "high_checkout": 92,
+      "status": "closed",
+      "start_time": "2026-12-15T14:40:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.69,
+        "checkout_percentage": 32.14,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 87,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 9,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 89.03,
+        "checkout_percentage": 28.57,
+        "checkouts": 6,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 92,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 10,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
