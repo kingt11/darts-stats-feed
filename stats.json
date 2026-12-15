@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T03:00:17Z",
-  "matches_updated_at": "2026-12-15T00:30:16Z",
+  "generated_at": "2026-12-15T13:45:16Z",
+  "matches_updated_at": "2026-12-15T13:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 24,
+  "match_count": 25,
   "leaders": {
-    "total_180s": 177,
-    "matches_with_stats": 24,
+    "total_180s": 183,
+    "matches_with_stats": 25,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -346,6 +346,17 @@
         "mean_match_avg": 97.11
       },
       {
+        "player": "Justin Hood",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 8,
+        "100s_plus": 10,
+        "best_avg": 93.6,
+        "best_checkout": 134,
+        "mean_match_avg": 93.6
+      },
+      {
         "player": "David Fidler",
         "matches": 1,
         "won": 0,
@@ -432,17 +443,6 @@
         "best_avg": 93.94,
         "best_checkout": 80,
         "mean_match_avg": 93.94
-      },
-      {
-        "player": "Ross Smith",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 10,
-        "100s_plus": 16,
-        "best_avg": 99.47,
-        "best_checkout": 122,
-        "mean_match_avg": 99.47
       }
     ],
     "players_by_mean_avg": [
@@ -634,6 +634,17 @@
         "mean_match_avg": 93.94
       },
       {
+        "player": "Justin Hood",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 8,
+        "100s_plus": 10,
+        "best_avg": 93.6,
+        "best_checkout": 134,
+        "mean_match_avg": 93.6
+      },
+      {
         "player": "Scott Williams",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 93.24,
         "best_checkout": 132,
         "mean_match_avg": 93.24
-      },
-      {
-        "player": "Jamai van den Herik",
-        "matches": 1,
-        "won": 0,
-        "180s": 9,
-        "140s_plus": 11,
-        "100s_plus": 22,
-        "best_avg": 93.05,
-        "best_checkout": 102,
-        "mean_match_avg": 93.05
       }
     ]
   },
@@ -1894,6 +1894,59 @@
         [
           3,
           0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222488",
+      "date": "2026-12-15",
+      "round": "R1",
+      "winner": "Justin Hood",
+      "loser": "Daniel Larsson",
+      "score_sets": "3-1",
+      "winner_avg": 93.6,
+      "loser_avg": 86.8,
+      "winner_180s": 6,
+      "loser_180s": 0,
+      "high_checkout": 134,
+      "status": "closed",
+      "start_time": "2026-12-15T12:50:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.6,
+        "checkout_percentage": 45,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 134,
+        "scores_100s_plus": 10,
+        "scores_140s_plus": 8,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 86.8,
+        "checkout_percentage": 62.5,
+        "checkouts": 5,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 108,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 6,
+        "scores_180s": 0
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
         ],
         [
           3,
