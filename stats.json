@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T15:30:16Z",
-  "matches_updated_at": "2026-12-15T15:30:16Z",
+  "generated_at": "2026-12-15T16:30:16Z",
+  "matches_updated_at": "2026-12-15T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 27,
+  "match_count": 28,
   "leaders": {
-    "total_180s": 198,
-    "matches_with_stats": 27,
+    "total_180s": 219,
+    "matches_with_stats": 28,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -27,6 +27,13 @@
         "player": "Gian van Veen",
         "vs": "Fred Krueger",
         "date": "2026-12-13",
+        "round": "R1"
+      },
+      {
+        "value": 100.3,
+        "player": "Tom Sykes",
+        "vs": "Ryan Searle",
+        "date": "2026-12-15",
         "round": "R1"
       },
       {
@@ -69,13 +76,6 @@
         "player": "Joe Cullen",
         "vs": "Tommy Morris",
         "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 96.69,
-        "player": "Alan Soutar",
-        "vs": "Alexander Merkx",
-        "date": "2026-12-15",
         "round": "R1"
       }
     ],
@@ -153,10 +153,24 @@
     ],
     "most_180s_in_a_match": [
       {
+        "value": 12,
+        "player": "Tom Sykes",
+        "vs": "Ryan Searle",
+        "date": "2026-12-15",
+        "round": "R1"
+      },
+      {
         "value": 9,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
         "date": "2026-12-12",
+        "round": "R1"
+      },
+      {
+        "value": 9,
+        "player": "Ryan Searle",
+        "vs": "Tom Sykes",
+        "date": "2026-12-15",
         "round": "R1"
       },
       {
@@ -207,23 +221,20 @@
         "vs": "Maik Kuivenhoven",
         "date": "2026-12-12",
         "round": "R1"
-      },
-      {
-        "value": 6,
-        "player": "Maik Kuivenhoven",
-        "vs": "Adam Sevada",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 6,
-        "player": "Beau Greaves",
-        "vs": "James Wade",
-        "date": "2026-12-12",
-        "round": "R1"
       }
     ],
     "players_by_180s": [
+      {
+        "player": "Tom Sykes",
+        "matches": 1,
+        "won": 0,
+        "180s": 12,
+        "140s_plus": 13,
+        "100s_plus": 35,
+        "best_avg": 100.3,
+        "best_checkout": 130,
+        "mean_match_avg": 100.3
+      },
       {
         "player": "Jamai van den Herik",
         "matches": 1,
@@ -234,6 +245,17 @@
         "best_avg": 93.05,
         "best_checkout": 102,
         "mean_match_avg": 93.05
+      },
+      {
+        "player": "Ryan Searle",
+        "matches": 1,
+        "won": 1,
+        "180s": 9,
+        "140s_plus": 20,
+        "100s_plus": 32,
+        "best_avg": 95.96,
+        "best_checkout": 81,
+        "mean_match_avg": 95.96
       },
       {
         "player": "Greg Ritchie",
@@ -421,28 +443,6 @@
         "best_avg": 100.1,
         "best_checkout": 167,
         "mean_match_avg": 100.1
-      },
-      {
-        "player": "Andrew Gilding",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 7,
-        "100s_plus": 21,
-        "best_avg": 96.58,
-        "best_checkout": 121,
-        "mean_match_avg": 96.58
-      },
-      {
-        "player": "Cor Dekker",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 12,
-        "100s_plus": 27,
-        "best_avg": 91.98,
-        "best_checkout": 100,
-        "mean_match_avg": 91.98
       }
     ],
     "players_by_mean_avg": [
@@ -478,6 +478,17 @@
         "best_avg": 100.95,
         "best_checkout": 136,
         "mean_match_avg": 100.95
+      },
+      {
+        "player": "Tom Sykes",
+        "matches": 1,
+        "won": 0,
+        "180s": 12,
+        "140s_plus": 13,
+        "100s_plus": 35,
+        "best_avg": 100.3,
+        "best_checkout": 130,
+        "mean_match_avg": 100.3
       },
       {
         "player": "Connor Scutt",
@@ -590,6 +601,17 @@
         "mean_match_avg": 96.39
       },
       {
+        "player": "Ryan Searle",
+        "matches": 1,
+        "won": 1,
+        "180s": 9,
+        "140s_plus": 20,
+        "100s_plus": 32,
+        "best_avg": 95.96,
+        "best_checkout": 81,
+        "mean_match_avg": 95.96
+      },
+      {
         "player": "Wessel Nijman",
         "matches": 1,
         "won": 1,
@@ -643,28 +665,6 @@
         "best_avg": 93.94,
         "best_checkout": 80,
         "mean_match_avg": 93.94
-      },
-      {
-        "player": "Justin Hood",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 8,
-        "100s_plus": 10,
-        "best_avg": 93.6,
-        "best_checkout": 134,
-        "mean_match_avg": 93.6
-      },
-      {
-        "player": "Scott Williams",
-        "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 5,
-        "100s_plus": 19,
-        "best_avg": 93.59,
-        "best_checkout": 170,
-        "mean_match_avg": 93.59
       }
     ]
   },
@@ -2049,6 +2049,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222452",
+      "date": "2026-12-15",
+      "round": "R1",
+      "winner": "Ryan Searle",
+      "loser": "Tom Sykes",
+      "score_sets": "3-2",
+      "winner_avg": 95.96,
+      "loser_avg": 100.3,
+      "winner_180s": 9,
+      "loser_180s": 12,
+      "high_checkout": 130,
+      "status": "ended",
+      "start_time": "2026-12-15T15:35:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 95.96,
+        "checkout_percentage": 36.84,
+        "checkouts": 14,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 81,
+        "scores_100s_plus": 32,
+        "scores_140s_plus": 20,
+        "scores_180s": 9
+      },
+      "loser_stats": {
+        "average_3_darts": 100.3,
+        "checkout_percentage": 26.83,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 130,
+        "scores_100s_plus": 35,
+        "scores_140s_plus": 13,
+        "scores_180s": 12
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          5
         ]
       ]
     }
