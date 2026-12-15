@@ -24,6 +24,9 @@ from pathlib import Path
 import requests
 
 import darts_collector as dc
+import discord_cards as cards  # embeds→cards migration; switch: CARD_MODE=card|embed in the env file
+
+cards.LOG_FILE = dc.STATE_DIR / "cards.log"
 
 STATE = dc.STATE_DIR / "live.json"
 BETS = Path(dc.os.path.expanduser("~/.config/darts-collector/bets.json"))
@@ -188,6 +191,20 @@ def post(url, embeds, dry):
     if dry:
         print(json.dumps(embeds, indent=1, ensure_ascii=False))
         return
+    cfg = dc.load_env()
+    if cards.card_mode("darts-live", config=cfg) == "card":
+        cs = [c for e in embeds for c in cards.embed_to_cards(e)]
+        res = cards.send_or_fallback("darts-live", cs, route="webhook", webhook_url=url, config=cfg,
+                                     fallback=lambda: post_embed(url, embeds))
+        if res["route"] == "failed":  # outcome unknown: same as a failed post, next run retries
+            dc.log("discord card outcome unknown; will retry next run")
+            sys.exit(dc.EXIT_API)
+        return
+    post_embed(url, embeds)
+
+
+def post_embed(url, embeds):
+    """Legacy path (unchanged): embeds via the webhook, with 429 retries. Fallback until the soak ends."""
     for _ in range(3):
         r = requests.post(url, params={"wait": "true"}, json={"embeds": embeds}, timeout=20)
         if r.status_code == 429:
