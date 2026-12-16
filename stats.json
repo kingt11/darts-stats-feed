@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T15:30:16Z",
-  "matches_updated_at": "2026-12-16T15:30:16Z",
+  "generated_at": "2026-12-16T16:30:16Z",
+  "matches_updated_at": "2026-12-16T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 35,
+  "match_count": 36,
   "leaders": {
-    "total_180s": 267,
-    "matches_with_stats": 35,
+    "total_180s": 276,
+    "matches_with_stats": 36,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -116,6 +116,13 @@
         "round": "R1"
       },
       {
+        "value": 160,
+        "player": "Josh Rock",
+        "vs": "Adam Gawlas",
+        "date": "2026-12-16",
+        "round": "R1"
+      },
+      {
         "value": 156,
         "player": "Rob Owen",
         "vs": "David Cameron",
@@ -140,13 +147,6 @@
         "value": 152,
         "player": "Gabriel Clemens",
         "vs": "Mal Cuming",
-        "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 145,
-        "player": "Mal Cuming",
-        "vs": "Gabriel Clemens",
         "date": "2026-12-12",
         "round": "R1"
       }
@@ -412,6 +412,17 @@
         "mean_match_avg": 93.6
       },
       {
+        "player": "Adam Gawlas",
+        "matches": 1,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 6,
+        "100s_plus": 17,
+        "best_avg": 89.9,
+        "best_checkout": 108,
+        "mean_match_avg": 89.9
+      },
+      {
         "player": "David Fidler",
         "matches": 1,
         "won": 0,
@@ -432,17 +443,6 @@
         "best_avg": 88.57,
         "best_checkout": 80,
         "mean_match_avg": 88.57
-      },
-      {
-        "player": "Wessel Nijman",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 14,
-        "100s_plus": 23,
-        "best_avg": 95.55,
-        "best_checkout": 144,
-        "mean_match_avg": 95.55
       }
     ],
     "players_by_mean_avg": [
@@ -2481,6 +2481,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222390",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Adam Gawlas",
+      "loser": "Josh Rock",
+      "score_sets": "3-1",
+      "winner_avg": 89.9,
+      "loser_avg": 86.97,
+      "winner_180s": 6,
+      "loser_180s": 3,
+      "high_checkout": 160,
+      "status": "closed",
+      "start_time": "2026-12-16T15:31:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 89.9,
+        "checkout_percentage": 37.5,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 108,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 6,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 86.97,
+        "checkout_percentage": 35.29,
+        "checkouts": 6,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 160,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 9,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
