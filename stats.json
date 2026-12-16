@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T16:30:16Z",
-  "matches_updated_at": "2026-12-16T16:30:16Z",
+  "generated_at": "2026-12-16T20:15:16Z",
+  "matches_updated_at": "2026-12-16T20:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 36,
+  "match_count": 37,
   "leaders": {
-    "total_180s": 276,
-    "matches_with_stats": 36,
+    "total_180s": 281,
+    "matches_with_stats": 37,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -2530,6 +2530,55 @@
         [
           0,
           3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222472",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Karel Sedlacek",
+      "loser": "David Munyua",
+      "score_sets": "3-0",
+      "winner_avg": 80.93,
+      "loser_avg": 76.27,
+      "winner_180s": 4,
+      "loser_180s": 1,
+      "high_checkout": 144,
+      "status": "closed",
+      "start_time": "2026-12-16T19:21:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 80.93,
+        "checkout_percentage": 21.95,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 144,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 6,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 76.27,
+        "checkout_percentage": 9.09,
+        "checkouts": 2,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 40,
+        "scores_100s_plus": 18,
+        "scores_140s_plus": 5,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ],
         [
           3,
