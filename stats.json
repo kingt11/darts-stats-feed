@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T03:00:03Z",
-  "matches_updated_at": "2026-12-15T23:45:16Z",
+  "generated_at": "2026-12-16T13:45:16Z",
+  "matches_updated_at": "2026-12-16T13:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 32,
+  "match_count": 33,
   "leaders": {
-    "total_180s": 251,
-    "matches_with_stats": 32,
+    "total_180s": 255,
+    "matches_with_stats": 33,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -2330,6 +2330,59 @@
         [
           4,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222484",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Christian Perez",
+      "loser": "Sebastian Bialecki",
+      "score_sets": "3-1",
+      "winner_avg": 93.1,
+      "loser_avg": 89.7,
+      "winner_180s": 2,
+      "loser_180s": 2,
+      "high_checkout": 107,
+      "status": "ended",
+      "start_time": "2026-12-16T12:50:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.1,
+        "checkout_percentage": 52.94,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 107,
+        "scores_100s_plus": 18,
+        "scores_140s_plus": 14,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 89.7,
+        "checkout_percentage": 31.58,
+        "checkouts": 6,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 90,
+        "scores_100s_plus": 21,
+        "scores_140s_plus": 8,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
