@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T21:00:16Z",
-  "matches_updated_at": "2026-12-16T21:00:16Z",
+  "generated_at": "2026-12-16T21:45:16Z",
+  "matches_updated_at": "2026-12-16T21:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 38,
+  "match_count": 39,
   "leaders": {
-    "total_180s": 282,
-    "matches_with_stats": 38,
+    "total_180s": 287,
+    "matches_with_stats": 39,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -568,6 +568,17 @@
         "mean_match_avg": 96.96
       },
       {
+        "player": "Luke Humphries",
+        "matches": 1,
+        "won": 1,
+        "180s": 1,
+        "140s_plus": 7,
+        "100s_plus": 19,
+        "best_avg": 96.76,
+        "best_checkout": 121,
+        "mean_match_avg": 96.76
+      },
+      {
         "player": "Alan Soutar",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 94.81,
         "best_checkout": 116,
         "mean_match_avg": 94.81
-      },
-      {
-        "player": "Greg Ritchie",
-        "matches": 1,
-        "won": 0,
-        "180s": 8,
-        "140s_plus": 14,
-        "100s_plus": 14,
-        "best_avg": 93.94,
-        "best_checkout": 96,
-        "mean_match_avg": 93.94
       }
     ]
   },
@@ -2632,6 +2632,55 @@
         [
           3,
           0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222382",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Luke Humphries",
+      "loser": "Owen Bates",
+      "score_sets": "3-0",
+      "winner_avg": 96.76,
+      "loser_avg": 91.84,
+      "winner_180s": 1,
+      "loser_180s": 4,
+      "high_checkout": 121,
+      "status": "closed",
+      "start_time": "2026-12-16T21:08:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.76,
+        "checkout_percentage": 47.37,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 121,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 7,
+        "scores_180s": 1
+      },
+      "loser_stats": {
+        "average_3_darts": 91.84,
+        "checkout_percentage": 18.18,
+        "checkouts": 2,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 96,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 6,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
         ],
         [
           3,
