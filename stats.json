@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T21:45:16Z",
-  "matches_updated_at": "2026-12-16T21:45:16Z",
+  "generated_at": "2026-12-16T23:00:17Z",
+  "matches_updated_at": "2026-12-16T23:00:17Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 39,
+  "match_count": 40,
   "leaders": {
-    "total_180s": 287,
-    "matches_with_stats": 39,
+    "total_180s": 293,
+    "matches_with_stats": 40,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -2685,6 +2685,63 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222456",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Niko Springer",
+      "loser": "Tom Bissell",
+      "score_sets": "3-2",
+      "winner_avg": 91.25,
+      "loser_avg": 84.55,
+      "winner_180s": 4,
+      "loser_180s": 2,
+      "high_checkout": 113,
+      "status": "closed",
+      "start_time": "2026-12-16T21:52:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 91.25,
+        "checkout_percentage": 36.11,
+        "checkouts": 13,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 109,
+        "scores_100s_plus": 33,
+        "scores_140s_plus": 10,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 84.55,
+        "checkout_percentage": 38.46,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 113,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 9,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          3
         ]
       ]
     }
