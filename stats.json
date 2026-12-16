@@ -1,18 +1,25 @@
 {
-  "generated_at": "2026-12-16T13:45:16Z",
-  "matches_updated_at": "2026-12-16T13:45:16Z",
+  "generated_at": "2026-12-16T14:30:16Z",
+  "matches_updated_at": "2026-12-16T14:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 33,
+  "match_count": 34,
   "leaders": {
-    "total_180s": 255,
-    "matches_with_stats": 33,
+    "total_180s": 262,
+    "matches_with_stats": 34,
     "highest_match_averages": [
       {
         "value": 105.98,
         "player": "Michael Smith",
         "vs": "Brody Klinge",
         "date": "2026-12-14",
+        "round": "R1"
+      },
+      {
+        "value": 104.01,
+        "player": "Rob Owen",
+        "vs": "David Cameron",
+        "date": "2026-12-16",
         "round": "R1"
       },
       {
@@ -70,13 +77,6 @@
         "vs": "Derek Coulson",
         "date": "2026-12-14",
         "round": "R1"
-      },
-      {
-        "value": 96.96,
-        "player": "Joe Cullen",
-        "vs": "Tommy Morris",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -116,6 +116,13 @@
         "round": "R1"
       },
       {
+        "value": 156,
+        "player": "Rob Owen",
+        "vs": "David Cameron",
+        "date": "2026-12-16",
+        "round": "R1"
+      },
+      {
         "value": 155,
         "player": "Max Hopp",
         "vs": "Greg Ritchie",
@@ -141,13 +148,6 @@
         "player": "Mal Cuming",
         "vs": "Gabriel Clemens",
         "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 144,
-        "player": "Joe Cullen",
-        "vs": "Tommy Morris",
-        "date": "2026-12-11",
         "round": "R1"
       }
     ],
@@ -458,6 +458,17 @@
         "mean_match_avg": 105.98
       },
       {
+        "player": "Rob Owen",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 10,
+        "100s_plus": 16,
+        "best_avg": 104.01,
+        "best_checkout": 156,
+        "mean_match_avg": 104.01
+      },
+      {
         "player": "Luke Littler",
         "matches": 1,
         "won": 1,
@@ -653,17 +664,6 @@
         "100s_plus": 14,
         "best_avg": 93.94,
         "best_checkout": 96,
-        "mean_match_avg": 93.94
-      },
-      {
-        "player": "Gary Anderson",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 8,
-        "100s_plus": 8,
-        "best_avg": 93.94,
-        "best_checkout": 80,
         "mean_match_avg": 93.94
       }
     ]
@@ -2345,7 +2345,7 @@
       "winner_180s": 2,
       "loser_180s": 2,
       "high_checkout": 107,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-16T12:50:00+00:00",
       "winner_stats": {
         "average_3_darts": 93.1,
@@ -2383,6 +2383,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222496",
+      "date": "2026-12-16",
+      "round": "R1",
+      "winner": "Rob Owen",
+      "loser": "David Cameron",
+      "score_sets": "3-0",
+      "winner_avg": 104.01,
+      "loser_avg": 92.53,
+      "winner_180s": 5,
+      "loser_180s": 2,
+      "high_checkout": 156,
+      "status": "ended",
+      "start_time": "2026-12-16T13:48:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 104.01,
+        "checkout_percentage": 56.25,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 156,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 10,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 92.53,
+        "checkout_percentage": 22.22,
+        "checkouts": 2,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 40,
+        "scores_100s_plus": 11,
+        "scores_140s_plus": 7,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
