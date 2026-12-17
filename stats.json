@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T16:45:16Z",
-  "matches_updated_at": "2026-12-17T16:45:16Z",
+  "generated_at": "2026-12-17T20:15:16Z",
+  "matches_updated_at": "2026-12-17T20:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 44,
+  "match_count": 45,
   "leaders": {
-    "total_180s": 315,
-    "matches_with_stats": 44,
+    "total_180s": 323,
+    "matches_with_stats": 45,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -116,6 +116,13 @@
         "round": "R1"
       },
       {
+        "value": 167,
+        "player": "Paul Krohne",
+        "vs": "Bradley Brooks",
+        "date": "2026-12-17",
+        "round": "R1"
+      },
+      {
         "value": 160,
         "player": "Josh Rock",
         "vs": "Adam Gawlas",
@@ -141,13 +148,6 @@
         "player": "Lukas Wenig",
         "vs": "Vicky Pruim",
         "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 152,
-        "player": "Gabriel Clemens",
-        "vs": "Mal Cuming",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -434,15 +434,15 @@
         "mean_match_avg": 89.9
       },
       {
-        "player": "David Fidler",
+        "player": "Bradley Brooks",
         "matches": 1,
-        "won": 0,
-        "180s": 5,
-        "140s_plus": 9,
-        "100s_plus": 9,
-        "best_avg": 86.31,
-        "best_checkout": 56,
-        "mean_match_avg": 86.31
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 11,
+        "100s_plus": 19,
+        "best_avg": 82.68,
+        "best_checkout": 76,
+        "mean_match_avg": 82.68
       }
     ],
     "players_by_mean_avg": [
@@ -2946,6 +2946,63 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222384",
+      "date": "2026-12-17",
+      "round": "R1",
+      "winner": "Bradley Brooks",
+      "loser": "Paul Krohne",
+      "score_sets": "3-2",
+      "winner_avg": 82.68,
+      "loser_avg": 83.13,
+      "winner_180s": 6,
+      "loser_180s": 2,
+      "high_checkout": 167,
+      "status": "ended",
+      "start_time": "2026-12-17T19:18:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 82.68,
+        "checkout_percentage": 33.33,
+        "checkouts": 12,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 76,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 11,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 83.13,
+        "checkout_percentage": 30.77,
+        "checkouts": 8,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 7,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
