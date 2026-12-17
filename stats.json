@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T13:45:16Z",
-  "matches_updated_at": "2026-12-17T13:45:16Z",
+  "generated_at": "2026-12-17T14:45:16Z",
+  "matches_updated_at": "2026-12-17T14:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 41,
+  "match_count": 42,
   "leaders": {
-    "total_180s": 295,
-    "matches_with_stats": 41,
+    "total_180s": 299,
+    "matches_with_stats": 42,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -2780,6 +2780,59 @@
         "scores_180s": 1
       },
       "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222396",
+      "date": "2026-12-17",
+      "round": "R1",
+      "winner": "Ritchie Edhouse",
+      "loser": "Darius Labanauskas",
+      "score_sets": "3-1",
+      "winner_avg": 92.25,
+      "loser_avg": 88.36,
+      "winner_180s": 3,
+      "loser_180s": 1,
+      "high_checkout": 110,
+      "status": "closed",
+      "start_time": "2026-12-17T13:43:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 92.25,
+        "checkout_percentage": 57.89,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 110,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 6,
+        "scores_180s": 3
+      },
+      "loser_stats": {
+        "average_3_darts": 88.36,
+        "checkout_percentage": 44.44,
+        "checkouts": 4,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 81,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 9,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
         [
           3,
           1
