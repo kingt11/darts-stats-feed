@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T21:15:16Z",
-  "matches_updated_at": "2026-12-17T21:15:16Z",
+  "generated_at": "2026-12-17T22:15:16Z",
+  "matches_updated_at": "2026-12-17T22:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 46,
+  "match_count": 47,
   "leaders": {
-    "total_180s": 328,
-    "matches_with_stats": 46,
+    "total_180s": 339,
+    "matches_with_stats": 47,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -123,6 +123,13 @@
         "round": "R1"
       },
       {
+        "value": 167,
+        "player": "Gerwyn Price",
+        "vs": "Raymond Smith",
+        "date": "2026-12-17",
+        "round": "R1"
+      },
+      {
         "value": 160,
         "player": "Josh Rock",
         "vs": "Adam Gawlas",
@@ -130,24 +137,17 @@
         "round": "R1"
       },
       {
+        "value": 160,
+        "player": "Raymond Smith",
+        "vs": "Gerwyn Price",
+        "date": "2026-12-17",
+        "round": "R1"
+      },
+      {
         "value": 156,
         "player": "Rob Owen",
         "vs": "David Cameron",
         "date": "2026-12-16",
-        "round": "R1"
-      },
-      {
-        "value": 155,
-        "player": "Max Hopp",
-        "vs": "Greg Ritchie",
-        "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 155,
-        "player": "Lukas Wenig",
-        "vs": "Vicky Pruim",
-        "date": "2026-12-13",
         "round": "R1"
       }
     ],
@@ -188,6 +188,13 @@
         "round": "R1"
       },
       {
+        "value": 8,
+        "player": "Raymond Smith",
+        "vs": "Gerwyn Price",
+        "date": "2026-12-17",
+        "round": "R1"
+      },
+      {
         "value": 7,
         "player": "Max Hopp",
         "vs": "Greg Ritchie",
@@ -212,13 +219,6 @@
         "value": 7,
         "player": "Alan Soutar",
         "vs": "Alexander Merkx",
-        "date": "2026-12-15",
-        "round": "R1"
-      },
-      {
-        "value": 7,
-        "player": "Jonny Clayton",
-        "vs": "Joe Hunt",
         "date": "2026-12-15",
         "round": "R1"
       }
@@ -278,6 +278,17 @@
         "best_avg": 90.5,
         "best_checkout": 142,
         "mean_match_avg": 90.5
+      },
+      {
+        "player": "Raymond Smith",
+        "matches": 1,
+        "won": 1,
+        "180s": 8,
+        "140s_plus": 12,
+        "100s_plus": 33,
+        "best_avg": 92.52,
+        "best_checkout": 160,
+        "mean_match_avg": 92.52
       },
       {
         "player": "Max Hopp",
@@ -432,17 +443,6 @@
         "best_avg": 89.9,
         "best_checkout": 108,
         "mean_match_avg": 89.9
-      },
-      {
-        "player": "Bradley Brooks",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 11,
-        "100s_plus": 19,
-        "best_avg": 82.68,
-        "best_checkout": 76,
-        "mean_match_avg": 82.68
       }
     ],
     "players_by_mean_avg": [
@@ -3044,6 +3044,63 @@
         [
           3,
           2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222444",
+      "date": "2026-12-17",
+      "round": "R1",
+      "winner": "Raymond Smith",
+      "loser": "Gerwyn Price",
+      "score_sets": "3-2",
+      "winner_avg": 92.52,
+      "loser_avg": 90.11,
+      "winner_180s": 8,
+      "loser_180s": 3,
+      "high_checkout": 167,
+      "status": "ended",
+      "start_time": "2026-12-17T21:14:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 92.52,
+        "checkout_percentage": 50,
+        "checkouts": 12,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 160,
+        "scores_100s_plus": 33,
+        "scores_140s_plus": 12,
+        "scores_180s": 8
+      },
+      "loser_stats": {
+        "average_3_darts": 90.11,
+        "checkout_percentage": 34.48,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 11,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
         ],
         [
           3,
