@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T15:45:18Z",
-  "matches_updated_at": "2026-12-18T15:45:18Z",
+  "generated_at": "2026-12-18T16:30:16Z",
+  "matches_updated_at": "2026-12-18T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 50,
+  "match_count": 51,
   "leaders": {
-    "total_180s": 354,
-    "matches_with_stats": 50,
+    "total_180s": 359,
+    "matches_with_stats": 51,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -58,6 +58,13 @@
         "round": "R1"
       },
       {
+        "value": 99.17,
+        "player": "Henry Coates",
+        "vs": "Peter Wright",
+        "date": "2026-12-18",
+        "round": "R1"
+      },
+      {
         "value": 97.73,
         "player": "Max Hopp",
         "vs": "Greg Ritchie",
@@ -69,13 +76,6 @@
         "player": "Niels Zonneveld",
         "vs": "Gary Mawson",
         "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 97.11,
-        "player": "Rob Cross",
-        "vs": "Derek Coulson",
-        "date": "2026-12-14",
         "round": "R1"
       }
     ],
@@ -524,6 +524,17 @@
         "mean_match_avg": 99.47
       },
       {
+        "player": "Henry Coates",
+        "matches": 1,
+        "won": 1,
+        "180s": 4,
+        "140s_plus": 12,
+        "100s_plus": 15,
+        "best_avg": 99.17,
+        "best_checkout": 160,
+        "mean_match_avg": 99.17
+      },
+      {
         "player": "Max Hopp",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 94.98,
         "best_checkout": 138,
         "mean_match_avg": 94.98
-      },
-      {
-        "player": "Beau Greaves",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 11,
-        "100s_plus": 8,
-        "best_avg": 94.81,
-        "best_checkout": 116,
-        "mean_match_avg": 94.81
       }
     ]
   },
@@ -3268,6 +3268,59 @@
         [
           3,
           2
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222480",
+      "date": "2026-12-18",
+      "round": "R1",
+      "winner": "Henry Coates",
+      "loser": "Peter Wright",
+      "score_sets": "3-1",
+      "winner_avg": 99.17,
+      "loser_avg": 89,
+      "winner_180s": 4,
+      "loser_180s": 1,
+      "high_checkout": 160,
+      "status": "closed",
+      "start_time": "2026-12-18T15:39:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 99.17,
+        "checkout_percentage": 52.63,
+        "checkouts": 10,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 160,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 12,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 89,
+        "checkout_percentage": 38.46,
+        "checkouts": 5,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 120,
+        "scores_100s_plus": 25,
+        "scores_140s_plus": 6,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
         ],
         [
           3,
