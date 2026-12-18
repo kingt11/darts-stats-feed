@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T14:30:16Z",
-  "matches_updated_at": "2026-12-18T14:30:16Z",
+  "generated_at": "2026-12-18T15:45:18Z",
+  "matches_updated_at": "2026-12-18T15:45:18Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 49,
+  "match_count": 50,
   "leaders": {
-    "total_180s": 349,
-    "matches_with_stats": 49,
+    "total_180s": 354,
+    "matches_with_stats": 50,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -3215,6 +3215,63 @@
         [
           6,
           5
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222282",
+      "date": "2026-12-18",
+      "round": "R1",
+      "winner": "Ryan Joyce",
+      "loser": "Leon Weber",
+      "score_sets": "3-2",
+      "winner_avg": 89.49,
+      "loser_avg": 81.87,
+      "winner_180s": 2,
+      "loser_180s": 3,
+      "high_checkout": 147,
+      "status": "closed",
+      "start_time": "2026-12-18T14:33:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 89.49,
+        "checkout_percentage": 34.29,
+        "checkouts": 12,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 147,
+        "scores_100s_plus": 26,
+        "scores_140s_plus": 15,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 81.87,
+        "checkout_percentage": 30.77,
+        "checkouts": 8,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 55,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 8,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
