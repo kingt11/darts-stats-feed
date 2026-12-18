@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T03:00:16Z",
-  "matches_updated_at": "2026-12-17T23:15:16Z",
+  "generated_at": "2026-12-18T14:30:16Z",
+  "matches_updated_at": "2026-12-18T14:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 48,
+  "match_count": 49,
   "leaders": {
-    "total_180s": 345,
-    "matches_with_stats": 48,
+    "total_180s": 349,
+    "matches_with_stats": 49,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -3158,6 +3158,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222458",
+      "date": "2026-12-18",
+      "round": "R1",
+      "winner": "Ryuta Arihara",
+      "loser": "Brendan Dolan",
+      "score_sets": "3-2",
+      "winner_avg": 90.99,
+      "loser_avg": 91.28,
+      "winner_180s": 2,
+      "loser_180s": 2,
+      "high_checkout": 147,
+      "status": "closed",
+      "start_time": "2026-12-18T12:49:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 90.99,
+        "checkout_percentage": 46.67,
+        "checkouts": 14,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 147,
+        "scores_100s_plus": 41,
+        "scores_140s_plus": 23,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 91.28,
+        "checkout_percentage": 29.17,
+        "checkouts": 14,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 86,
+        "scores_100s_plus": 41,
+        "scores_140s_plus": 24,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          5
         ]
       ]
     }
