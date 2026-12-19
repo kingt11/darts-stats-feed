@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T15:15:16Z",
-  "matches_updated_at": "2026-12-19T15:15:16Z",
+  "generated_at": "2026-12-19T16:30:16Z",
+  "matches_updated_at": "2026-12-19T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 59,
+  "match_count": 60,
   "leaders": {
-    "total_180s": 396,
-    "matches_with_stats": 59,
+    "total_180s": 402,
+    "matches_with_stats": 60,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -3725,6 +3725,63 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222486",
+      "date": "2026-12-19",
+      "round": "R1",
+      "winner": "Danny Noppert",
+      "loser": "Brayden Hall",
+      "score_sets": "3-2",
+      "winner_avg": 93.19,
+      "loser_avg": 83.63,
+      "winner_180s": 5,
+      "loser_180s": 1,
+      "high_checkout": 132,
+      "status": "closed",
+      "start_time": "2026-12-19T15:21:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.19,
+        "checkout_percentage": 40.63,
+        "checkouts": 13,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 132,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 14,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 83.63,
+        "checkout_percentage": 29.17,
+        "checkouts": 7,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 106,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 11,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
