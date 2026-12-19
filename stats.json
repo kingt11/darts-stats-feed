@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T22:30:16Z",
-  "matches_updated_at": "2026-12-19T22:30:16Z",
+  "generated_at": "2026-12-19T23:45:16Z",
+  "matches_updated_at": "2026-12-19T23:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 63,
+  "match_count": 64,
   "leaders": {
-    "total_180s": 422,
-    "matches_with_stats": 63,
+    "total_180s": 432,
+    "matches_with_stats": 64,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -368,6 +368,17 @@
         "mean_match_avg": 86.2
       },
       {
+        "player": "Luke Woodhouse",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 13,
+        "100s_plus": 20,
+        "best_avg": 97.54,
+        "best_checkout": 102,
+        "mean_match_avg": 97.54
+      },
+      {
         "player": "Luke Littler",
         "matches": 1,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 97.11,
         "best_checkout": 122,
         "mean_match_avg": 97.11
-      },
-      {
-        "player": "Justin Hood",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 8,
-        "100s_plus": 10,
-        "best_avg": 93.6,
-        "best_checkout": 134,
-        "mean_match_avg": 93.6
       }
     ],
     "players_by_mean_avg": [
@@ -568,6 +568,17 @@
         "mean_match_avg": 97.73
       },
       {
+        "player": "Luke Woodhouse",
+        "matches": 1,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 13,
+        "100s_plus": 20,
+        "best_avg": 97.54,
+        "best_checkout": 102,
+        "mean_match_avg": 97.54
+      },
+      {
         "player": "Krzysztof Ratajski",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 96.39,
         "best_checkout": 126,
         "mean_match_avg": 96.39
-      },
-      {
-        "player": "Michael van Gerwen",
-        "matches": 1,
-        "won": 1,
-        "180s": 1,
-        "140s_plus": 8,
-        "100s_plus": 21,
-        "best_avg": 96.19,
-        "best_checkout": 160,
-        "mean_match_avg": 96.19
       }
     ]
   },
@@ -3903,7 +3903,7 @@
       "winner_180s": 8,
       "loser_180s": 2,
       "high_checkout": 136,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-19T21:34:00+00:00",
       "winner_stats": {
         "average_3_darts": 104.56,
@@ -3941,6 +3941,59 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222464",
+      "date": "2026-12-19",
+      "round": "R1",
+      "winner": "Luke Woodhouse",
+      "loser": "Ben Robb",
+      "score_sets": "3-1",
+      "winner_avg": 97.54,
+      "loser_avg": 85.96,
+      "winner_180s": 7,
+      "loser_180s": 3,
+      "high_checkout": 105,
+      "status": "closed",
+      "start_time": "2026-12-19T22:34:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 97.54,
+        "checkout_percentage": 31.43,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 102,
+        "scores_100s_plus": 20,
+        "scores_140s_plus": 13,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 85.96,
+        "checkout_percentage": 33.33,
+        "checkouts": 8,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 105,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 13,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
