@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T16:00:16Z",
-  "matches_updated_at": "2026-12-20T16:00:16Z",
+  "generated_at": "2026-12-20T16:45:16Z",
+  "matches_updated_at": "2026-12-20T16:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 67,
+  "match_count": 68,
   "leaders": {
-    "total_180s": 452,
-    "matches_with_stats": 67,
+    "total_180s": 462,
+    "matches_with_stats": 68,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -236,6 +236,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Scott Williams",
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 12,
+        "100s_plus": 34,
+        "best_avg": 93.85,
+        "best_checkout": 170,
+        "mean_match_avg": 93.72
+      },
+      {
         "player": "Jack Drayton",
         "matches": 2,
         "won": 2,
@@ -423,26 +434,15 @@
         "mean_match_avg": 97.54
       },
       {
-        "player": "Luke Littler",
-        "matches": 1,
+        "player": "Joe Cullen",
+        "matches": 2,
         "won": 1,
         "180s": 6,
-        "140s_plus": 7,
-        "100s_plus": 12,
-        "best_avg": 102.1,
-        "best_checkout": 89,
-        "mean_match_avg": 102.1
-      },
-      {
-        "player": "Adam Sevada",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 10,
-        "100s_plus": 30,
-        "best_avg": 87.51,
-        "best_checkout": 113,
-        "mean_match_avg": 87.51
+        "140s_plus": 17,
+        "100s_plus": 41,
+        "best_avg": 96.96,
+        "best_checkout": 144,
+        "mean_match_avg": 96.65
       }
     ],
     "players_by_mean_avg": [
@@ -601,17 +601,6 @@
         "mean_match_avg": 97.11
       },
       {
-        "player": "Joe Cullen",
-        "matches": 1,
-        "won": 1,
-        "180s": 2,
-        "140s_plus": 8,
-        "100s_plus": 24,
-        "best_avg": 96.96,
-        "best_checkout": 144,
-        "mean_match_avg": 96.96
-      },
-      {
         "player": "Luke Humphries",
         "matches": 1,
         "won": 1,
@@ -632,6 +621,17 @@
         "best_avg": 96.69,
         "best_checkout": 87,
         "mean_match_avg": 96.69
+      },
+      {
+        "player": "Joe Cullen",
+        "matches": 2,
+        "won": 1,
+        "180s": 6,
+        "140s_plus": 17,
+        "100s_plus": 41,
+        "best_avg": 96.96,
+        "best_checkout": 144,
+        "mean_match_avg": 96.65
       },
       {
         "player": "Chris Dobey",
@@ -4157,6 +4157,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222288",
+      "date": "2026-12-20",
+      "round": "R2",
+      "winner": "Scott Williams",
+      "loser": "Joe Cullen",
+      "score_sets": "3-0",
+      "winner_avg": 93.85,
+      "loser_avg": 96.34,
+      "winner_180s": 6,
+      "loser_180s": 4,
+      "high_checkout": 106,
+      "status": "closed",
+      "start_time": "2026-12-20T16:02:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.85,
+        "checkout_percentage": 60,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 106,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 7,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 96.34,
+        "checkout_percentage": 28.57,
+        "checkouts": 4,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 101,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 9,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
