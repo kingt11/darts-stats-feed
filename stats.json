@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T16:45:16Z",
-  "matches_updated_at": "2026-12-20T16:45:16Z",
+  "generated_at": "2026-12-20T20:00:16Z",
+  "matches_updated_at": "2026-12-20T20:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 68,
+  "match_count": 69,
   "leaders": {
-    "total_180s": 462,
-    "matches_with_stats": 68,
+    "total_180s": 480,
+    "matches_with_stats": 69,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -51,6 +51,13 @@
         "round": "R1"
       },
       {
+        "value": 100.3,
+        "player": "Kevin Doets",
+        "vs": "Connor Scutt",
+        "date": "2026-12-20",
+        "round": "R2"
+      },
+      {
         "value": 100.1,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -70,13 +77,6 @@
         "vs": "Peter Wright",
         "date": "2026-12-18",
         "round": "R1"
-      },
-      {
-        "value": 99.12,
-        "player": "Jack Drayton",
-        "vs": "Jeffrey de Graaf",
-        "date": "2026-12-20",
-        "round": "R2"
       }
     ],
     "highest_checkouts": [
@@ -153,6 +153,13 @@
     ],
     "most_180s_in_a_match": [
       {
+        "value": 13,
+        "player": "Kevin Doets",
+        "vs": "Connor Scutt",
+        "date": "2026-12-20",
+        "round": "R2"
+      },
+      {
         "value": 12,
         "player": "Tom Sykes",
         "vs": "Ryan Searle",
@@ -214,16 +221,20 @@
         "vs": "Gary Mawson",
         "date": "2026-12-12",
         "round": "R1"
-      },
-      {
-        "value": 7,
-        "player": "Michael Smith",
-        "vs": "Brody Klinge",
-        "date": "2026-12-14",
-        "round": "R1"
       }
     ],
     "players_by_180s": [
+      {
+        "player": "Kevin Doets",
+        "matches": 2,
+        "won": 2,
+        "180s": 17,
+        "140s_plus": 16,
+        "100s_plus": 33,
+        "best_avg": 100.3,
+        "best_checkout": 105,
+        "mean_match_avg": 92.38
+      },
       {
         "player": "Tom Sykes",
         "matches": 1,
@@ -245,6 +256,17 @@
         "best_avg": 93.85,
         "best_checkout": 170,
         "mean_match_avg": 93.72
+      },
+      {
+        "player": "Connor Scutt",
+        "matches": 2,
+        "won": 1,
+        "180s": 10,
+        "140s_plus": 23,
+        "100s_plus": 32,
+        "best_avg": 100.1,
+        "best_checkout": 167,
+        "mean_match_avg": 97.06
       },
       {
         "player": "Jack Drayton",
@@ -421,28 +443,6 @@
         "best_avg": 86.2,
         "best_checkout": 120,
         "mean_match_avg": 86.2
-      },
-      {
-        "player": "Luke Woodhouse",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 13,
-        "100s_plus": 20,
-        "best_avg": 97.54,
-        "best_checkout": 102,
-        "mean_match_avg": 97.54
-      },
-      {
-        "player": "Joe Cullen",
-        "matches": 2,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 17,
-        "100s_plus": 41,
-        "best_avg": 96.96,
-        "best_checkout": 144,
-        "mean_match_avg": 96.65
       }
     ],
     "players_by_mean_avg": [
@@ -511,17 +511,6 @@
         "best_avg": 100.3,
         "best_checkout": 130,
         "mean_match_avg": 100.3
-      },
-      {
-        "player": "Connor Scutt",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 11,
-        "100s_plus": 19,
-        "best_avg": 100.1,
-        "best_checkout": 167,
-        "mean_match_avg": 100.1
       },
       {
         "player": "Ross Smith",
@@ -599,6 +588,17 @@
         "best_avg": 97.11,
         "best_checkout": 122,
         "mean_match_avg": 97.11
+      },
+      {
+        "player": "Connor Scutt",
+        "matches": 2,
+        "won": 1,
+        "180s": 10,
+        "140s_plus": 23,
+        "100s_plus": 32,
+        "best_avg": 100.1,
+        "best_checkout": 167,
+        "mean_match_avg": 97.06
       },
       {
         "player": "Luke Humphries",
@@ -4206,6 +4206,59 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222300",
+      "date": "2026-12-20",
+      "round": "R2",
+      "winner": "Kevin Doets",
+      "loser": "Connor Scutt",
+      "score_sets": "3-1",
+      "winner_avg": 100.3,
+      "loser_avg": 94.03,
+      "winner_180s": 13,
+      "loser_180s": 5,
+      "high_checkout": 105,
+      "status": "ended",
+      "start_time": "2026-12-20T19:18:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 100.3,
+        "checkout_percentage": 40.74,
+        "checkouts": 11,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 105,
+        "scores_100s_plus": 18,
+        "scores_140s_plus": 7,
+        "scores_180s": 13
+      },
+      "loser_stats": {
+        "average_3_darts": 94.03,
+        "checkout_percentage": 53.85,
+        "checkouts": 7,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 88,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 12,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
