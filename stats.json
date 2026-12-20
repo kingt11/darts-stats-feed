@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T15:00:16Z",
-  "matches_updated_at": "2026-12-20T15:00:16Z",
+  "generated_at": "2026-12-20T16:00:16Z",
+  "matches_updated_at": "2026-12-20T16:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 66,
+  "match_count": 67,
   "leaders": {
-    "total_180s": 444,
-    "matches_with_stats": 66,
+    "total_180s": 452,
+    "matches_with_stats": 67,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -72,11 +72,11 @@
         "round": "R1"
       },
       {
-        "value": 97.73,
-        "player": "Max Hopp",
-        "vs": "Greg Ritchie",
-        "date": "2026-12-11",
-        "round": "R1"
+        "value": 99.12,
+        "player": "Jack Drayton",
+        "vs": "Jeffrey de Graaf",
+        "date": "2026-12-20",
+        "round": "R2"
       }
     ],
     "highest_checkouts": [
@@ -234,6 +234,17 @@
         "best_avg": 100.3,
         "best_checkout": 130,
         "mean_match_avg": 100.3
+      },
+      {
+        "player": "Jack Drayton",
+        "matches": 2,
+        "won": 2,
+        "180s": 9,
+        "140s_plus": 18,
+        "100s_plus": 48,
+        "best_avg": 99.12,
+        "best_checkout": 118,
+        "mean_match_avg": 94.48
       },
       {
         "player": "Jamai van den Herik",
@@ -432,17 +443,6 @@
         "best_avg": 87.51,
         "best_checkout": 113,
         "mean_match_avg": 87.51
-      },
-      {
-        "player": "Maik Kuivenhoven",
-        "matches": 1,
-        "won": 0,
-        "180s": 6,
-        "140s_plus": 7,
-        "100s_plus": 25,
-        "best_avg": 83.49,
-        "best_checkout": 107,
-        "mean_match_avg": 83.49
       }
     ],
     "players_by_mean_avg": [
@@ -4100,6 +4100,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222296",
+      "date": "2026-12-20",
+      "round": "R2",
+      "winner": "Jack Drayton",
+      "loser": "Jeffrey de Graaf",
+      "score_sets": "3-2",
+      "winner_avg": 99.12,
+      "loser_avg": 91.79,
+      "winner_180s": 5,
+      "loser_180s": 3,
+      "high_checkout": 118,
+      "status": "closed",
+      "start_time": "2026-12-20T14:56:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 99.12,
+        "checkout_percentage": 39.39,
+        "checkouts": 13,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 118,
+        "scores_100s_plus": 29,
+        "scores_140s_plus": 11,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 91.79,
+        "checkout_percentage": 23.08,
+        "checkouts": 6,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 94,
+        "scores_100s_plus": 26,
+        "scores_140s_plus": 9,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
