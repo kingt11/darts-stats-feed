@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T21:00:16Z",
-  "matches_updated_at": "2026-12-20T21:00:16Z",
+  "generated_at": "2026-12-20T22:00:16Z",
+  "matches_updated_at": "2026-12-20T22:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 70,
+  "match_count": 71,
   "leaders": {
-    "total_180s": 490,
-    "matches_with_stats": 70,
+    "total_180s": 501,
+    "matches_with_stats": 71,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -209,17 +209,17 @@
         "round": "R1"
       },
       {
+        "value": 8,
+        "player": "Luke Littler",
+        "vs": "Adam Sevada",
+        "date": "2026-12-20",
+        "round": "R2"
+      },
+      {
         "value": 7,
         "player": "Max Hopp",
         "vs": "Greg Ritchie",
         "date": "2026-12-11",
-        "round": "R1"
-      },
-      {
-        "value": 7,
-        "player": "Niels Zonneveld",
-        "vs": "Gary Mawson",
-        "date": "2026-12-12",
         "round": "R1"
       }
     ],
@@ -234,6 +234,17 @@
         "best_avg": 100.3,
         "best_checkout": 105,
         "mean_match_avg": 92.38
+      },
+      {
+        "player": "Luke Littler",
+        "matches": 2,
+        "won": 2,
+        "180s": 14,
+        "140s_plus": 15,
+        "100s_plus": 20,
+        "best_avg": 102.1,
+        "best_checkout": 89,
+        "mean_match_avg": 99.09
       },
       {
         "player": "Beau Greaves",
@@ -300,6 +311,17 @@
         "best_avg": 93.05,
         "best_checkout": 102,
         "mean_match_avg": 93.05
+      },
+      {
+        "player": "Adam Sevada",
+        "matches": 2,
+        "won": 1,
+        "180s": 9,
+        "140s_plus": 14,
+        "100s_plus": 42,
+        "best_avg": 87.84,
+        "best_checkout": 113,
+        "mean_match_avg": 87.68
       },
       {
         "player": "Ian White",
@@ -421,28 +443,6 @@
         "best_avg": 97.73,
         "best_checkout": 106,
         "mean_match_avg": 97.73
-      },
-      {
-        "player": "Michael Smith",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 8,
-        "100s_plus": 7,
-        "best_avg": 105.98,
-        "best_checkout": 167,
-        "mean_match_avg": 105.98
-      },
-      {
-        "player": "Alan Soutar",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 9,
-        "100s_plus": 16,
-        "best_avg": 96.69,
-        "best_checkout": 87,
-        "mean_match_avg": 96.69
       }
     ],
     "players_by_mean_avg": [
@@ -478,17 +478,6 @@
         "best_avg": 104.01,
         "best_checkout": 156,
         "mean_match_avg": 104.01
-      },
-      {
-        "player": "Luke Littler",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 7,
-        "100s_plus": 12,
-        "best_avg": 102.1,
-        "best_checkout": 89,
-        "mean_match_avg": 102.1
       },
       {
         "player": "Gian van Veen",
@@ -533,6 +522,17 @@
         "best_avg": 99.17,
         "best_checkout": 160,
         "mean_match_avg": 99.17
+      },
+      {
+        "player": "Luke Littler",
+        "matches": 2,
+        "won": 2,
+        "180s": 14,
+        "140s_plus": 15,
+        "100s_plus": 20,
+        "best_avg": 102.1,
+        "best_checkout": 89,
+        "mean_match_avg": 99.09
       },
       {
         "player": "Max Hopp",
@@ -4274,7 +4274,7 @@
       "winner_180s": 6,
       "loser_180s": 4,
       "high_checkout": 120,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-20T20:15:00+00:00",
       "winner_stats": {
         "average_3_darts": 97.88,
@@ -4316,6 +4316,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222286",
+      "date": "2026-12-20",
+      "round": "R2",
+      "winner": "Luke Littler",
+      "loser": "Adam Sevada",
+      "score_sets": "3-0",
+      "winner_avg": 96.09,
+      "loser_avg": 87.84,
+      "winner_180s": 8,
+      "loser_180s": 3,
+      "high_checkout": 84,
+      "status": "ended",
+      "start_time": "2026-12-20T21:18:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.09,
+        "checkout_percentage": 31.03,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 44,
+        "scores_100s_plus": 8,
+        "scores_140s_plus": 8,
+        "scores_180s": 8
+      },
+      "loser_stats": {
+        "average_3_darts": 87.84,
+        "checkout_percentage": 33.33,
+        "checkouts": 2,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 84,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 4,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
