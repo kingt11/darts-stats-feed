@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T15:00:16Z",
-  "matches_updated_at": "2026-12-21T15:00:16Z",
+  "generated_at": "2026-12-21T16:00:16Z",
+  "matches_updated_at": "2026-12-21T16:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 74,
+  "match_count": 75,
   "leaders": {
-    "total_180s": 522,
-    "matches_with_stats": 74,
+    "total_180s": 529,
+    "matches_with_stats": 75,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -302,6 +302,17 @@
         "mean_match_avg": 97.06
       },
       {
+        "player": "Adam Gawlas",
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 19,
+        "100s_plus": 34,
+        "best_avg": 94.95,
+        "best_checkout": 121,
+        "mean_match_avg": 92.43
+      },
+      {
         "player": "Jack Drayton",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 104.56,
         "best_checkout": 136,
         "mean_match_avg": 104.56
-      },
-      {
-        "player": "Max Hopp",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 11,
-        "100s_plus": 27,
-        "best_avg": 97.73,
-        "best_checkout": 155,
-        "mean_match_avg": 97.73
       }
     ],
     "players_by_mean_avg": [
@@ -4486,7 +4486,7 @@
       "winner_180s": 4,
       "loser_180s": 3,
       "high_checkout": 100,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-21T13:53:00+00:00",
       "winner_stats": {
         "average_3_darts": 93.76,
@@ -4524,6 +4524,59 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222250",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Adam Gawlas",
+      "loser": "Charlie Manby",
+      "score_sets": "3-1",
+      "winner_avg": 94.95,
+      "loser_avg": 94.38,
+      "winner_180s": 4,
+      "loser_180s": 3,
+      "high_checkout": 121,
+      "status": "ended",
+      "start_time": "2026-12-21T15:02:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 94.95,
+        "checkout_percentage": 43.48,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 121,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 13,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 94.38,
+        "checkout_percentage": 50,
+        "checkouts": 6,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 102,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 7,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
