@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T03:00:16Z",
-  "matches_updated_at": "2026-12-21T00:30:17Z",
+  "generated_at": "2026-12-21T14:00:16Z",
+  "matches_updated_at": "2026-12-21T14:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 72,
+  "match_count": 73,
   "leaders": {
-    "total_180s": 506,
-    "matches_with_stats": 72,
+    "total_180s": 515,
+    "matches_with_stats": 73,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -269,6 +269,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "William O’Connor",
+        "matches": 2,
+        "won": 1,
+        "180s": 11,
+        "140s_plus": 20,
+        "100s_plus": 33,
+        "best_avg": 95.53,
+        "best_checkout": 116,
+        "mean_match_avg": 95.37
+      },
+      {
         "player": "Scott Williams",
         "matches": 2,
         "won": 2,
@@ -431,17 +442,6 @@
         "100s_plus": 27,
         "best_avg": 97.73,
         "best_checkout": 155,
-        "mean_match_avg": 97.73
-      },
-      {
-        "player": "Niels Zonneveld",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 8,
-        "100s_plus": 13,
-        "best_avg": 97.73,
-        "best_checkout": 106,
         "mean_match_avg": 97.73
       }
     ],
@@ -4414,6 +4414,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222304",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Ritchie Edhouse",
+      "loser": "William O’Connor",
+      "score_sets": "3-2",
+      "winner_avg": 95.48,
+      "loser_avg": 95.21,
+      "winner_180s": 3,
+      "loser_180s": 6,
+      "high_checkout": 116,
+      "status": "closed",
+      "start_time": "2026-12-21T12:49:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 95.48,
+        "checkout_percentage": 44.44,
+        "checkouts": 12,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 116,
+        "scores_100s_plus": 27,
+        "scores_140s_plus": 14,
+        "scores_180s": 3
+      },
+      "loser_stats": {
+        "average_3_darts": 95.21,
+        "checkout_percentage": 50,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 116,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 12,
+        "scores_180s": 6
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
