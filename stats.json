@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T21:15:16Z",
-  "matches_updated_at": "2026-12-21T21:15:16Z",
+  "generated_at": "2026-12-21T22:00:16Z",
+  "matches_updated_at": "2026-12-21T22:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 78,
+  "match_count": 79,
   "leaders": {
-    "total_180s": 549,
-    "matches_with_stats": 78,
+    "total_180s": 558,
+    "matches_with_stats": 79,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -291,6 +291,17 @@
         "mean_match_avg": 92.16
       },
       {
+        "player": "Bradley Brooks",
+        "matches": 2,
+        "won": 1,
+        "180s": 11,
+        "140s_plus": 14,
+        "100s_plus": 32,
+        "best_avg": 90.79,
+        "best_checkout": 100,
+        "mean_match_avg": 86.74
+      },
+      {
         "player": "William O’Connor",
         "matches": 2,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 96.58,
         "best_checkout": 121,
         "mean_match_avg": 94.59
-      },
-      {
-        "player": "Cor Dekker",
-        "matches": 2,
-        "won": 2,
-        "180s": 8,
-        "140s_plus": 23,
-        "100s_plus": 55,
-        "best_avg": 91.98,
-        "best_checkout": 161,
-        "mean_match_avg": 90.03
       }
     ],
     "players_by_mean_avg": [
@@ -568,6 +568,17 @@
         "mean_match_avg": 97.73
       },
       {
+        "player": "Luke Humphries",
+        "matches": 2,
+        "won": 2,
+        "180s": 5,
+        "140s_plus": 16,
+        "100s_plus": 30,
+        "best_avg": 98.58,
+        "best_checkout": 121,
+        "mean_match_avg": 97.67
+      },
+      {
         "player": "Luke Woodhouse",
         "matches": 1,
         "won": 1,
@@ -588,17 +599,6 @@
         "best_avg": 100.1,
         "best_checkout": 167,
         "mean_match_avg": 97.06
-      },
-      {
-        "player": "Luke Humphries",
-        "matches": 1,
-        "won": 1,
-        "180s": 1,
-        "140s_plus": 7,
-        "100s_plus": 19,
-        "best_avg": 96.76,
-        "best_checkout": 121,
-        "mean_match_avg": 96.76
       },
       {
         "player": "Alan Soutar",
@@ -4732,6 +4732,55 @@
         [
           4,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222302",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Luke Humphries",
+      "loser": "Bradley Brooks",
+      "score_sets": "3-0",
+      "winner_avg": 98.58,
+      "loser_avg": 90.79,
+      "winner_180s": 4,
+      "loser_180s": 5,
+      "high_checkout": 100,
+      "status": "closed",
+      "start_time": "2026-12-21T21:24:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 98.58,
+        "checkout_percentage": 34.62,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 74,
+        "scores_100s_plus": 11,
+        "scores_140s_plus": 9,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 90.79,
+        "checkout_percentage": 15.38,
+        "checkouts": 2,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 100,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 3,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
