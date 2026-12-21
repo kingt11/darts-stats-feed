@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T22:00:16Z",
-  "matches_updated_at": "2026-12-21T22:00:16Z",
+  "generated_at": "2026-12-21T23:00:16Z",
+  "matches_updated_at": "2026-12-21T23:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 79,
+  "match_count": 80,
   "leaders": {
-    "total_180s": 558,
-    "matches_with_stats": 79,
+    "total_180s": 568,
+    "matches_with_stats": 80,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -247,6 +247,17 @@
         "mean_match_avg": 99.09
       },
       {
+        "player": "Nathan Aspinall",
+        "matches": 2,
+        "won": 1,
+        "180s": 13,
+        "140s_plus": 19,
+        "100s_plus": 48,
+        "best_avg": 104.56,
+        "best_checkout": 136,
+        "mean_match_avg": 100.83
+      },
+      {
         "player": "Beau Greaves",
         "matches": 2,
         "won": 2,
@@ -368,6 +379,17 @@
         "mean_match_avg": 94.48
       },
       {
+        "player": "Callan Rydz",
+        "matches": 2,
+        "won": 2,
+        "180s": 9,
+        "140s_plus": 16,
+        "100s_plus": 32,
+        "best_avg": 93.24,
+        "best_checkout": 146,
+        "mean_match_avg": 92.1
+      },
+      {
         "player": "Jamai van den Herik",
         "matches": 1,
         "won": 0,
@@ -421,28 +443,6 @@
         "best_avg": 93.94,
         "best_checkout": 96,
         "mean_match_avg": 93.94
-      },
-      {
-        "player": "Gabriel Clemens",
-        "matches": 2,
-        "won": 1,
-        "180s": 8,
-        "140s_plus": 27,
-        "100s_plus": 36,
-        "best_avg": 89.86,
-        "best_checkout": 152,
-        "mean_match_avg": 89.72
-      },
-      {
-        "player": "Andrew Gilding",
-        "matches": 2,
-        "won": 2,
-        "180s": 8,
-        "140s_plus": 17,
-        "100s_plus": 45,
-        "best_avg": 96.58,
-        "best_checkout": 121,
-        "mean_match_avg": 94.59
       }
     ],
     "players_by_mean_avg": [
@@ -456,17 +456,6 @@
         "best_avg": 105.98,
         "best_checkout": 167,
         "mean_match_avg": 105.98
-      },
-      {
-        "player": "Nathan Aspinall",
-        "matches": 1,
-        "won": 1,
-        "180s": 8,
-        "140s_plus": 8,
-        "100s_plus": 25,
-        "best_avg": 104.56,
-        "best_checkout": 136,
-        "mean_match_avg": 104.56
       },
       {
         "player": "Rob Owen",
@@ -489,6 +478,17 @@
         "best_avg": 100.95,
         "best_checkout": 136,
         "mean_match_avg": 100.95
+      },
+      {
+        "player": "Nathan Aspinall",
+        "matches": 2,
+        "won": 1,
+        "180s": 13,
+        "140s_plus": 19,
+        "100s_plus": 48,
+        "best_avg": 104.56,
+        "best_checkout": 136,
+        "mean_match_avg": 100.83
       },
       {
         "player": "Tom Sykes",
@@ -4781,6 +4781,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222306",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Callan Rydz",
+      "loser": "Nathan Aspinall",
+      "score_sets": "3-1",
+      "winner_avg": 90.96,
+      "loser_avg": 97.09,
+      "winner_180s": 5,
+      "loser_180s": 5,
+      "high_checkout": 146,
+      "status": "closed",
+      "start_time": "2026-12-21T22:09:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 90.96,
+        "checkout_percentage": 33.33,
+        "checkouts": 10,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 146,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 8,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 97.09,
+        "checkout_percentage": 25,
+        "checkouts": 7,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 76,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 11,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
