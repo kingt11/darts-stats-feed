@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T17:00:16Z",
-  "matches_updated_at": "2026-12-21T17:00:16Z",
+  "generated_at": "2026-12-21T20:15:16Z",
+  "matches_updated_at": "2026-12-21T20:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 76,
+  "match_count": 77,
   "leaders": {
-    "total_180s": 535,
-    "matches_with_stats": 76,
+    "total_180s": 540,
+    "matches_with_stats": 77,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -109,6 +109,13 @@
         "round": "R1"
       },
       {
+        "value": 170,
+        "player": "Martin Schindler",
+        "vs": "Karel Sedlacek",
+        "date": "2026-12-21",
+        "round": "R2"
+      },
+      {
         "value": 167,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -140,13 +147,6 @@
         "value": 161,
         "player": "Cor Dekker",
         "vs": "Ian White",
-        "date": "2026-12-20",
-        "round": "R2"
-      },
-      {
-        "value": 161,
-        "player": "Haruki Muramatsu",
-        "vs": "Andrew Gilding",
         "date": "2026-12-20",
         "round": "R2"
       }
@@ -324,6 +324,17 @@
         "mean_match_avg": 92.43
       },
       {
+        "player": "Martin Schindler",
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 20,
+        "100s_plus": 28,
+        "best_avg": 95.98,
+        "best_checkout": 170,
+        "mean_match_avg": 95.43
+      },
+      {
         "player": "Jack Drayton",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 90.5,
         "best_checkout": 142,
         "mean_match_avg": 90.5
-      },
-      {
-        "player": "Raymond Smith",
-        "matches": 1,
-        "won": 1,
-        "180s": 8,
-        "140s_plus": 12,
-        "100s_plus": 33,
-        "best_avg": 92.52,
-        "best_checkout": 160,
-        "mean_match_avg": 92.52
       }
     ],
     "players_by_mean_avg": [
@@ -656,15 +656,15 @@
         "mean_match_avg": 96.19
       },
       {
-        "player": "Martin Schindler",
+        "player": "Ryan Searle",
         "matches": 1,
         "won": 1,
-        "180s": 6,
-        "140s_plus": 11,
-        "100s_plus": 16,
-        "best_avg": 95.98,
-        "best_checkout": 114,
-        "mean_match_avg": 95.98
+        "180s": 9,
+        "140s_plus": 20,
+        "100s_plus": 32,
+        "best_avg": 95.96,
+        "best_checkout": 81,
+        "mean_match_avg": 95.96
       }
     ]
   },
@@ -4626,6 +4626,55 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222258",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Martin Schindler",
+      "loser": "Karel Sedlacek",
+      "score_sets": "3-0",
+      "winner_avg": 94.88,
+      "loser_avg": 94.88,
+      "winner_180s": 4,
+      "loser_180s": 1,
+      "high_checkout": 170,
+      "status": "closed",
+      "start_time": "2026-12-21T19:21:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 94.88,
+        "checkout_percentage": 32.14,
+        "checkouts": 9,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 170,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 9,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 94.88,
+        "checkout_percentage": 26.32,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 60,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 14,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
