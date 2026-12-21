@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T22:45:16Z",
-  "matches_updated_at": "2026-12-20T22:45:16Z",
+  "generated_at": "2026-12-21T00:30:17Z",
+  "matches_updated_at": "2026-12-21T00:30:17Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
   "match_count": 72,
@@ -4380,7 +4380,7 @@
       "winner_180s": 1,
       "loser_180s": 4,
       "high_checkout": 70,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-20T22:05:00+00:00",
       "winner_stats": {
         "average_3_darts": 89.56,
