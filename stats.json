@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T16:00:16Z",
-  "matches_updated_at": "2026-12-21T16:00:16Z",
+  "generated_at": "2026-12-21T17:00:16Z",
+  "matches_updated_at": "2026-12-21T17:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 75,
+  "match_count": 76,
   "leaders": {
-    "total_180s": 529,
-    "matches_with_stats": 75,
+    "total_180s": 535,
+    "matches_with_stats": 76,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -269,6 +269,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Rob Cross",
+        "matches": 2,
+        "won": 2,
+        "180s": 11,
+        "140s_plus": 19,
+        "100s_plus": 30,
+        "best_avg": 98.36,
+        "best_checkout": 122,
+        "mean_match_avg": 97.73
+      },
+      {
         "player": "William O’Connor",
         "matches": 2,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 92.52,
         "best_checkout": 160,
         "mean_match_avg": 92.52
-      },
-      {
-        "player": "Nathan Aspinall",
-        "matches": 1,
-        "won": 1,
-        "180s": 8,
-        "140s_plus": 8,
-        "100s_plus": 25,
-        "best_avg": 104.56,
-        "best_checkout": 136,
-        "mean_match_avg": 104.56
       }
     ],
     "players_by_mean_avg": [
@@ -557,6 +557,17 @@
         "mean_match_avg": 97.73
       },
       {
+        "player": "Rob Cross",
+        "matches": 2,
+        "won": 2,
+        "180s": 11,
+        "140s_plus": 19,
+        "100s_plus": 30,
+        "best_avg": 98.36,
+        "best_checkout": 122,
+        "mean_match_avg": 97.73
+      },
+      {
         "player": "Luke Woodhouse",
         "matches": 1,
         "won": 1,
@@ -566,17 +577,6 @@
         "best_avg": 97.54,
         "best_checkout": 102,
         "mean_match_avg": 97.54
-      },
-      {
-        "player": "Rob Cross",
-        "matches": 1,
-        "won": 1,
-        "180s": 6,
-        "140s_plus": 8,
-        "100s_plus": 17,
-        "best_avg": 97.11,
-        "best_checkout": 122,
-        "mean_match_avg": 97.11
       },
       {
         "player": "Connor Scutt",
@@ -4539,7 +4539,7 @@
       "winner_180s": 4,
       "loser_180s": 3,
       "high_checkout": 121,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-21T15:02:00+00:00",
       "winner_stats": {
         "average_3_darts": 94.95,
@@ -4577,6 +4577,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222308",
+      "date": "2026-12-21",
+      "round": "R2",
+      "winner": "Rob Cross",
+      "loser": "Ricardo Pietreczko",
+      "score_sets": "3-0",
+      "winner_avg": 98.36,
+      "loser_avg": 88.47,
+      "winner_180s": 5,
+      "loser_180s": 1,
+      "high_checkout": 118,
+      "status": "closed",
+      "start_time": "2026-12-21T16:03:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 98.36,
+        "checkout_percentage": 31.03,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 81,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 11,
+        "scores_180s": 5
+      },
+      "loser_stats": {
+        "average_3_darts": 88.47,
+        "checkout_percentage": 55.56,
+        "checkouts": 5,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 118,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 6,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
