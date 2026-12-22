@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T21:00:16Z",
-  "matches_updated_at": "2026-12-22T21:00:16Z",
+  "generated_at": "2026-12-22T22:00:16Z",
+  "matches_updated_at": "2026-12-22T22:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 86,
+  "match_count": 87,
   "leaders": {
-    "total_180s": 606,
-    "matches_with_stats": 86,
+    "total_180s": 619,
+    "matches_with_stats": 87,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -28,6 +28,13 @@
         "vs": "David Cameron",
         "date": "2026-12-16",
         "round": "R1"
+      },
+      {
+        "value": 103.64,
+        "player": "Gian van Veen",
+        "vs": "Henry Coates",
+        "date": "2026-12-22",
+        "round": "R2"
       },
       {
         "value": 102.1,
@@ -69,13 +76,6 @@
         "player": "Ross Smith",
         "vs": "Rusty-Jake Rodriguez",
         "date": "2026-12-14",
-        "round": "R1"
-      },
-      {
-        "value": 99.17,
-        "player": "Henry Coates",
-        "vs": "Peter Wright",
-        "date": "2026-12-18",
         "round": "R1"
       }
     ],
@@ -174,6 +174,13 @@
         "round": "R2"
       },
       {
+        "value": 10,
+        "player": "Gian van Veen",
+        "vs": "Henry Coates",
+        "date": "2026-12-22",
+        "round": "R2"
+      },
+      {
         "value": 9,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
@@ -214,13 +221,6 @@
         "vs": "Jimmy van Schie",
         "date": "2026-12-19",
         "round": "R1"
-      },
-      {
-        "value": 8,
-        "player": "Luke Littler",
-        "vs": "Adam Sevada",
-        "date": "2026-12-20",
-        "round": "R2"
       }
     ],
     "players_by_180s": [
@@ -379,6 +379,17 @@
         "mean_match_avg": 97.06
       },
       {
+        "player": "Gian van Veen",
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 17,
+        "100s_plus": 33,
+        "best_avg": 103.64,
+        "best_checkout": 136,
+        "mean_match_avg": 102.3
+      },
+      {
         "player": "Adam Gawlas",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 93.24,
         "best_checkout": 146,
         "mean_match_avg": 92.1
-      },
-      {
-        "player": "Jamai van den Herik",
-        "matches": 1,
-        "won": 0,
-        "180s": 9,
-        "140s_plus": 11,
-        "100s_plus": 22,
-        "best_avg": 93.05,
-        "best_checkout": 102,
-        "mean_match_avg": 93.05
       }
     ],
     "players_by_mean_avg": [
@@ -459,14 +459,14 @@
       },
       {
         "player": "Gian van Veen",
-        "matches": 1,
-        "won": 1,
-        "180s": 0,
-        "140s_plus": 10,
-        "100s_plus": 17,
-        "best_avg": 100.95,
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 17,
+        "100s_plus": 33,
+        "best_avg": 103.64,
         "best_checkout": 136,
-        "mean_match_avg": 100.95
+        "mean_match_avg": 102.3
       },
       {
         "player": "Nathan Aspinall",
@@ -500,17 +500,6 @@
         "best_avg": 99.47,
         "best_checkout": 122,
         "mean_match_avg": 99.47
-      },
-      {
-        "player": "Henry Coates",
-        "matches": 1,
-        "won": 1,
-        "180s": 4,
-        "140s_plus": 12,
-        "100s_plus": 15,
-        "best_avg": 99.17,
-        "best_checkout": 160,
-        "mean_match_avg": 99.17
       },
       {
         "player": "Luke Littler",
@@ -654,6 +643,17 @@
         "best_avg": 98.18,
         "best_checkout": 137,
         "mean_match_avg": 96.06
+      },
+      {
+        "player": "Henry Coates",
+        "matches": 2,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 17,
+        "100s_plus": 39,
+        "best_avg": 99.17,
+        "best_checkout": 160,
+        "mean_match_avg": 95.97
       },
       {
         "player": "Ryan Searle",
@@ -5118,7 +5118,7 @@
       "winner_180s": 2,
       "loser_180s": 2,
       "high_checkout": 137,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-22T20:24:00+00:00",
       "winner_stats": {
         "average_3_darts": 98.18,
@@ -5152,6 +5152,55 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222254",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Gian van Veen",
+      "loser": "Henry Coates",
+      "score_sets": "3-0",
+      "winner_avg": 103.64,
+      "loser_avg": 92.78,
+      "winner_180s": 10,
+      "loser_180s": 3,
+      "high_checkout": 104,
+      "status": "closed",
+      "start_time": "2026-12-22T21:10:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 103.64,
+        "checkout_percentage": 34.62,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 90,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 7,
+        "scores_180s": 10
+      },
+      "loser_stats": {
+        "average_3_darts": 92.78,
+        "checkout_percentage": 31.58,
+        "checkouts": 6,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 104,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 5,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
