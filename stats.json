@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T03:00:16Z",
-  "matches_updated_at": "2026-12-21T23:00:16Z",
+  "generated_at": "2026-12-22T14:15:16Z",
+  "matches_updated_at": "2026-12-22T14:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 80,
+  "match_count": 81,
   "leaders": {
-    "total_180s": 568,
-    "matches_with_stats": 80,
+    "total_180s": 572,
+    "matches_with_stats": 81,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -4834,6 +4834,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222256",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Daryl Gurney",
+      "loser": "Mensur Suljovic",
+      "score_sets": "3-2",
+      "winner_avg": 96.4,
+      "loser_avg": 96.33,
+      "winner_180s": 2,
+      "loser_180s": 2,
+      "high_checkout": 140,
+      "status": "closed",
+      "start_time": "2026-12-22T12:49:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.4,
+        "checkout_percentage": 64.71,
+        "checkouts": 11,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 136,
+        "scores_100s_plus": 34,
+        "scores_140s_plus": 15,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 96.33,
+        "checkout_percentage": 45,
+        "checkouts": 9,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 140,
+        "scores_100s_plus": 32,
+        "scores_140s_plus": 16,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
