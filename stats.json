@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T15:30:16Z",
-  "matches_updated_at": "2026-12-22T15:30:16Z",
+  "generated_at": "2026-12-22T16:45:16Z",
+  "matches_updated_at": "2026-12-22T16:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 82,
+  "match_count": 83,
   "leaders": {
-    "total_180s": 579,
-    "matches_with_stats": 82,
+    "total_180s": 587,
+    "matches_with_stats": 83,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -144,10 +144,10 @@
         "round": "R1"
       },
       {
-        "value": 161,
-        "player": "Cor Dekker",
-        "vs": "Ian White",
-        "date": "2026-12-20",
+        "value": 167,
+        "player": "Justin Hood",
+        "vs": "Danny Noppert",
+        "date": "2026-12-22",
         "round": "R2"
       }
     ],
@@ -379,6 +379,17 @@
         "mean_match_avg": 95.43
       },
       {
+        "player": "Danny Noppert",
+        "matches": 2,
+        "won": 1,
+        "180s": 10,
+        "140s_plus": 27,
+        "100s_plus": 40,
+        "best_avg": 94.35,
+        "best_checkout": 132,
+        "mean_match_avg": 93.77
+      },
+      {
         "player": "Jack Drayton",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 96.39,
         "best_checkout": 126,
         "mean_match_avg": 92.58
-      },
-      {
-        "player": "Ryan Searle",
-        "matches": 1,
-        "won": 1,
-        "180s": 9,
-        "140s_plus": 20,
-        "100s_plus": 32,
-        "best_avg": 95.96,
-        "best_checkout": 81,
-        "mean_match_avg": 95.96
       }
     ],
     "players_by_mean_avg": [
@@ -4948,6 +4948,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222266",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Justin Hood",
+      "loser": "Danny Noppert",
+      "score_sets": "3-1",
+      "winner_avg": 97.18,
+      "loser_avg": 94.35,
+      "winner_180s": 3,
+      "loser_180s": 5,
+      "high_checkout": 167,
+      "status": "closed",
+      "start_time": "2026-12-22T15:30:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 97.18,
+        "checkout_percentage": 58.82,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 15,
+        "scores_180s": 3
+      },
+      "loser_stats": {
+        "average_3_darts": 94.35,
+        "checkout_percentage": 32.14,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 130,
+        "scores_100s_plus": 18,
+        "scores_140s_plus": 13,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
