@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T20:15:16Z",
-  "matches_updated_at": "2026-12-22T20:15:16Z",
+  "generated_at": "2026-12-22T21:00:16Z",
+  "matches_updated_at": "2026-12-22T21:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 85,
+  "match_count": 86,
   "leaders": {
-    "total_180s": 602,
-    "matches_with_stats": 85,
+    "total_180s": 606,
+    "matches_with_stats": 86,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -447,17 +447,6 @@
     ],
     "players_by_mean_avg": [
       {
-        "player": "Michael Smith",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 8,
-        "100s_plus": 7,
-        "best_avg": 105.98,
-        "best_checkout": 167,
-        "mean_match_avg": 105.98
-      },
-      {
         "player": "Rob Owen",
         "matches": 1,
         "won": 1,
@@ -568,6 +557,17 @@
         "mean_match_avg": 97.67
       },
       {
+        "player": "Michael Smith",
+        "matches": 2,
+        "won": 1,
+        "180s": 9,
+        "140s_plus": 15,
+        "100s_plus": 18,
+        "best_avg": 105.98,
+        "best_checkout": 167,
+        "mean_match_avg": 97.62
+      },
+      {
         "player": "Luke Woodhouse",
         "matches": 1,
         "won": 1,
@@ -645,6 +645,17 @@
         "mean_match_avg": 96.19
       },
       {
+        "player": "Gary Anderson",
+        "matches": 2,
+        "won": 2,
+        "180s": 7,
+        "140s_plus": 16,
+        "100s_plus": 24,
+        "best_avg": 98.18,
+        "best_checkout": 137,
+        "mean_match_avg": 96.06
+      },
+      {
         "player": "Ryan Searle",
         "matches": 1,
         "won": 1,
@@ -654,17 +665,6 @@
         "best_avg": 95.96,
         "best_checkout": 81,
         "mean_match_avg": 95.96
-      },
-      {
-        "player": "Krzysztof Ratajski",
-        "matches": 2,
-        "won": 2,
-        "180s": 5,
-        "140s_plus": 15,
-        "100s_plus": 46,
-        "best_avg": 97.48,
-        "best_checkout": 100,
-        "mean_match_avg": 95.62
       }
     ]
   },
@@ -5103,6 +5103,55 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222268",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Gary Anderson",
+      "loser": "Michael Smith",
+      "score_sets": "3-0",
+      "winner_avg": 98.18,
+      "loser_avg": 89.25,
+      "winner_180s": 2,
+      "loser_180s": 2,
+      "high_checkout": 137,
+      "status": "ended",
+      "start_time": "2026-12-22T20:24:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 98.18,
+        "checkout_percentage": 47.37,
+        "checkouts": 9,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 137,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 8,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 89.25,
+        "checkout_percentage": 6.25,
+        "checkouts": 1,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 40,
+        "scores_100s_plus": 11,
+        "scores_140s_plus": 7,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
