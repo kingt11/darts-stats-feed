@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T22:00:16Z",
-  "matches_updated_at": "2026-12-22T22:00:16Z",
+  "generated_at": "2026-12-22T23:00:16Z",
+  "matches_updated_at": "2026-12-22T23:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 87,
+  "match_count": 88,
   "leaders": {
-    "total_180s": 619,
-    "matches_with_stats": 87,
+    "total_180s": 636,
+    "matches_with_stats": 88,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -44,6 +44,13 @@
         "round": "R1"
       },
       {
+        "value": 102,
+        "player": "Ross Smith",
+        "vs": "Rob Owen",
+        "date": "2026-12-22",
+        "round": "R2"
+      },
+      {
         "value": 100.95,
         "player": "Gian van Veen",
         "vs": "Fred Krueger",
@@ -69,13 +76,6 @@
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
         "date": "2026-12-13",
-        "round": "R1"
-      },
-      {
-        "value": 99.47,
-        "player": "Ross Smith",
-        "vs": "Rusty-Jake Rodriguez",
-        "date": "2026-12-14",
         "round": "R1"
       }
     ],
@@ -181,6 +181,13 @@
         "round": "R2"
       },
       {
+        "value": 10,
+        "player": "Ross Smith",
+        "vs": "Rob Owen",
+        "date": "2026-12-22",
+        "round": "R2"
+      },
+      {
         "value": 9,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
@@ -214,13 +221,6 @@
         "vs": "Gerwyn Price",
         "date": "2026-12-17",
         "round": "R1"
-      },
-      {
-        "value": 8,
-        "player": "Nathan Aspinall",
-        "vs": "Jimmy van Schie",
-        "date": "2026-12-19",
-        "round": "R1"
       }
     ],
     "players_by_180s": [
@@ -234,6 +234,17 @@
         "best_avg": 100.3,
         "best_checkout": 105,
         "mean_match_avg": 92.38
+      },
+      {
+        "player": "Ross Smith",
+        "matches": 2,
+        "won": 2,
+        "180s": 15,
+        "140s_plus": 20,
+        "100s_plus": 32,
+        "best_avg": 102,
+        "best_checkout": 122,
+        "mean_match_avg": 100.73
       },
       {
         "player": "Luke Littler",
@@ -300,6 +311,17 @@
         "best_avg": 100.3,
         "best_checkout": 130,
         "mean_match_avg": 100.3
+      },
+      {
+        "player": "Rob Owen",
+        "matches": 2,
+        "won": 1,
+        "180s": 12,
+        "140s_plus": 21,
+        "100s_plus": 35,
+        "best_avg": 104.01,
+        "best_checkout": 156,
+        "mean_match_avg": 98.18
       },
       {
         "player": "Rob Cross",
@@ -421,42 +443,9 @@
         "best_avg": 94.35,
         "best_checkout": 132,
         "mean_match_avg": 93.77
-      },
-      {
-        "player": "Jack Drayton",
-        "matches": 2,
-        "won": 2,
-        "180s": 9,
-        "140s_plus": 18,
-        "100s_plus": 48,
-        "best_avg": 99.12,
-        "best_checkout": 118,
-        "mean_match_avg": 94.48
-      },
-      {
-        "player": "Callan Rydz",
-        "matches": 2,
-        "won": 2,
-        "180s": 9,
-        "140s_plus": 16,
-        "100s_plus": 32,
-        "best_avg": 93.24,
-        "best_checkout": 146,
-        "mean_match_avg": 92.1
       }
     ],
     "players_by_mean_avg": [
-      {
-        "player": "Rob Owen",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 10,
-        "100s_plus": 16,
-        "best_avg": 104.01,
-        "best_checkout": 156,
-        "mean_match_avg": 104.01
-      },
       {
         "player": "Gian van Veen",
         "matches": 2,
@@ -480,6 +469,17 @@
         "mean_match_avg": 100.83
       },
       {
+        "player": "Ross Smith",
+        "matches": 2,
+        "won": 2,
+        "180s": 15,
+        "140s_plus": 20,
+        "100s_plus": 32,
+        "best_avg": 102,
+        "best_checkout": 122,
+        "mean_match_avg": 100.73
+      },
+      {
         "player": "Tom Sykes",
         "matches": 1,
         "won": 0,
@@ -491,17 +491,6 @@
         "mean_match_avg": 100.3
       },
       {
-        "player": "Ross Smith",
-        "matches": 1,
-        "won": 1,
-        "180s": 5,
-        "140s_plus": 10,
-        "100s_plus": 16,
-        "best_avg": 99.47,
-        "best_checkout": 122,
-        "mean_match_avg": 99.47
-      },
-      {
         "player": "Luke Littler",
         "matches": 2,
         "won": 2,
@@ -511,6 +500,17 @@
         "best_avg": 102.1,
         "best_checkout": 89,
         "mean_match_avg": 99.09
+      },
+      {
+        "player": "Rob Owen",
+        "matches": 2,
+        "won": 1,
+        "180s": 12,
+        "140s_plus": 21,
+        "100s_plus": 35,
+        "best_avg": 104.01,
+        "best_checkout": 156,
+        "mean_match_avg": 98.18
       },
       {
         "player": "Max Hopp",
@@ -5201,6 +5201,59 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222262",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Ross Smith",
+      "loser": "Rob Owen",
+      "score_sets": "3-1",
+      "winner_avg": 102,
+      "loser_avg": 92.35,
+      "winner_180s": 10,
+      "loser_180s": 7,
+      "high_checkout": 76,
+      "status": "closed",
+      "start_time": "2026-12-22T22:04:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 102,
+        "checkout_percentage": 40.74,
+        "checkouts": 11,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 52,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 10,
+        "scores_180s": 10
+      },
+      "loser_stats": {
+        "average_3_darts": 92.35,
+        "checkout_percentage": 26.09,
+        "checkouts": 6,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 76,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 11,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
