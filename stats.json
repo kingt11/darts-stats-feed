@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T14:15:16Z",
-  "matches_updated_at": "2026-12-22T14:15:16Z",
+  "generated_at": "2026-12-22T15:30:16Z",
+  "matches_updated_at": "2026-12-22T15:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 81,
+  "match_count": 82,
   "leaders": {
-    "total_180s": 572,
-    "matches_with_stats": 81,
+    "total_180s": 579,
+    "matches_with_stats": 82,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -247,6 +247,17 @@
         "mean_match_avg": 99.09
       },
       {
+        "player": "Niels Zonneveld",
+        "matches": 2,
+        "won": 2,
+        "180s": 13,
+        "140s_plus": 24,
+        "100s_plus": 33,
+        "best_avg": 97.73,
+        "best_checkout": 106,
+        "mean_match_avg": 92.98
+      },
+      {
         "player": "Nathan Aspinall",
         "matches": 2,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 95.96,
         "best_checkout": 81,
         "mean_match_avg": 95.96
-      },
-      {
-        "player": "Greg Ritchie",
-        "matches": 1,
-        "won": 0,
-        "180s": 8,
-        "140s_plus": 14,
-        "100s_plus": 14,
-        "best_avg": 93.94,
-        "best_checkout": 96,
-        "mean_match_avg": 93.94
       }
     ],
     "players_by_mean_avg": [
@@ -543,17 +543,6 @@
         "100s_plus": 27,
         "best_avg": 97.73,
         "best_checkout": 155,
-        "mean_match_avg": 97.73
-      },
-      {
-        "player": "Niels Zonneveld",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 8,
-        "100s_plus": 13,
-        "best_avg": 97.73,
-        "best_checkout": 106,
         "mean_match_avg": 97.73
       },
       {
@@ -665,6 +654,17 @@
         "best_avg": 95.96,
         "best_checkout": 81,
         "mean_match_avg": 95.96
+      },
+      {
+        "player": "Krzysztof Ratajski",
+        "matches": 2,
+        "won": 2,
+        "180s": 5,
+        "140s_plus": 15,
+        "100s_plus": 46,
+        "best_avg": 97.48,
+        "best_checkout": 100,
+        "mean_match_avg": 95.62
       }
     ]
   },
@@ -4891,6 +4891,63 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222264",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Niels Zonneveld",
+      "loser": "Paolo Nebrida",
+      "score_sets": "3-2",
+      "winner_avg": 88.24,
+      "loser_avg": 86.58,
+      "winner_180s": 6,
+      "loser_180s": 1,
+      "high_checkout": 102,
+      "status": "closed",
+      "start_time": "2026-12-22T14:10:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 88.24,
+        "checkout_percentage": 26.83,
+        "checkouts": 11,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 102,
+        "scores_100s_plus": 20,
+        "scores_140s_plus": 16,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 86.58,
+        "checkout_percentage": 41.67,
+        "checkouts": 10,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 97,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 17,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
