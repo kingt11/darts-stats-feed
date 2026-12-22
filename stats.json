@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T17:30:16Z",
-  "matches_updated_at": "2026-12-22T17:30:16Z",
+  "generated_at": "2026-12-22T20:15:16Z",
+  "matches_updated_at": "2026-12-22T20:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 84,
+  "match_count": 85,
   "leaders": {
-    "total_180s": 591,
-    "matches_with_stats": 84,
+    "total_180s": 602,
+    "matches_with_stats": 85,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -167,6 +167,13 @@
         "round": "R1"
       },
       {
+        "value": 10,
+        "player": "Dirk van Duijvenbode",
+        "vs": "Raymond van Barneveld",
+        "date": "2026-12-22",
+        "round": "R2"
+      },
+      {
         "value": 9,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
@@ -214,13 +221,6 @@
         "vs": "Adam Sevada",
         "date": "2026-12-20",
         "round": "R2"
-      },
-      {
-        "value": 7,
-        "player": "Max Hopp",
-        "vs": "Greg Ritchie",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "players_by_180s": [
@@ -245,6 +245,17 @@
         "best_avg": 102.1,
         "best_checkout": 89,
         "mean_match_avg": 99.09
+      },
+      {
+        "player": "Dirk van Duijvenbode",
+        "matches": 2,
+        "won": 1,
+        "180s": 14,
+        "140s_plus": 13,
+        "100s_plus": 39,
+        "best_avg": 93.54,
+        "best_checkout": 129,
+        "mean_match_avg": 91.23
       },
       {
         "player": "Niels Zonneveld",
@@ -432,17 +443,6 @@
         "best_avg": 93.05,
         "best_checkout": 102,
         "mean_match_avg": 93.05
-      },
-      {
-        "player": "Adam Sevada",
-        "matches": 2,
-        "won": 1,
-        "180s": 9,
-        "140s_plus": 14,
-        "100s_plus": 42,
-        "best_avg": 87.84,
-        "best_checkout": 113,
-        "mean_match_avg": 87.68
       }
     ],
     "players_by_mean_avg": [
@@ -5050,6 +5050,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222276",
+      "date": "2026-12-22",
+      "round": "R2",
+      "winner": "Raymond van Barneveld",
+      "loser": "Dirk van Duijvenbode",
+      "score_sets": "3-1",
+      "winner_avg": 93.33,
+      "loser_avg": 93.54,
+      "winner_180s": 1,
+      "loser_180s": 10,
+      "high_checkout": 125,
+      "status": "closed",
+      "start_time": "2026-12-22T19:20:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.33,
+        "checkout_percentage": 47.83,
+        "checkouts": 11,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 125,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 16,
+        "scores_180s": 1
+      },
+      "loser_stats": {
+        "average_3_darts": 93.54,
+        "checkout_percentage": 16.67,
+        "checkouts": 5,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 47,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 7,
+        "scores_180s": 10
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
