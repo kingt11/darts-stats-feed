@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T21:00:16Z",
-  "matches_updated_at": "2026-12-23T21:00:16Z",
+  "generated_at": "2026-12-23T21:45:16Z",
+  "matches_updated_at": "2026-12-23T21:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 94,
+  "match_count": 95,
   "leaders": {
-    "total_180s": 680,
-    "matches_with_stats": 94,
+    "total_180s": 690,
+    "matches_with_stats": 95,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -557,6 +557,17 @@
         "mean_match_avg": 97.62
       },
       {
+        "player": "Keane Barry",
+        "matches": 2,
+        "won": 1,
+        "180s": 7,
+        "140s_plus": 20,
+        "100s_plus": 40,
+        "best_avg": 99.73,
+        "best_checkout": 150,
+        "mean_match_avg": 97.09
+      },
+      {
         "player": "Connor Scutt",
         "matches": 2,
         "won": 1,
@@ -566,6 +577,17 @@
         "best_avg": 100.1,
         "best_checkout": 167,
         "mean_match_avg": 97.06
+      },
+      {
+        "player": "Michael van Gerwen",
+        "matches": 2,
+        "won": 2,
+        "180s": 7,
+        "140s_plus": 14,
+        "100s_plus": 33,
+        "best_avg": 97.61,
+        "best_checkout": 160,
+        "mean_match_avg": 96.9
       },
       {
         "player": "Joe Cullen",
@@ -599,17 +621,6 @@
         "best_avg": 97.88,
         "best_checkout": 120,
         "mean_match_avg": 96.34
-      },
-      {
-        "player": "Michael van Gerwen",
-        "matches": 1,
-        "won": 1,
-        "180s": 1,
-        "140s_plus": 8,
-        "100s_plus": 21,
-        "best_avg": 96.19,
-        "best_checkout": 160,
-        "mean_match_avg": 96.19
       },
       {
         "player": "Gary Anderson",
@@ -654,17 +665,6 @@
         "best_avg": 97.54,
         "best_checkout": 134,
         "mean_match_avg": 95.44
-      },
-      {
-        "player": "Martin Schindler",
-        "matches": 2,
-        "won": 2,
-        "180s": 10,
-        "140s_plus": 20,
-        "100s_plus": 28,
-        "best_avg": 95.98,
-        "best_checkout": 170,
-        "mean_match_avg": 95.43
       }
     ]
   },
@@ -5572,6 +5572,59 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222342",
+      "date": "2026-12-23",
+      "round": "R2",
+      "winner": "Michael van Gerwen",
+      "loser": "Keane Barry",
+      "score_sets": "3-1",
+      "winner_avg": 97.61,
+      "loser_avg": 99.73,
+      "winner_180s": 6,
+      "loser_180s": 4,
+      "high_checkout": 150,
+      "status": "ended",
+      "start_time": "2026-12-23T21:02:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 97.61,
+        "checkout_percentage": 45,
+        "checkouts": 9,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 94,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 6,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 99.73,
+        "checkout_percentage": 50,
+        "checkouts": 6,
+        "checkouts_100s_plus": 4,
+        "highest_checkout": 150,
+        "scores_100s_plus": 19,
+        "scores_140s_plus": 10,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
