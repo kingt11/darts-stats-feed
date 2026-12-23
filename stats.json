@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T16:00:16Z",
-  "matches_updated_at": "2026-12-23T16:00:16Z",
+  "generated_at": "2026-12-23T17:00:16Z",
+  "matches_updated_at": "2026-12-23T17:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 91,
+  "match_count": 92,
   "leaders": {
-    "total_180s": 658,
-    "matches_with_stats": 91,
+    "total_180s": 669,
+    "matches_with_stats": 92,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -291,6 +291,17 @@
         "mean_match_avg": 91.23
       },
       {
+        "player": "Luke Woodhouse",
+        "matches": 2,
+        "won": 1,
+        "180s": 14,
+        "140s_plus": 22,
+        "100s_plus": 49,
+        "best_avg": 97.54,
+        "best_checkout": 134,
+        "mean_match_avg": 95.44
+      },
+      {
         "player": "Niels Zonneveld",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 103.64,
         "best_checkout": 136,
         "mean_match_avg": 102.3
-      },
-      {
-        "player": "Adam Gawlas",
-        "matches": 2,
-        "won": 2,
-        "180s": 10,
-        "140s_plus": 19,
-        "100s_plus": 34,
-        "best_avg": 94.95,
-        "best_checkout": 121,
-        "mean_match_avg": 92.43
       }
     ],
     "players_by_mean_avg": [
@@ -557,17 +557,6 @@
         "mean_match_avg": 97.62
       },
       {
-        "player": "Luke Woodhouse",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 13,
-        "100s_plus": 20,
-        "best_avg": 97.54,
-        "best_checkout": 102,
-        "mean_match_avg": 97.54
-      },
-      {
         "player": "Connor Scutt",
         "matches": 2,
         "won": 1,
@@ -665,6 +654,17 @@
         "best_avg": 97.48,
         "best_checkout": 100,
         "mean_match_avg": 95.62
+      },
+      {
+        "player": "Wessel Nijman",
+        "matches": 1,
+        "won": 1,
+        "180s": 5,
+        "140s_plus": 14,
+        "100s_plus": 23,
+        "best_avg": 95.55,
+        "best_checkout": 144,
+        "mean_match_avg": 95.55
       }
     ]
   },
@@ -5413,6 +5413,63 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222348",
+      "date": "2026-12-23",
+      "round": "R2",
+      "winner": "Man Lok Leung",
+      "loser": "Luke Woodhouse",
+      "score_sets": "3-2",
+      "winner_avg": 92.84,
+      "loser_avg": 93.35,
+      "winner_180s": 4,
+      "loser_180s": 7,
+      "high_checkout": 134,
+      "status": "closed",
+      "start_time": "2026-12-23T15:59:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 92.84,
+        "checkout_percentage": 40,
+        "checkouts": 10,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 116,
+        "scores_100s_plus": 20,
+        "scores_140s_plus": 16,
+        "scores_180s": 4
+      },
+      "loser_stats": {
+        "average_3_darts": 93.35,
+        "checkout_percentage": 33.33,
+        "checkouts": 11,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 134,
+        "scores_100s_plus": 29,
+        "scores_140s_plus": 9,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          2
         ]
       ]
     }
