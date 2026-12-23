@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T14:45:16Z",
-  "matches_updated_at": "2026-12-23T14:45:16Z",
+  "generated_at": "2026-12-23T16:00:16Z",
+  "matches_updated_at": "2026-12-23T16:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 90,
+  "match_count": 91,
   "leaders": {
-    "total_180s": 644,
-    "matches_with_stats": 90,
+    "total_180s": 658,
+    "matches_with_stats": 91,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -247,6 +247,17 @@
         "mean_match_avg": 100.73
       },
       {
+        "player": "Raymond Smith",
+        "matches": 2,
+        "won": 1,
+        "180s": 15,
+        "140s_plus": 32,
+        "100s_plus": 62,
+        "best_avg": 92.52,
+        "best_checkout": 160,
+        "mean_match_avg": 90.61
+      },
+      {
         "player": "Luke Littler",
         "matches": 2,
         "won": 2,
@@ -256,6 +267,17 @@
         "best_avg": 102.1,
         "best_checkout": 89,
         "mean_match_avg": 99.09
+      },
+      {
+        "player": "Alan Soutar",
+        "matches": 2,
+        "won": 2,
+        "180s": 14,
+        "140s_plus": 24,
+        "100s_plus": 37,
+        "best_avg": 96.69,
+        "best_checkout": 120,
+        "mean_match_avg": 93.02
       },
       {
         "player": "Dirk van Duijvenbode",
@@ -421,28 +443,6 @@
         "best_avg": 94.95,
         "best_checkout": 121,
         "mean_match_avg": 92.43
-      },
-      {
-        "player": "Martin Schindler",
-        "matches": 2,
-        "won": 2,
-        "180s": 10,
-        "140s_plus": 20,
-        "100s_plus": 28,
-        "best_avg": 95.98,
-        "best_checkout": 170,
-        "mean_match_avg": 95.43
-      },
-      {
-        "player": "Danny Noppert",
-        "matches": 2,
-        "won": 1,
-        "180s": 10,
-        "140s_plus": 27,
-        "100s_plus": 40,
-        "best_avg": 94.35,
-        "best_checkout": 132,
-        "mean_match_avg": 93.77
       }
     ],
     "players_by_mean_avg": [
@@ -579,17 +579,6 @@
         "mean_match_avg": 97.06
       },
       {
-        "player": "Alan Soutar",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 9,
-        "100s_plus": 16,
-        "best_avg": 96.69,
-        "best_checkout": 87,
-        "mean_match_avg": 96.69
-      },
-      {
         "player": "Joe Cullen",
         "matches": 2,
         "won": 1,
@@ -665,6 +654,17 @@
         "best_avg": 95.96,
         "best_checkout": 81,
         "mean_match_avg": 95.96
+      },
+      {
+        "player": "Krzysztof Ratajski",
+        "matches": 2,
+        "won": 2,
+        "180s": 5,
+        "140s_plus": 15,
+        "100s_plus": 46,
+        "best_avg": 97.48,
+        "best_checkout": 100,
+        "mean_match_avg": 95.62
       }
     ]
   },
@@ -5356,6 +5356,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222270",
+      "date": "2026-12-23",
+      "round": "R2",
+      "winner": "Alan Soutar",
+      "loser": "Raymond Smith",
+      "score_sets": "3-2",
+      "winner_avg": 89.35,
+      "loser_avg": 88.7,
+      "winner_180s": 7,
+      "loser_180s": 7,
+      "high_checkout": 120,
+      "status": "closed",
+      "start_time": "2026-12-23T14:43:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 89.35,
+        "checkout_percentage": 37.14,
+        "checkouts": 13,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 120,
+        "scores_100s_plus": 21,
+        "scores_140s_plus": 15,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 88.7,
+        "checkout_percentage": 24.39,
+        "checkouts": 10,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 111,
+        "scores_100s_plus": 29,
+        "scores_140s_plus": 20,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
