@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T20:00:16Z",
-  "matches_updated_at": "2026-12-23T20:00:16Z",
+  "generated_at": "2026-12-23T21:00:16Z",
+  "matches_updated_at": "2026-12-23T21:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 93,
+  "match_count": 94,
   "leaders": {
-    "total_180s": 675,
-    "matches_with_stats": 93,
+    "total_180s": 680,
+    "matches_with_stats": 94,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -368,6 +368,17 @@
         "mean_match_avg": 97.73
       },
       {
+        "player": "Ryan Searle",
+        "matches": 2,
+        "won": 1,
+        "180s": 11,
+        "140s_plus": 31,
+        "100s_plus": 57,
+        "best_avg": 95.96,
+        "best_checkout": 100,
+        "mean_match_avg": 94.92
+      },
+      {
         "player": "Archie Self",
         "matches": 2,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 100.1,
         "best_checkout": 167,
         "mean_match_avg": 97.06
-      },
-      {
-        "player": "Gian van Veen",
-        "matches": 2,
-        "won": 2,
-        "180s": 10,
-        "140s_plus": 17,
-        "100s_plus": 33,
-        "best_avg": 103.64,
-        "best_checkout": 136,
-        "mean_match_avg": 102.3
       }
     ],
     "players_by_mean_avg": [
@@ -634,17 +634,6 @@
         "mean_match_avg": 95.97
       },
       {
-        "player": "Ryan Searle",
-        "matches": 1,
-        "won": 1,
-        "180s": 9,
-        "140s_plus": 20,
-        "100s_plus": 32,
-        "best_avg": 95.96,
-        "best_checkout": 81,
-        "mean_match_avg": 95.96
-      },
-      {
         "player": "Krzysztof Ratajski",
         "matches": 2,
         "won": 2,
@@ -665,6 +654,17 @@
         "best_avg": 97.54,
         "best_checkout": 134,
         "mean_match_avg": 95.44
+      },
+      {
+        "player": "Martin Schindler",
+        "matches": 2,
+        "won": 2,
+        "180s": 10,
+        "140s_plus": 20,
+        "100s_plus": 28,
+        "best_avg": 95.98,
+        "best_checkout": 170,
+        "mean_match_avg": 95.43
       }
     ]
   },
@@ -5511,6 +5511,59 @@
         [
           3,
           0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222346",
+      "date": "2026-12-23",
+      "round": "R2",
+      "winner": "Cam Crabtree",
+      "loser": "Ryan Searle",
+      "score_sets": "3-1",
+      "winner_avg": 91.23,
+      "loser_avg": 93.88,
+      "winner_180s": 3,
+      "loser_180s": 2,
+      "high_checkout": 116,
+      "status": "closed",
+      "start_time": "2026-12-23T20:11:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 91.23,
+        "checkout_percentage": 50,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 116,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 8,
+        "scores_180s": 3
+      },
+      "loser_stats": {
+        "average_3_darts": 93.88,
+        "checkout_percentage": 31.58,
+        "checkouts": 6,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 100,
+        "scores_100s_plus": 25,
+        "scores_140s_plus": 11,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
         ],
         [
           3,
