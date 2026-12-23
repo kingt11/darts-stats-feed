@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T17:00:16Z",
-  "matches_updated_at": "2026-12-23T17:00:16Z",
+  "generated_at": "2026-12-23T20:00:16Z",
+  "matches_updated_at": "2026-12-23T20:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 92,
+  "match_count": 93,
   "leaders": {
-    "total_180s": 669,
-    "matches_with_stats": 92,
+    "total_180s": 675,
+    "matches_with_stats": 93,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -58,6 +58,13 @@
         "round": "R1"
       },
       {
+        "value": 100.64,
+        "player": "Max Hopp",
+        "vs": "Wessel Nijman",
+        "date": "2026-12-23",
+        "round": "R2"
+      },
+      {
         "value": 100.3,
         "player": "Tom Sykes",
         "vs": "Ryan Searle",
@@ -70,13 +77,6 @@
         "vs": "Connor Scutt",
         "date": "2026-12-20",
         "round": "R2"
-      },
-      {
-        "value": 100.1,
-        "player": "Connor Scutt",
-        "vs": "Carl Wilson",
-        "date": "2026-12-13",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -491,6 +491,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Max Hopp",
+        "matches": 2,
+        "won": 2,
+        "180s": 9,
+        "140s_plus": 25,
+        "100s_plus": 40,
+        "best_avg": 100.64,
+        "best_checkout": 155,
+        "mean_match_avg": 99.19
+      },
+      {
         "player": "Luke Littler",
         "matches": 2,
         "won": 2,
@@ -511,17 +522,6 @@
         "best_avg": 104.01,
         "best_checkout": 156,
         "mean_match_avg": 98.18
-      },
-      {
-        "player": "Max Hopp",
-        "matches": 1,
-        "won": 1,
-        "180s": 7,
-        "140s_plus": 11,
-        "100s_plus": 27,
-        "best_avg": 97.73,
-        "best_checkout": 155,
-        "mean_match_avg": 97.73
       },
       {
         "player": "Rob Cross",
@@ -656,15 +656,15 @@
         "mean_match_avg": 95.62
       },
       {
-        "player": "Wessel Nijman",
-        "matches": 1,
+        "player": "Luke Woodhouse",
+        "matches": 2,
         "won": 1,
-        "180s": 5,
-        "140s_plus": 14,
-        "100s_plus": 23,
-        "best_avg": 95.55,
-        "best_checkout": 144,
-        "mean_match_avg": 95.55
+        "180s": 14,
+        "140s_plus": 22,
+        "100s_plus": 49,
+        "best_avg": 97.54,
+        "best_checkout": 134,
+        "mean_match_avg": 95.44
       }
     ]
   },
@@ -5470,6 +5470,55 @@
         [
           4,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222354",
+      "date": "2026-12-23",
+      "round": "R2",
+      "winner": "Max Hopp",
+      "loser": "Wessel Nijman",
+      "score_sets": "3-0",
+      "winner_avg": 100.64,
+      "loser_avg": 91.32,
+      "winner_180s": 2,
+      "loser_180s": 4,
+      "high_checkout": 135,
+      "status": "closed",
+      "start_time": "2026-12-23T19:18:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 100.64,
+        "checkout_percentage": 64.29,
+        "checkouts": 9,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 104,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 14,
+        "scores_180s": 2
+      },
+      "loser_stats": {
+        "average_3_darts": 91.32,
+        "checkout_percentage": 27.27,
+        "checkouts": 3,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 135,
+        "scores_100s_plus": 13,
+        "scores_140s_plus": 5,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
