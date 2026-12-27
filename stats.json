@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T15:30:16Z",
-  "matches_updated_at": "2026-12-27T15:30:16Z",
+  "generated_at": "2026-12-27T16:30:16Z",
+  "matches_updated_at": "2026-12-27T16:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 98,
+  "match_count": 99,
   "leaders": {
-    "total_180s": 731,
-    "matches_with_stats": 98,
+    "total_180s": 744,
+    "matches_with_stats": 99,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -37,6 +37,13 @@
         "round": "R2"
       },
       {
+        "value": 102.18,
+        "player": "Rob Cross",
+        "vs": "Callan Rydz",
+        "date": "2026-12-27",
+        "round": "R3"
+      },
+      {
         "value": 102.1,
         "player": "Luke Littler",
         "vs": "Christian Kist",
@@ -51,6 +58,13 @@
         "round": "R2"
       },
       {
+        "value": 100.98,
+        "player": "Callan Rydz",
+        "vs": "Rob Cross",
+        "date": "2026-12-27",
+        "round": "R3"
+      },
+      {
         "value": 100.95,
         "player": "Gian van Veen",
         "vs": "Fred Krueger",
@@ -62,20 +76,6 @@
         "player": "Max Hopp",
         "vs": "Wessel Nijman",
         "date": "2026-12-23",
-        "round": "R2"
-      },
-      {
-        "value": 100.3,
-        "player": "Tom Sykes",
-        "vs": "Ryan Searle",
-        "date": "2026-12-15",
-        "round": "R1"
-      },
-      {
-        "value": 100.3,
-        "player": "Kevin Doets",
-        "vs": "Connor Scutt",
-        "date": "2026-12-20",
         "round": "R2"
       }
     ],
@@ -247,6 +247,28 @@
         "mean_match_avg": 91.21
       },
       {
+        "player": "Rob Cross",
+        "matches": 3,
+        "won": 3,
+        "180s": 17,
+        "140s_plus": 27,
+        "100s_plus": 44,
+        "best_avg": 102.18,
+        "best_checkout": 145,
+        "mean_match_avg": 99.22
+      },
+      {
+        "player": "Callan Rydz",
+        "matches": 3,
+        "won": 2,
+        "180s": 16,
+        "140s_plus": 24,
+        "100s_plus": 47,
+        "best_avg": 100.98,
+        "best_checkout": 164,
+        "mean_match_avg": 95.06
+      },
+      {
         "player": "Ross Smith",
         "matches": 2,
         "won": 2,
@@ -379,17 +401,6 @@
         "mean_match_avg": 98.18
       },
       {
-        "player": "Rob Cross",
-        "matches": 2,
-        "won": 2,
-        "180s": 11,
-        "140s_plus": 19,
-        "100s_plus": 30,
-        "best_avg": 98.36,
-        "best_checkout": 122,
-        "mean_match_avg": 97.73
-      },
-      {
         "player": "Ryan Searle",
         "matches": 2,
         "won": 1,
@@ -432,17 +443,6 @@
         "best_avg": 90.79,
         "best_checkout": 100,
         "mean_match_avg": 86.74
-      },
-      {
-        "player": "William O’Connor",
-        "matches": 2,
-        "won": 1,
-        "180s": 11,
-        "140s_plus": 20,
-        "100s_plus": 33,
-        "best_avg": 95.53,
-        "best_checkout": 116,
-        "mean_match_avg": 95.37
       }
     ],
     "players_by_mean_avg": [
@@ -491,6 +491,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Rob Cross",
+        "matches": 3,
+        "won": 3,
+        "180s": 17,
+        "140s_plus": 27,
+        "100s_plus": 44,
+        "best_avg": 102.18,
+        "best_checkout": 145,
+        "mean_match_avg": 99.22
+      },
+      {
         "player": "Max Hopp",
         "matches": 2,
         "won": 2,
@@ -522,17 +533,6 @@
         "best_avg": 104.01,
         "best_checkout": 156,
         "mean_match_avg": 98.18
-      },
-      {
-        "player": "Rob Cross",
-        "matches": 2,
-        "won": 2,
-        "180s": 11,
-        "140s_plus": 19,
-        "100s_plus": 30,
-        "best_avg": 98.36,
-        "best_checkout": 122,
-        "mean_match_avg": 97.73
       },
       {
         "player": "Luke Humphries",
@@ -5796,6 +5796,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222364",
+      "date": "2026-12-27",
+      "round": "R3",
+      "winner": "Rob Cross",
+      "loser": "Callan Rydz",
+      "score_sets": "4-0",
+      "winner_avg": 102.18,
+      "loser_avg": 100.98,
+      "winner_180s": 6,
+      "loser_180s": 7,
+      "high_checkout": 164,
+      "status": "closed",
+      "start_time": "2026-12-27T15:40:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 102.18,
+        "checkout_percentage": 60,
+        "checkouts": 12,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 145,
+        "scores_100s_plus": 14,
+        "scores_140s_plus": 8,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 100.98,
+        "checkout_percentage": 30,
+        "checkouts": 3,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 164,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 8,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
