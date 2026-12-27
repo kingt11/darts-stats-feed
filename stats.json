@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T22:00:16Z",
-  "matches_updated_at": "2026-12-27T22:00:16Z",
+  "generated_at": "2026-12-27T23:15:16Z",
+  "matches_updated_at": "2026-12-27T23:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 101,
+  "match_count": 102,
   "leaders": {
-    "total_180s": 775,
-    "matches_with_stats": 101,
+    "total_180s": 796,
+    "matches_with_stats": 102,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -44,6 +44,13 @@
         "round": "R3"
       },
       {
+        "value": 102.13,
+        "player": "Luke Littler",
+        "vs": "Scott Williams",
+        "date": "2026-12-27",
+        "round": "R3"
+      },
+      {
         "value": 102.1,
         "player": "Luke Littler",
         "vs": "Christian Kist",
@@ -70,13 +77,6 @@
         "vs": "Rob Cross",
         "date": "2026-12-27",
         "round": "R3"
-      },
-      {
-        "value": 100.95,
-        "player": "Gian van Veen",
-        "vs": "Fred Krueger",
-        "date": "2026-12-13",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -153,6 +153,13 @@
     ],
     "most_180s_in_a_match": [
       {
+        "value": 14,
+        "player": "Luke Littler",
+        "vs": "Scott Williams",
+        "date": "2026-12-27",
+        "round": "R3"
+      },
+      {
         "value": 13,
         "player": "Kevin Doets",
         "vs": "Connor Scutt",
@@ -214,16 +221,20 @@
         "vs": "Tom Sykes",
         "date": "2026-12-15",
         "round": "R1"
-      },
-      {
-        "value": 9,
-        "player": "Martin Schindler",
-        "vs": "Krzysztof Ratajski",
-        "date": "2026-12-27",
-        "round": "R3"
       }
     ],
     "players_by_180s": [
+      {
+        "player": "Luke Littler",
+        "matches": 3,
+        "won": 3,
+        "180s": 28,
+        "140s_plus": 36,
+        "100s_plus": 45,
+        "best_avg": 102.13,
+        "best_checkout": 154,
+        "mean_match_avg": 100.11
+      },
       {
         "player": "Kevin Doets",
         "matches": 3,
@@ -267,6 +278,17 @@
         "best_avg": 94.95,
         "best_checkout": 121,
         "mean_match_avg": 91.21
+      },
+      {
+        "player": "Scott Williams",
+        "matches": 3,
+        "won": 2,
+        "180s": 17,
+        "140s_plus": 29,
+        "100s_plus": 64,
+        "best_avg": 99.2,
+        "best_checkout": 170,
+        "mean_match_avg": 95.55
       },
       {
         "player": "Rob Cross",
@@ -322,17 +344,6 @@
         "best_avg": 92.52,
         "best_checkout": 160,
         "mean_match_avg": 90.61
-      },
-      {
-        "player": "Luke Littler",
-        "matches": 2,
-        "won": 2,
-        "180s": 14,
-        "140s_plus": 15,
-        "100s_plus": 20,
-        "best_avg": 102.1,
-        "best_checkout": 89,
-        "mean_match_avg": 99.09
       },
       {
         "player": "Alan Soutar",
@@ -432,17 +443,6 @@
         "best_avg": 95.96,
         "best_checkout": 100,
         "mean_match_avg": 94.92
-      },
-      {
-        "player": "Archie Self",
-        "matches": 2,
-        "won": 2,
-        "180s": 11,
-        "140s_plus": 24,
-        "100s_plus": 45,
-        "best_avg": 96,
-        "best_checkout": 130,
-        "mean_match_avg": 92.16
       }
     ],
     "players_by_mean_avg": [
@@ -491,6 +491,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Luke Littler",
+        "matches": 3,
+        "won": 3,
+        "180s": 28,
+        "140s_plus": 36,
+        "100s_plus": 45,
+        "best_avg": 102.13,
+        "best_checkout": 154,
+        "mean_match_avg": 100.11
+      },
+      {
         "player": "Rob Cross",
         "matches": 3,
         "won": 3,
@@ -511,17 +522,6 @@
         "best_avg": 100.64,
         "best_checkout": 155,
         "mean_match_avg": 99.19
-      },
-      {
-        "player": "Luke Littler",
-        "matches": 2,
-        "won": 2,
-        "180s": 14,
-        "140s_plus": 15,
-        "100s_plus": 20,
-        "best_avg": 102.1,
-        "best_checkout": 89,
-        "mean_match_avg": 99.09
       },
       {
         "player": "Rob Owen",
@@ -5925,7 +5925,7 @@
       "winner_180s": 10,
       "loser_180s": 7,
       "high_checkout": 150,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-27T20:57:00+00:00",
       "winner_stats": {
         "average_3_darts": 98.97,
@@ -5971,6 +5971,67 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222350",
+      "date": "2026-12-27",
+      "round": "R3",
+      "winner": "Luke Littler",
+      "loser": "Scott Williams",
+      "score_sets": "4-2",
+      "winner_avg": 102.13,
+      "loser_avg": 99.2,
+      "winner_180s": 14,
+      "loser_180s": 7,
+      "high_checkout": 161,
+      "status": "closed",
+      "start_time": "2026-12-27T22:17:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 102.13,
+        "checkout_percentage": 39.47,
+        "checkouts": 15,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 154,
+        "scores_100s_plus": 25,
+        "scores_140s_plus": 21,
+        "scores_180s": 14
+      },
+      "loser_stats": {
+        "average_3_darts": 99.2,
+        "checkout_percentage": 42.86,
+        "checkouts": 12,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 161,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 17,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
