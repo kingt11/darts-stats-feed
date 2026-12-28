@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T03:00:16Z",
-  "matches_updated_at": "2026-12-27T23:15:16Z",
+  "generated_at": "2026-12-28T14:00:16Z",
+  "matches_updated_at": "2026-12-28T14:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 102,
+  "match_count": 103,
   "leaders": {
-    "total_180s": 796,
-    "matches_with_stats": 102,
+    "total_180s": 806,
+    "matches_with_stats": 103,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -258,6 +258,17 @@
         "mean_match_avg": 97.22
       },
       {
+        "player": "Alan Soutar",
+        "matches": 3,
+        "won": 3,
+        "180s": 20,
+        "140s_plus": 39,
+        "100s_plus": 60,
+        "best_avg": 99.41,
+        "best_checkout": 120,
+        "mean_match_avg": 95.15
+      },
+      {
         "player": "Martin Schindler",
         "matches": 3,
         "won": 3,
@@ -344,17 +355,6 @@
         "best_avg": 92.52,
         "best_checkout": 160,
         "mean_match_avg": 90.61
-      },
-      {
-        "player": "Alan Soutar",
-        "matches": 2,
-        "won": 2,
-        "180s": 14,
-        "140s_plus": 24,
-        "100s_plus": 37,
-        "best_avg": 96.69,
-        "best_checkout": 120,
-        "mean_match_avg": 93.02
       },
       {
         "player": "Dirk van Duijvenbode",
@@ -6032,6 +6032,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222310",
+      "date": "2026-12-28",
+      "round": "R3",
+      "winner": "Alan Soutar",
+      "loser": "Niko Springer",
+      "score_sets": "4-1",
+      "winner_avg": 99.41,
+      "loser_avg": 87.54,
+      "winner_180s": 6,
+      "loser_180s": 4,
+      "high_checkout": 100,
+      "status": "closed",
+      "start_time": "2026-12-28T12:48:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 99.41,
+        "checkout_percentage": 37.84,
+        "checkouts": 14,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 72,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 15,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 87.54,
+        "checkout_percentage": 41.67,
+        "checkouts": 5,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 100,
+        "scores_100s_plus": 22,
+        "scores_140s_plus": 8,
+        "scores_180s": 4
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
