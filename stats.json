@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T14:00:16Z",
-  "matches_updated_at": "2026-12-28T14:00:16Z",
+  "generated_at": "2026-12-28T15:15:16Z",
+  "matches_updated_at": "2026-12-28T15:15:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 103,
+  "match_count": 104,
   "leaders": {
-    "total_180s": 806,
-    "matches_with_stats": 103,
+    "total_180s": 823,
+    "matches_with_stats": 104,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -209,17 +209,17 @@
         "round": "R3"
       },
       {
+        "value": 10,
+        "player": "Andrew Gilding",
+        "vs": "Archie Self",
+        "date": "2026-12-28",
+        "round": "R3"
+      },
+      {
         "value": 9,
         "player": "Jamai van den Herik",
         "vs": "Wessel Nijman",
         "date": "2026-12-12",
-        "round": "R1"
-      },
-      {
-        "value": 9,
-        "player": "Ryan Searle",
-        "vs": "Tom Sykes",
-        "date": "2026-12-15",
         "round": "R1"
       }
     ],
@@ -278,6 +278,28 @@
         "best_avg": 98.98,
         "best_checkout": 170,
         "mean_match_avg": 96.61
+      },
+      {
+        "player": "Andrew Gilding",
+        "matches": 3,
+        "won": 3,
+        "180s": 18,
+        "140s_plus": 40,
+        "100s_plus": 68,
+        "best_avg": 96.64,
+        "best_checkout": 160,
+        "mean_match_avg": 95.27
+      },
+      {
+        "player": "Archie Self",
+        "matches": 3,
+        "won": 2,
+        "180s": 18,
+        "140s_plus": 39,
+        "100s_plus": 69,
+        "best_avg": 96,
+        "best_checkout": 130,
+        "mean_match_avg": 92.17
       },
       {
         "player": "Adam Gawlas",
@@ -421,28 +443,6 @@
         "best_avg": 100.3,
         "best_checkout": 130,
         "mean_match_avg": 100.3
-      },
-      {
-        "player": "Rob Owen",
-        "matches": 2,
-        "won": 1,
-        "180s": 12,
-        "140s_plus": 21,
-        "100s_plus": 35,
-        "best_avg": 104.01,
-        "best_checkout": 156,
-        "mean_match_avg": 98.18
-      },
-      {
-        "player": "Ryan Searle",
-        "matches": 2,
-        "won": 1,
-        "180s": 11,
-        "140s_plus": 31,
-        "100s_plus": 57,
-        "best_avg": 95.96,
-        "best_checkout": 100,
-        "mean_match_avg": 94.92
       }
     ],
     "players_by_mean_avg": [
@@ -6089,6 +6089,67 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222370",
+      "date": "2026-12-28",
+      "round": "R3",
+      "winner": "Andrew Gilding",
+      "loser": "Archie Self",
+      "score_sets": "4-2",
+      "winner_avg": 96.64,
+      "loser_avg": 92.19,
+      "winner_180s": 10,
+      "loser_180s": 7,
+      "high_checkout": 160,
+      "status": "ended",
+      "start_time": "2026-12-28T13:59:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 96.64,
+        "checkout_percentage": 35,
+        "checkouts": 14,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 160,
+        "scores_100s_plus": 23,
+        "scores_140s_plus": 23,
+        "scores_180s": 10
+      },
+      "loser_stats": {
+        "average_3_darts": 92.19,
+        "checkout_percentage": 27.78,
+        "checkouts": 10,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 81,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 15,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
