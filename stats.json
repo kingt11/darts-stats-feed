@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T20:30:16Z",
-  "matches_updated_at": "2026-12-28T20:30:16Z",
+  "generated_at": "2026-12-28T21:30:16Z",
+  "matches_updated_at": "2026-12-28T21:30:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 106,
+  "match_count": 107,
   "leaders": {
-    "total_180s": 851,
-    "matches_with_stats": 106,
+    "total_180s": 858,
+    "matches_with_stats": 107,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -51,6 +51,13 @@
         "round": "R3"
       },
       {
+        "value": 102.32,
+        "player": "Luke Humphries",
+        "vs": "Ritchie Edhouse",
+        "date": "2026-12-28",
+        "round": "R3"
+      },
+      {
         "value": 102.18,
         "player": "Rob Cross",
         "vs": "Callan Rydz",
@@ -70,13 +77,6 @@
         "vs": "Christian Kist",
         "date": "2026-12-11",
         "round": "R1"
-      },
-      {
-        "value": 102,
-        "player": "Ross Smith",
-        "vs": "Rob Owen",
-        "date": "2026-12-22",
-        "round": "R2"
       }
     ],
     "highest_checkouts": [
@@ -513,6 +513,17 @@
         "mean_match_avg": 99.22
       },
       {
+        "player": "Luke Humphries",
+        "matches": 3,
+        "won": 3,
+        "180s": 11,
+        "140s_plus": 34,
+        "100s_plus": 42,
+        "best_avg": 102.32,
+        "best_checkout": 121,
+        "mean_match_avg": 99.22
+      },
+      {
         "player": "Max Hopp",
         "matches": 2,
         "won": 2,
@@ -555,17 +566,6 @@
         "best_avg": 101.96,
         "best_checkout": 139,
         "mean_match_avg": 97.73
-      },
-      {
-        "player": "Luke Humphries",
-        "matches": 2,
-        "won": 2,
-        "180s": 5,
-        "140s_plus": 16,
-        "100s_plus": 30,
-        "best_avg": 98.58,
-        "best_checkout": 121,
-        "mean_match_avg": 97.67
       },
       {
         "player": "Michael Smith",
@@ -6264,6 +6264,59 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222358",
+      "date": "2026-12-28",
+      "round": "R3",
+      "winner": "Luke Humphries",
+      "loser": "Ritchie Edhouse",
+      "score_sets": "4-0",
+      "winner_avg": 102.32,
+      "loser_avg": 93.72,
+      "winner_180s": 6,
+      "loser_180s": 1,
+      "high_checkout": 146,
+      "status": "closed",
+      "start_time": "2026-12-28T20:35:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 102.32,
+        "checkout_percentage": 42.86,
+        "checkouts": 12,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 74,
+        "scores_100s_plus": 12,
+        "scores_140s_plus": 18,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 93.72,
+        "checkout_percentage": 45.45,
+        "checkouts": 5,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 146,
+        "scores_100s_plus": 17,
+        "scores_140s_plus": 10,
+        "scores_180s": 1
+      },
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
