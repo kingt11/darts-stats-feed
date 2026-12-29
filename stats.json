@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T20:30:16Z",
-  "matches_updated_at": "2026-12-29T20:30:16Z",
+  "generated_at": "2026-12-29T22:00:16Z",
+  "matches_updated_at": "2026-12-29T22:00:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 112,
+  "match_count": 113,
   "leaders": {
-    "total_180s": 923,
-    "matches_with_stats": 112,
+    "total_180s": 932,
+    "matches_with_stats": 113,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -35,6 +35,13 @@
         "vs": "Henry Coates",
         "date": "2026-12-22",
         "round": "R2"
+      },
+      {
+        "value": 103.48,
+        "player": "Rob Cross",
+        "vs": "Beau Greaves",
+        "date": "2026-12-29",
+        "round": "R4"
       },
       {
         "value": 103.23,
@@ -70,13 +77,6 @@
         "vs": "Scott Williams",
         "date": "2026-12-27",
         "round": "R3"
-      },
-      {
-        "value": 102.1,
-        "player": "Luke Littler",
-        "vs": "Christian Kist",
-        "date": "2026-12-11",
-        "round": "R1"
       }
     ],
     "highest_checkouts": [
@@ -116,6 +116,13 @@
         "round": "R2"
       },
       {
+        "value": 170,
+        "player": "Rob Cross",
+        "vs": "Beau Greaves",
+        "date": "2026-12-29",
+        "round": "R4"
+      },
+      {
         "value": 167,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -142,13 +149,6 @@
         "vs": "Raymond Smith",
         "date": "2026-12-17",
         "round": "R1"
-      },
-      {
-        "value": 167,
-        "player": "Justin Hood",
-        "vs": "Danny Noppert",
-        "date": "2026-12-22",
-        "round": "R2"
       }
     ],
     "most_180s_in_a_match": [
@@ -247,6 +247,17 @@
         "mean_match_avg": 93.77
       },
       {
+        "player": "Beau Greaves",
+        "matches": 4,
+        "won": 3,
+        "180s": 25,
+        "140s_plus": 61,
+        "100s_plus": 81,
+        "best_avg": 98.97,
+        "best_checkout": 138,
+        "mean_match_avg": 95.66
+      },
+      {
         "player": "Ross Smith",
         "matches": 3,
         "won": 3,
@@ -258,15 +269,15 @@
         "mean_match_avg": 101.46
       },
       {
-        "player": "Beau Greaves",
-        "matches": 3,
-        "won": 3,
-        "180s": 22,
-        "140s_plus": 43,
-        "100s_plus": 57,
-        "best_avg": 98.97,
-        "best_checkout": 138,
-        "mean_match_avg": 97.22
+        "player": "Rob Cross",
+        "matches": 4,
+        "won": 4,
+        "180s": 23,
+        "140s_plus": 46,
+        "100s_plus": 74,
+        "best_avg": 103.48,
+        "best_checkout": 170,
+        "mean_match_avg": 100.28
       },
       {
         "player": "Niels Zonneveld",
@@ -366,17 +377,6 @@
         "best_avg": 99.2,
         "best_checkout": 170,
         "mean_match_avg": 95.55
-      },
-      {
-        "player": "Rob Cross",
-        "matches": 3,
-        "won": 3,
-        "180s": 17,
-        "140s_plus": 27,
-        "100s_plus": 44,
-        "best_avg": 102.18,
-        "best_checkout": 145,
-        "mean_match_avg": 99.22
       },
       {
         "player": "Michael van Gerwen",
@@ -480,6 +480,17 @@
         "mean_match_avg": 100.3
       },
       {
+        "player": "Rob Cross",
+        "matches": 4,
+        "won": 4,
+        "180s": 23,
+        "140s_plus": 46,
+        "100s_plus": 74,
+        "best_avg": 103.48,
+        "best_checkout": 170,
+        "mean_match_avg": 100.28
+      },
+      {
         "player": "Luke Littler",
         "matches": 3,
         "won": 3,
@@ -500,17 +511,6 @@
         "best_avg": 103.64,
         "best_checkout": 136,
         "mean_match_avg": 99.81
-      },
-      {
-        "player": "Rob Cross",
-        "matches": 3,
-        "won": 3,
-        "180s": 17,
-        "140s_plus": 27,
-        "100s_plus": 44,
-        "best_avg": 102.18,
-        "best_checkout": 145,
-        "mean_match_avg": 99.22
       },
       {
         "player": "Luke Humphries",
@@ -566,17 +566,6 @@
         "best_avg": 105.98,
         "best_checkout": 167,
         "mean_match_avg": 97.62
-      },
-      {
-        "player": "Beau Greaves",
-        "matches": 3,
-        "won": 3,
-        "180s": 22,
-        "140s_plus": 43,
-        "100s_plus": 57,
-        "best_avg": 98.97,
-        "best_checkout": 138,
-        "mean_match_avg": 97.22
       },
       {
         "player": "Keane Barry",
@@ -643,6 +632,17 @@
         "best_avg": 99.17,
         "best_checkout": 160,
         "mean_match_avg": 95.97
+      },
+      {
+        "player": "Beau Greaves",
+        "matches": 4,
+        "won": 3,
+        "180s": 25,
+        "140s_plus": 61,
+        "100s_plus": 81,
+        "best_avg": 98.97,
+        "best_checkout": 138,
+        "mean_match_avg": 95.66
       },
       {
         "player": "Scott Williams",
@@ -6576,7 +6576,7 @@
       "winner_180s": 4,
       "loser_180s": 10,
       "high_checkout": 121,
-      "status": "ended",
+      "status": "closed",
       "start_time": "2026-12-29T19:18:00+00:00",
       "winner_stats": {
         "average_3_darts": 92.29,
@@ -6622,6 +6622,67 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222320",
+      "date": "2026-12-29",
+      "round": "R4",
+      "winner": "Rob Cross",
+      "loser": "Beau Greaves",
+      "score_sets": "4-2",
+      "winner_avg": 103.48,
+      "loser_avg": 90.96,
+      "winner_180s": 6,
+      "loser_180s": 3,
+      "high_checkout": 170,
+      "status": "ended",
+      "start_time": "2026-12-29T20:43:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 103.48,
+        "checkout_percentage": 57.14,
+        "checkouts": 16,
+        "checkouts_100s_plus": 5,
+        "highest_checkout": 170,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 19,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 90.96,
+        "checkout_percentage": 50,
+        "checkouts": 6,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 108,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 18,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
