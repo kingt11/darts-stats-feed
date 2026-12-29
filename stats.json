@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:00:16Z",
-  "matches_updated_at": "2026-12-29T14:00:16Z",
+  "generated_at": "2026-12-29T15:45:16Z",
+  "matches_updated_at": "2026-12-29T15:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 109,
+  "match_count": 110,
   "leaders": {
-    "total_180s": 884,
-    "matches_with_stats": 109,
+    "total_180s": 896,
+    "matches_with_stats": 110,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -368,6 +368,17 @@
         "mean_match_avg": 99.22
       },
       {
+        "player": "Dave Chisnall",
+        "matches": 3,
+        "won": 3,
+        "180s": 17,
+        "140s_plus": 34,
+        "100s_plus": 64,
+        "best_avg": 94.96,
+        "best_checkout": 108,
+        "mean_match_avg": 92.27
+      },
+      {
         "player": "Jack Drayton",
         "matches": 3,
         "won": 2,
@@ -388,6 +399,17 @@
         "best_avg": 100.98,
         "best_checkout": 164,
         "mean_match_avg": 95.06
+      },
+      {
+        "player": "Max Hopp",
+        "matches": 3,
+        "won": 2,
+        "180s": 15,
+        "140s_plus": 41,
+        "100s_plus": 71,
+        "best_avg": 100.64,
+        "best_checkout": 155,
+        "mean_match_avg": 95.52
       },
       {
         "player": "Justin Hood",
@@ -421,28 +443,6 @@
         "best_avg": 93.54,
         "best_checkout": 129,
         "mean_match_avg": 91.23
-      },
-      {
-        "player": "Man Lok Leung",
-        "matches": 3,
-        "won": 2,
-        "180s": 14,
-        "140s_plus": 33,
-        "100s_plus": 61,
-        "best_avg": 92.84,
-        "best_checkout": 130,
-        "mean_match_avg": 90.53
-      },
-      {
-        "player": "Luke Woodhouse",
-        "matches": 2,
-        "won": 1,
-        "180s": 14,
-        "140s_plus": 22,
-        "100s_plus": 49,
-        "best_avg": 97.54,
-        "best_checkout": 134,
-        "mean_match_avg": 95.44
       }
     ],
     "players_by_mean_avg": [
@@ -522,17 +522,6 @@
         "best_avg": 102.32,
         "best_checkout": 121,
         "mean_match_avg": 99.22
-      },
-      {
-        "player": "Max Hopp",
-        "matches": 2,
-        "won": 2,
-        "180s": 9,
-        "140s_plus": 25,
-        "100s_plus": 40,
-        "best_avg": 100.64,
-        "best_checkout": 155,
-        "mean_match_avg": 99.19
       },
       {
         "player": "Gary Anderson",
@@ -665,6 +654,17 @@
         "best_avg": 99.17,
         "best_checkout": 160,
         "mean_match_avg": 95.97
+      },
+      {
+        "player": "Scott Williams",
+        "matches": 3,
+        "won": 2,
+        "180s": 17,
+        "140s_plus": 29,
+        "100s_plus": 64,
+        "best_avg": 99.2,
+        "best_checkout": 170,
+        "mean_match_avg": 95.55
       }
     ]
   },
@@ -6443,6 +6443,67 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222324",
+      "date": "2026-12-29",
+      "round": "R3",
+      "winner": "Dave Chisnall",
+      "loser": "Max Hopp",
+      "score_sets": "4-2",
+      "winner_avg": 93.52,
+      "loser_avg": 88.19,
+      "winner_180s": 6,
+      "loser_180s": 6,
+      "high_checkout": 112,
+      "status": "closed",
+      "start_time": "2026-12-29T14:09:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 93.52,
+        "checkout_percentage": 37.14,
+        "checkouts": 13,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 86,
+        "scores_100s_plus": 30,
+        "scores_140s_plus": 19,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 88.19,
+        "checkout_percentage": 32.43,
+        "checkouts": 12,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 112,
+        "scores_100s_plus": 31,
+        "scores_140s_plus": 16,
+        "scores_180s": 6
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
