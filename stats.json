@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T16:45:16Z",
-  "matches_updated_at": "2026-12-30T16:45:16Z",
+  "generated_at": "2026-12-30T20:45:16Z",
+  "matches_updated_at": "2026-12-30T20:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 117,
+  "match_count": 118,
   "leaders": {
-    "total_180s": 978,
-    "matches_with_stats": 117,
+    "total_180s": 994,
+    "matches_with_stats": 118,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -130,6 +130,13 @@
         "round": "R4"
       },
       {
+        "value": 170,
+        "player": "Ross Smith",
+        "vs": "Stephen Bunting",
+        "date": "2026-12-30",
+        "round": "R4"
+      },
+      {
         "value": 167,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -141,13 +148,6 @@
         "player": "Michael Smith",
         "vs": "Brody Klinge",
         "date": "2026-12-14",
-        "round": "R1"
-      },
-      {
-        "value": 167,
-        "player": "Paul Krohne",
-        "vs": "Bradley Brooks",
-        "date": "2026-12-17",
         "round": "R1"
       }
     ],
@@ -172,6 +172,13 @@
         "vs": "Ryan Searle",
         "date": "2026-12-15",
         "round": "R1"
+      },
+      {
+        "value": 11,
+        "player": "Ross Smith",
+        "vs": "Stephen Bunting",
+        "date": "2026-12-30",
+        "round": "R4"
       },
       {
         "value": 10,
@@ -214,13 +221,6 @@
         "vs": "Archie Self",
         "date": "2026-12-28",
         "round": "R3"
-      },
-      {
-        "value": 10,
-        "player": "Michael van Gerwen",
-        "vs": "Ryan Joyce",
-        "date": "2026-12-29",
-        "round": "R3"
       }
     ],
     "players_by_180s": [
@@ -234,6 +234,17 @@
         "best_avg": 103.46,
         "best_checkout": 154,
         "mean_match_avg": 100.94
+      },
+      {
+        "player": "Ross Smith",
+        "matches": 4,
+        "won": 4,
+        "180s": 35,
+        "140s_plus": 45,
+        "100s_plus": 76,
+        "best_avg": 102.92,
+        "best_checkout": 170,
+        "mean_match_avg": 99.87
       },
       {
         "player": "Kevin Doets",
@@ -280,17 +291,6 @@
         "mean_match_avg": 94.69
       },
       {
-        "player": "Ross Smith",
-        "matches": 3,
-        "won": 3,
-        "180s": 24,
-        "140s_plus": 34,
-        "100s_plus": 52,
-        "best_avg": 102.92,
-        "best_checkout": 122,
-        "mean_match_avg": 101.46
-      },
-      {
         "player": "Alan Soutar",
         "matches": 4,
         "won": 4,
@@ -300,6 +300,17 @@
         "best_avg": 99.41,
         "best_checkout": 120,
         "mean_match_avg": 94.12
+      },
+      {
+        "player": "Stephen Bunting",
+        "matches": 4,
+        "won": 3,
+        "180s": 24,
+        "140s_plus": 46,
+        "100s_plus": 83,
+        "best_avg": 98.32,
+        "best_checkout": 148,
+        "mean_match_avg": 93.27
       },
       {
         "player": "Rob Cross",
@@ -355,17 +366,6 @@
         "best_avg": 103.64,
         "best_checkout": 136,
         "mean_match_avg": 99.81
-      },
-      {
-        "player": "Stephen Bunting",
-        "matches": 3,
-        "won": 3,
-        "180s": 19,
-        "140s_plus": 25,
-        "100s_plus": 56,
-        "best_avg": 98.32,
-        "best_checkout": 148,
-        "mean_match_avg": 92.57
       },
       {
         "player": "Archie Self",
@@ -447,17 +447,6 @@
     ],
     "players_by_mean_avg": [
       {
-        "player": "Ross Smith",
-        "matches": 3,
-        "won": 3,
-        "180s": 24,
-        "140s_plus": 34,
-        "100s_plus": 52,
-        "best_avg": 102.92,
-        "best_checkout": 122,
-        "mean_match_avg": 101.46
-      },
-      {
         "player": "Luke Littler",
         "matches": 4,
         "won": 4,
@@ -500,6 +489,17 @@
         "best_avg": 103.48,
         "best_checkout": 170,
         "mean_match_avg": 100.28
+      },
+      {
+        "player": "Ross Smith",
+        "matches": 4,
+        "won": 4,
+        "180s": 35,
+        "140s_plus": 45,
+        "100s_plus": 76,
+        "best_avg": 102.92,
+        "best_checkout": 170,
+        "mean_match_avg": 99.87
       },
       {
         "player": "Gian van Veen",
@@ -6923,6 +6923,67 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222328",
+      "date": "2026-12-30",
+      "round": "R4",
+      "winner": "Ross Smith",
+      "loser": "Stephen Bunting",
+      "score_sets": "4-2",
+      "winner_avg": 95.08,
+      "loser_avg": 95.38,
+      "winner_180s": 11,
+      "loser_180s": 5,
+      "high_checkout": 170,
+      "status": "closed",
+      "start_time": "2026-12-30T19:19:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 95.08,
+        "checkout_percentage": 42.42,
+        "checkouts": 14,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 170,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 11,
+        "scores_180s": 11
+      },
+      "loser_stats": {
+        "average_3_darts": 95.38,
+        "checkout_percentage": 40,
+        "checkouts": 10,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 62,
+        "scores_100s_plus": 27,
+        "scores_140s_plus": 21,
+        "scores_180s": 5
+      },
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
         ]
       ]
     }
