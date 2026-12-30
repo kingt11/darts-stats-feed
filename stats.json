@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T14:15:16Z",
-  "matches_updated_at": "2026-12-30T14:15:16Z",
+  "generated_at": "2026-12-30T15:45:16Z",
+  "matches_updated_at": "2026-12-30T15:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 115,
+  "match_count": 116,
   "leaders": {
-    "total_180s": 955,
-    "matches_with_stats": 115,
+    "total_180s": 968,
+    "matches_with_stats": 116,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -247,6 +247,17 @@
         "mean_match_avg": 93.77
       },
       {
+        "player": "Martin Schindler",
+        "matches": 4,
+        "won": 3,
+        "180s": 26,
+        "140s_plus": 54,
+        "100s_plus": 85,
+        "best_avg": 98.98,
+        "best_checkout": 170,
+        "mean_match_avg": 96.16
+      },
+      {
         "player": "Beau Greaves",
         "matches": 4,
         "won": 3,
@@ -256,6 +267,17 @@
         "best_avg": 98.97,
         "best_checkout": 138,
         "mean_match_avg": 95.66
+      },
+      {
+        "player": "Andrew Gilding",
+        "matches": 4,
+        "won": 4,
+        "180s": 24,
+        "140s_plus": 63,
+        "100s_plus": 102,
+        "best_avg": 96.64,
+        "best_checkout": 160,
+        "mean_match_avg": 94.69
       },
       {
         "player": "Ross Smith",
@@ -333,28 +355,6 @@
         "best_avg": 98.32,
         "best_checkout": 148,
         "mean_match_avg": 92.57
-      },
-      {
-        "player": "Martin Schindler",
-        "matches": 3,
-        "won": 3,
-        "180s": 19,
-        "140s_plus": 38,
-        "100s_plus": 56,
-        "best_avg": 98.98,
-        "best_checkout": 170,
-        "mean_match_avg": 96.61
-      },
-      {
-        "player": "Andrew Gilding",
-        "matches": 3,
-        "won": 3,
-        "180s": 18,
-        "140s_plus": 40,
-        "100s_plus": 68,
-        "best_avg": 96.64,
-        "best_checkout": 160,
-        "mean_match_avg": 95.27
       },
       {
         "player": "Archie Self",
@@ -601,17 +601,6 @@
         "mean_match_avg": 96.65
       },
       {
-        "player": "Martin Schindler",
-        "matches": 3,
-        "won": 3,
-        "180s": 19,
-        "140s_plus": 38,
-        "100s_plus": 56,
-        "best_avg": 98.98,
-        "best_checkout": 170,
-        "mean_match_avg": 96.61
-      },
-      {
         "player": "Chris Dobey",
         "matches": 1,
         "won": 0,
@@ -621,6 +610,17 @@
         "best_avg": 96.58,
         "best_checkout": 170,
         "mean_match_avg": 96.58
+      },
+      {
+        "player": "Martin Schindler",
+        "matches": 4,
+        "won": 3,
+        "180s": 26,
+        "140s_plus": 54,
+        "100s_plus": 85,
+        "best_avg": 98.98,
+        "best_checkout": 170,
+        "mean_match_avg": 96.16
       },
       {
         "player": "Henry Coates",
@@ -6805,6 +6805,71 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222332",
+      "date": "2026-12-30",
+      "round": "R4",
+      "winner": "Andrew Gilding",
+      "loser": "Martin Schindler",
+      "score_sets": "4-3",
+      "winner_avg": 92.92,
+      "loser_avg": 94.82,
+      "winner_180s": 6,
+      "loser_180s": 7,
+      "high_checkout": 160,
+      "status": "closed",
+      "start_time": "2026-12-30T14:16:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 92.92,
+        "checkout_percentage": 36.36,
+        "checkouts": 16,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 160,
+        "scores_100s_plus": 34,
+        "scores_140s_plus": 23,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 94.82,
+        "checkout_percentage": 32.35,
+        "checkouts": 11,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 137,
+        "scores_100s_plus": 29,
+        "scores_140s_plus": 16,
+        "scores_180s": 7
+      },
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
         ]
       ]
     }
