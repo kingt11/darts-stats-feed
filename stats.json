@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T15:45:16Z",
-  "matches_updated_at": "2026-12-30T15:45:16Z",
+  "generated_at": "2026-12-30T16:45:16Z",
+  "matches_updated_at": "2026-12-30T16:45:16Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 116,
+  "match_count": 117,
   "leaders": {
-    "total_180s": 968,
-    "matches_with_stats": 116,
+    "total_180s": 978,
+    "matches_with_stats": 117,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -123,6 +123,13 @@
         "round": "R4"
       },
       {
+        "value": 170,
+        "player": "Daryl Gurney",
+        "vs": "Gary Anderson",
+        "date": "2026-12-30",
+        "round": "R4"
+      },
+      {
         "value": 167,
         "player": "Connor Scutt",
         "vs": "Carl Wilson",
@@ -140,13 +147,6 @@
         "value": 167,
         "player": "Paul Krohne",
         "vs": "Bradley Brooks",
-        "date": "2026-12-17",
-        "round": "R1"
-      },
-      {
-        "value": 167,
-        "player": "Gerwyn Price",
-        "vs": "Raymond Smith",
         "date": "2026-12-17",
         "round": "R1"
       }
@@ -313,6 +313,17 @@
         "mean_match_avg": 100.28
       },
       {
+        "player": "Gary Anderson",
+        "matches": 4,
+        "won": 4,
+        "180s": 21,
+        "140s_plus": 37,
+        "100s_plus": 60,
+        "best_avg": 103.23,
+        "best_checkout": 167,
+        "mean_match_avg": 99.04
+      },
+      {
         "player": "Cam Crabtree",
         "matches": 4,
         "won": 3,
@@ -432,17 +443,6 @@
         "best_avg": 100.98,
         "best_checkout": 164,
         "mean_match_avg": 95.06
-      },
-      {
-        "player": "Max Hopp",
-        "matches": 3,
-        "won": 2,
-        "180s": 15,
-        "140s_plus": 41,
-        "100s_plus": 71,
-        "best_avg": 100.64,
-        "best_checkout": 155,
-        "mean_match_avg": 95.52
       }
     ],
     "players_by_mean_avg": [
@@ -525,14 +525,14 @@
       },
       {
         "player": "Gary Anderson",
-        "matches": 3,
-        "won": 3,
-        "180s": 13,
-        "140s_plus": 25,
-        "100s_plus": 45,
+        "matches": 4,
+        "won": 4,
+        "180s": 21,
+        "140s_plus": 37,
+        "100s_plus": 60,
         "best_avg": 103.23,
         "best_checkout": 167,
-        "mean_match_avg": 98.45
+        "mean_match_avg": 99.04
       },
       {
         "player": "Rob Owen",
@@ -6870,6 +6870,59 @@
         [
           3,
           0
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222326",
+      "date": "2026-12-30",
+      "round": "R4",
+      "winner": "Gary Anderson",
+      "loser": "Daryl Gurney",
+      "score_sets": "4-0",
+      "winner_avg": 100.82,
+      "loser_avg": 93.98,
+      "winner_180s": 8,
+      "loser_180s": 2,
+      "high_checkout": 170,
+      "status": "closed",
+      "start_time": "2026-12-30T15:51:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 100.82,
+        "checkout_percentage": 41.38,
+        "checkouts": 12,
+        "checkouts_100s_plus": 0,
+        "highest_checkout": 80,
+        "scores_100s_plus": 15,
+        "scores_140s_plus": 12,
+        "scores_180s": 8
+      },
+      "loser_stats": {
+        "average_3_darts": 93.98,
+        "checkout_percentage": 33.33,
+        "checkouts": 3,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 170,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 14,
+        "scores_180s": 2
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
