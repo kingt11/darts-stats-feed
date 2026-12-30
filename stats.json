@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T20:45:16Z",
-  "matches_updated_at": "2026-12-30T20:45:16Z",
+  "generated_at": "2026-12-30T22:45:48Z",
+  "matches_updated_at": "2026-12-30T22:45:48Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 118,
+  "match_count": 119,
   "leaders": {
-    "total_180s": 994,
-    "matches_with_stats": 118,
+    "total_180s": 1004,
+    "matches_with_stats": 119,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -390,6 +390,17 @@
         "mean_match_avg": 91.21
       },
       {
+        "player": "Luke Humphries",
+        "matches": 4,
+        "won": 4,
+        "180s": 18,
+        "140s_plus": 45,
+        "100s_plus": 66,
+        "best_avg": 102.32,
+        "best_checkout": 167,
+        "mean_match_avg": 99.63
+      },
+      {
         "player": "Scott Williams",
         "matches": 3,
         "won": 2,
@@ -432,17 +443,6 @@
         "best_avg": 99.12,
         "best_checkout": 150,
         "mean_match_avg": 94.94
-      },
-      {
-        "player": "Callan Rydz",
-        "matches": 3,
-        "won": 2,
-        "180s": 16,
-        "140s_plus": 24,
-        "100s_plus": 47,
-        "best_avg": 100.98,
-        "best_checkout": 164,
-        "mean_match_avg": 95.06
       }
     ],
     "players_by_mean_avg": [
@@ -514,14 +514,14 @@
       },
       {
         "player": "Luke Humphries",
-        "matches": 3,
-        "won": 3,
-        "180s": 11,
-        "140s_plus": 34,
-        "100s_plus": 42,
+        "matches": 4,
+        "won": 4,
+        "180s": 18,
+        "140s_plus": 45,
+        "100s_plus": 66,
         "best_avg": 102.32,
-        "best_checkout": 121,
-        "mean_match_avg": 99.22
+        "best_checkout": 167,
+        "mean_match_avg": 99.63
       },
       {
         "player": "Gary Anderson",
@@ -6984,6 +6984,63 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222330",
+      "date": "2026-12-30",
+      "round": "R4",
+      "winner": "Luke Humphries",
+      "loser": "Jermaine Wattimena",
+      "score_sets": "4-1",
+      "winner_avg": 100.88,
+      "loser_avg": 91.54,
+      "winner_180s": 7,
+      "loser_180s": 3,
+      "high_checkout": 167,
+      "status": "closed",
+      "start_time": "2026-12-30T20:53:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 100.88,
+        "checkout_percentage": 48.15,
+        "checkouts": 13,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 24,
+        "scores_140s_plus": 11,
+        "scores_180s": 7
+      },
+      "loser_stats": {
+        "average_3_darts": 91.54,
+        "checkout_percentage": 30,
+        "checkouts": 6,
+        "checkouts_100s_plus": 1,
+        "highest_checkout": 167,
+        "scores_100s_plus": 16,
+        "scores_140s_plus": 13,
+        "scores_180s": 3
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
         ]
       ]
     }
