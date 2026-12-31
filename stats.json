@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T22:45:48Z",
-  "matches_updated_at": "2026-12-30T22:45:48Z",
+  "generated_at": "2026-12-31T00:30:49Z",
+  "matches_updated_at": "2026-12-31T00:30:49Z",
   "source": "sportradar",
   "tournament": "PDC World Darts Championship 2026/27",
-  "match_count": 119,
+  "match_count": 120,
   "leaders": {
-    "total_180s": 1004,
-    "matches_with_stats": 119,
+    "total_180s": 1020,
+    "matches_with_stats": 120,
     "highest_match_averages": [
       {
         "value": 105.98,
@@ -258,6 +258,17 @@
         "mean_match_avg": 93.77
       },
       {
+        "player": "Dave Chisnall",
+        "matches": 4,
+        "won": 3,
+        "180s": 27,
+        "140s_plus": 54,
+        "100s_plus": 107,
+        "best_avg": 94.96,
+        "best_checkout": 139,
+        "mean_match_avg": 92.25
+      },
+      {
         "player": "Martin Schindler",
         "matches": 4,
         "won": 3,
@@ -421,17 +432,6 @@
         "best_avg": 97.61,
         "best_checkout": 160,
         "mean_match_avg": 94.6
-      },
-      {
-        "player": "Dave Chisnall",
-        "matches": 3,
-        "won": 3,
-        "180s": 17,
-        "140s_plus": 34,
-        "100s_plus": 64,
-        "best_avg": 94.96,
-        "best_checkout": 108,
-        "mean_match_avg": 92.27
       },
       {
         "player": "Jack Drayton",
@@ -7041,6 +7041,71 @@
         [
           3,
           1
+        ]
+      ]
+    },
+    {
+      "sport_event_id": "sr:sport_event:77222340",
+      "date": "2026-12-30",
+      "round": "R4",
+      "winner": "Ryan Joyce",
+      "loser": "Dave Chisnall",
+      "score_sets": "4-3",
+      "winner_avg": 94.66,
+      "loser_avg": 92.2,
+      "winner_180s": 6,
+      "loser_180s": 10,
+      "high_checkout": 139,
+      "status": "closed",
+      "start_time": "2026-12-30T21:57:00+00:00",
+      "winner_stats": {
+        "average_3_darts": 94.66,
+        "checkout_percentage": 39.53,
+        "checkouts": 17,
+        "checkouts_100s_plus": 2,
+        "highest_checkout": 126,
+        "scores_100s_plus": 37,
+        "scores_140s_plus": 18,
+        "scores_180s": 6
+      },
+      "loser_stats": {
+        "average_3_darts": 92.2,
+        "checkout_percentage": 31.82,
+        "checkouts": 14,
+        "checkouts_100s_plus": 3,
+        "highest_checkout": 139,
+        "scores_100s_plus": 43,
+        "scores_140s_plus": 20,
+        "scores_180s": 10
+      },
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          3
         ]
       ]
     }
